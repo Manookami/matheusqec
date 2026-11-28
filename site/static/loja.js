@@ -55,14 +55,20 @@
   if (caixaFiltros && window.matchMedia && matchMedia('(max-width: 900px)').matches) caixaFiltros.open = false;
 
   /* ---------- filtros dos cartões (busca + abas + faixa de preço + só desconto) ---------- */
-  var estado = { busca: '', aba: '', faixa: '', soDesconto: false };
+  var estado = { busca: '', abas: {}, faixa: '', soDesconto: false };
   function passa(c, ignorarAba) {
     if (estado.busca) {
       // todas as palavras precisam aparecer (em qualquer ordem): "tv 55 samsung"
       var palavras = estado.busca.split(/\s+/);
       for (var i = 0; i < palavras.length; i++) if (c.dataset.busca.indexOf(palavras[i]) < 0) return false;
     } else if ($('[data-busca-pagina]')) return false;  // página de busca vazia: nada até digitar
-    if (!ignorarAba && estado.aba && c.closest('[data-secao="destaques"]') && c.dataset.cat !== estado.aba) return false;
+    if (!ignorarAba) {
+      // abinhas de uma seção: por categoria (Destaques) ou por vídeo (Dos vídeos do canal)
+      var sec = c.closest('[data-secao]'), sel = sec && estado.abas[sec.dataset.secao];
+      if (sel && sel.valor && (sel.campo === 'video'
+          ? (' ' + (c.dataset.videos || '') + ' ').indexOf(' ' + sel.valor + ' ') < 0
+          : c.dataset.cat !== sel.valor)) return false;
+    }
     if (estado.faixa) {
       var p = parseFloat(c.dataset.preco), f = estado.faixa.split('-');
       if (!(p > +f[0] && p <= +f[1])) return false;
@@ -99,12 +105,23 @@
     if (paginaBusca) { buscaPor(q); campo.focus(); }
   }
 
+  function escolheAba(b) {
+    var caixa = b.parentNode;
+    $$('button', caixa).forEach(function (x) { x.classList.toggle('ativo', x === b); });
+    var video = b.dataset.video !== undefined;
+    estado.abas[caixa.dataset.abas] = { campo: video ? 'video' : 'cat', valor: video ? b.dataset.video : b.dataset.cat };
+    var info = caixa.dataset.abas && $('[data-video-atual="' + caixa.dataset.abas + '"]');
+    if (info && video) {  // mostra o título (e o link, se o vídeo já saiu) do vídeo escolhido
+      $('b', info).textContent = b.dataset.titulo || b.textContent;
+      var ver = $('a', info); ver.hidden = !b.dataset.url; if (b.dataset.url) ver.href = b.dataset.url;
+    }
+  }
   $$('.abas button').forEach(function (b) {
-    b.addEventListener('click', function () {
-      $$('button', b.parentNode).forEach(function (x) { x.classList.toggle('ativo', x === b); });
-      estado.aba = b.dataset.cat; aplica();
-    });
+    b.addEventListener('click', function () { escolheAba(b); aplica(); });
   });
+  var abaInicial = false;  // abinhas que já começam num vídeo (não em "Todos")
+  $$('.abas button.ativo[data-video]').forEach(function (b) { escolheAba(b); abaInicial = true; });
+  if (abaInicial) aplica();
 
   $$('input[name="faixa"]').forEach(function (r) {
     r.addEventListener('change', function () { estado.faixa = r.value; aplica(); });

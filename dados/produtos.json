@@ -7,7 +7,9 @@
   "youtube": "https://www.youtube.com/@matheusqec",
   "youtube_channel_id": "",
   "canal_whatsapp": "",
-  "descricao": "Está na dúvida de qual comprar? Eu te ajudo!"
+  "descricao": "Está na dúvida de qual comprar? Eu te ajudo!",
+  "youtube_casa": "https://www.youtube.com/channel/UCUMnpuVucWfffCVbcF8sJcw",
+  "descricao_casa": "Ar, air fryer, robô e mais pelo menor preço."
  },
  "afiliado": {
   "_comentario": "Etiqueta de afiliado do Matheus (do gerador de links do ML). Usada só no link de reserva quando um produto esgota.",
@@ -5361,18 +5363,21 @@
   },
   "fritadeira-sem-oleo-air-fryer-4l": {
    "nome": "Fritadeira sem óleo air fryer 4L Mondial 1500W AFN-40-BFT",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/2SwCjgJ",
    "ml": "https://www.mercadolivre.com.br/fritadeira-sem-oleo-air-fryer-4l-mondial-1500w-afn-40-bft/p/MLB22530387",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_775407-MLA99776749612_122025-O.webp",
-   "videos": [],
+   "videos": [
+    "casa-airfryer"
+   ],
    "busca": "fritadeira sem oleo air fryer 4l mondial 1500w afn 40 bft",
    "vendidos": 250000,
-   "nota": 4.9
+   "nota": 4.9,
+   "atalho": "afn40"
   },
   "liquidificador-turbo-power-mondial-550w-l": {
    "nome": "Liquidificador Turbo Power Mondial 550W - L-99 FB",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/2ursqBd",
    "ml": "https://www.mercadolivre.com.br/liquidificador-turbo-power-mondial-550w-l-99-fb/p/MLB15578948",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_744049-MLA99539379058_122025-O.webp",
@@ -5394,7 +5399,7 @@
   },
   "fritadeira-eletrica-afon-12l-bg-forno": {
    "nome": "Fritadeira Elétrica AFON-12L-BG Forno Oven 12 Litros Preto Mondial",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/2BV3wwM",
    "ml": "https://www.mercadolivre.com.br/fritadeira-eletrica-afon-12l-bg-forno-oven-12-litros-preto-mondial/p/MLB45070708",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_900387-MLA109507200694_042026-O.webp",
@@ -5416,7 +5421,7 @@
   },
   "ventilador-de-teto-c-controle-6": {
    "nome": "Ventilador De Teto C/ Controle 6 Vel. Fenix Ventisol",
-   "categoria": "gerais",
+   "categoria": "ar-e-clima",
    "afiliado": "https://meli.la/255GXTY",
    "ml": "https://www.mercadolivre.com.br/ventilador-de-teto-c-controle-6-vel-fenix-ventisol/p/MLB35556218",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_963344-MLA96100910929_102025-O.webp",
@@ -5427,7 +5432,7 @@
   },
   "ventilador-bvt400-maxx-force-2-em": {
    "nome": "Ventilador Bvt400 Maxx Force 2 Em 1 150w Preto Britânia",
-   "categoria": "gerais",
+   "categoria": "ar-e-clima",
    "afiliado": "https://meli.la/2QyLHeD",
    "ml": "https://www.mercadolivre.com.br/ventilador-bvt400-maxx-force-2-em-1-150w-preto-britania/p/MLB27291667",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_957387-MLA95501959460_102025-O.webp",
@@ -5438,7 +5443,7 @@
   },
   "ventilador-de-mesa-30cm-super-power": {
    "nome": "Ventilador de Mesa 30cm Super Power, Mondial, 60W - VSP-30-AP",
-   "categoria": "gerais",
+   "categoria": "ar-e-clima",
    "afiliado": "https://meli.la/1iE1JyF",
    "ml": "https://www.mercadolivre.com.br/ventilador-de-mesa-30cm-super-power-mondial-60w-vsp-30-ap/p/MLB18932160",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_769335-MLA99425803926_112025-O.webp",
@@ -5449,7 +5454,7 @@
   },
   "ventilador-de-mesa-mondial-super-power": {
    "nome": "Ventilador de Mesa Mondial Super Power 40cm 6 Pás VSP-40-B 127V Preto/Cinza",
-   "categoria": "gerais",
+   "categoria": "ar-e-clima",
    "afiliado": "https://meli.la/16dtHmp",
    "ml": "https://www.mercadolivre.com.br/ventilador-de-mesa-mondial-super-power-40cm-6-pas-vsp-40-b-127v-pretocinza/p/MLB18623660",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_843498-MLA113779468044_072026-O.webp",
@@ -5460,7 +5465,7 @@
   },
   "liquidificador-philco-1200w-3l-12-velocidades": {
    "nome": "Liquidificador Philco 1200W 3L 12 Velocidades Preto PH900",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/1NgnbNr",
    "ml": "https://www.mercadolivre.com.br/liquidificador-philco-1200w-3l-12-velocidades-preto-ph900/p/MLB15578941",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_766837-MLA98259429221_112025-O.webp",
@@ -5471,7 +5476,7 @@
   },
   "liquidificador-easy-power-mondial-550w-l": {
    "nome": "Liquidificador Easy Power Mondial 550w L-550-b Preto 127V",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/2c4kkzA",
    "ml": "https://www.mercadolivre.com.br/liquidificador-easy-power-mondial-550w-l-550-b-preto-127v/p/MLB50246468",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_889663-MLA99526755784_122025-O.webp",
@@ -5482,7 +5487,7 @@
   },
   "liquidificador-pratic-turbo-iii-mondial-550w": {
    "nome": "Liquidificador Pratic Turbo III, Mondial, 550W - L-93-BG",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/19Yp3Rv",
    "ml": "https://www.mercadolivre.com.br/liquidificador-pratic-turbo-iii-mondial-550w-l-93-bg/p/MLB46053181",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_856315-MLA99920847933_112025-O.webp",
@@ -5493,7 +5498,7 @@
   },
   "panela-de-arroz-fast-rice-5": {
    "nome": "Panela De Arroz Fast Rice 5 Premium Mondial 400W - NPE-08-5X",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/2BMpo9m",
    "ml": "https://www.mercadolivre.com.br/panela-de-arroz-fast-rice-5-premium-mondial-400w-npe-08-5x/p/MLB14594010",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_980379-MLA100008293867_122025-O.webp",
@@ -5526,7 +5531,7 @@
   },
   "echo-pop-smart-speaker-amazon-cor": {
    "nome": "Echo Pop Smart Speaker Amazon Cor Preto C2H4R9",
-   "categoria": "gerais",
+   "categoria": "casa-inteligente",
    "afiliado": "https://meli.la/2WLeKhJ",
    "ml": "https://www.mercadolivre.com.br/echo-pop-smart-speaker-amazon-cor-preto-c2h4r9/p/MLB23995388",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_748680-MLA110349046897_042026-O.webp",
@@ -5548,7 +5553,7 @@
   },
   "liquidificador-oster-oliq610-1400w-full-3": {
    "nome": "Liquidificador Oster OLIQ610 1400w Full 3,2L Cor Preto",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/1cfW4R2",
    "ml": "https://www.mercadolivre.com.br/liquidificador-oster-oliq610-1400w-full-32l-cor-preto/p/MLB16602518",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_864038-MLA100027785333_122025-O.webp",
@@ -5559,7 +5564,7 @@
   },
   "amazon-echo-dot-5-geracao-com": {
    "nome": "Amazon Echo Dot 5ª Geração Com Alexa E Som Inteligente",
-   "categoria": "gerais",
+   "categoria": "casa-inteligente",
    "afiliado": "https://meli.la/1de7RAw",
    "ml": "https://www.mercadolivre.com.br/amazon-echo-dot-5-geracao-com-alexa-e-som-inteligente/p/MLB19795010",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_971291-MLA118333554665_092026-O.webp",
@@ -5636,7 +5641,7 @@
   },
   "fritadeira-air-fryer-forno-oven-12l": {
    "nome": "Fritadeira Air Fryer Forno Oven 12L, Mondial, 2000W - AFON-12L-BI",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/31BpVMi",
    "ml": "https://www.mercadolivre.com.br/fritadeira-air-fryer-forno-oven-12l-mondial-2000w-afon-12l-bi/p/MLB35830249",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_743281-MLA98398038226_112025-O.webp",
@@ -5647,7 +5652,7 @@
   },
   "cafeteira-nescafe-dolce-gusto-genio-s": {
    "nome": "Cafeteira Nescafé Dolce Gusto Genio S Basic Branca 110v",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/2rukHP6",
    "ml": "https://www.mercadolivre.com.br/cafeteira-nescafe-dolce-gusto-genio-s-basic-branca-110v/p/MLB44389497",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_869080-MLA100697402193_122025-O.webp",
@@ -5658,7 +5663,7 @@
   },
   "cafeteira-nescafe-dolce-gusto-arno-genio": {
    "nome": "Cafeteira Nescafé Dolce Gusto Arno Genio S Plus Preta 110v",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/2BPYGTE",
    "ml": "https://www.mercadolivre.com.br/cafeteira-nescafe-dolce-gusto-arno-genio-s-plus-preta-110v/p/MLB17003267",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_998097-MLA115435101684_082026-O.webp",
@@ -5669,7 +5674,7 @@
   },
   "cafeteira-nescafe-dolce-gusto-mini-me": {
    "nome": "Cafeteira Nescafé Dolce Gusto Mini Me Preta",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/2PTK1tx",
    "ml": "https://www.mercadolivre.com.br/cafeteira-nescafe-dolce-gusto-mini-me-preta/p/MLB15154780",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_626577-MLA99520084810_112025-O.webp",
@@ -5724,7 +5729,7 @@
   },
   "panela-eletrica-electrolux-vapor-arroz-capacidade": {
    "nome": "Panela Elétrica Electrolux vapor arroz capacidade 1,3L 7 xícaras manter aquecido panela",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/2JN14zj",
    "ml": "https://www.mercadolivre.com.br/panela-eletrica-electrolux-vapor-arroz-capacidade-13l-7-xicaras-manter-aquecido-panela-removivel-antiaderente-tampa-vidro-rcb50-branca-por-rita-lobo/p/MLB10818515",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_972267-MLA104454717208_012026-O.webp",
@@ -5735,7 +5740,7 @@
   },
   "air-fryer-oven-philco-12l-4": {
    "nome": "Air Fryer Oven Philco 12L 4 em 1 1800W PFR2200P",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/1d3Yd63",
    "ml": "https://www.mercadolivre.com.br/air-fryer-oven-philco-12l-4-em-1-1800w-pfr2200p/p/MLB26755777",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_646055-MLA99511429566_112025-O.webp",
@@ -5746,7 +5751,7 @@
   },
   "fritadeira-eletrica-sem-oleo-mondial-cozinha": {
    "nome": "Fritadeira elétrica sem óleo Mondial Cozinha AFN-50 5L preta e inox",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/2fiKYdf",
    "ml": "https://www.mercadolivre.com.br/fritadeira-eletrica-sem-oleo-mondial-cozinha-afn-50-5l-preta-e-inox/p/MLB18939911",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_885713-MLA99522058136_122025-O.webp",
@@ -5757,7 +5762,7 @@
   },
   "air-fryer-elgin-facilita-fry-3": {
    "nome": "Air Fryer Elgin Facilita Fry 3,5L 1400W",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/2vUwrQ7",
    "ml": "https://www.mercadolivre.com.br/air-fryer-elgin-facilita-fry-35l-1400w/p/MLB66308260",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_975660-MLA108296246717_032026-O.webp",
@@ -5779,7 +5784,7 @@
   },
   "ventilador-de-coluna-40cm-super-power": {
    "nome": "Ventilador de Coluna 40cm Super Power VSP40C 6 Pás 3 Velocidades Mondial 127v",
-   "categoria": "gerais",
+   "categoria": "ar-e-clima",
    "afiliado": "https://meli.la/2joCLxV",
    "ml": "https://www.mercadolivre.com.br/ventilador-de-coluna-40cm-super-power-vsp40c-6-pas-3-velocidades-mondial-127v/p/MLB27577458",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_867266-MLA114707041229_072026-O.webp",
@@ -5790,7 +5795,7 @@
   },
   "liquidificador-ri2244-serie-5000-com-jarra": {
    "nome": "Liquidificador RI2244 Série 5000 Com Jarra Inquebrável Inox 1400W Capacidade Útil 2L",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/2Amk9ZJ",
    "ml": "https://www.mercadolivre.com.br/liquidificador-ri2244-serie-5000-com-jarra-inquebravel-inox-1400w-capacidade-util-2l-philips-walita/p/MLB18158890",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_627428-MLA99989583243_112025-O.webp",
@@ -5801,7 +5806,7 @@
   },
   "liquidificador-turbo-full-mondial-900w-l": {
    "nome": "Liquidificador Turbo Full Mondial 900W - L-900 FB",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/1r7nh48",
    "ml": "https://www.mercadolivre.com.br/liquidificador-turbo-full-mondial-900w-l-900-fb/p/MLB9581683",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_698442-MLA99998734381_112025-O.webp",
@@ -5845,7 +5850,7 @@
   },
   "panela-de-arroz-britania-pa5-prime": {
    "nome": "Panela De Arroz Britânia Pa5 Prime Preta",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/2JxobkC",
    "ml": "https://www.mercadolivre.com.br/panela-de-arroz-britania-pa5-prime-preta/p/MLB10818508",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_894097-MLA99482246298_112025-O.webp",
@@ -5856,7 +5861,7 @@
   },
   "ventilador-oscilante-de-coluna-ventisol-turbo": {
    "nome": "Ventilador Oscilante De Coluna Ventisol Turbo 6 Pás 50cm Preto",
-   "categoria": "gerais",
+   "categoria": "ar-e-clima",
    "afiliado": "https://meli.la/19JH7ih",
    "ml": "https://www.mercadolivre.com.br/ventilador-oscilante-de-coluna-ventisol-turbo-6-pas-50cm-preto/p/MLB14434776",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_943360-MLA100001035423_112025-O.webp",
@@ -5867,7 +5872,7 @@
   },
   "ventilador-oscilante-de-coluna-ventisol-30cm": {
    "nome": "Ventilador Oscilante De Coluna Ventisol 30cm Turbo 6 Pás Preto",
-   "categoria": "gerais",
+   "categoria": "ar-e-clima",
    "afiliado": "https://meli.la/1pRdcS4",
    "ml": "https://www.mercadolivre.com.br/ventilador-oscilante-de-coluna-ventisol-30cm-turbo-6-pas-preto/p/MLB18971070",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_866766-MLA116256502055_082026-O.webp",
@@ -5889,7 +5894,7 @@
   },
   "echo-pop-amazon-compacto-com-wi": {
    "nome": "Echo Pop Amazon compacto com Wi-Fi Bluetooth e Alexa Cor Branca",
-   "categoria": "gerais",
+   "categoria": "casa-inteligente",
    "afiliado": "https://meli.la/17L6DsN",
    "ml": "https://www.mercadolivre.com.br/echo-pop-amazon-compacto-com-wi-fi-bluetooth-e-alexa-cor-branca/p/MLB23995389",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_726537-MLA109481599090_042026-O.webp",
@@ -5900,7 +5905,7 @@
   },
   "panela-eletrica-de-arroz-mondial-500w": {
    "nome": "Panela Elétrica de Arroz Mondial 500W - PE-43-6X",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/2wv54bo",
    "ml": "https://www.mercadolivre.com.br/panela-eletrica-de-arroz-mondial-500w-pe-43-6x/p/MLB16030465",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_867310-MLA99990299109_112025-O.webp",
@@ -5979,7 +5984,7 @@
   },
   "air-fryer-oven-britania-11l-8": {
    "nome": "Air Fryer Oven Britânia 11L 8 Funções 1800W Painel Digital BAF11A",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/1dXy1yN",
    "ml": "https://www.mercadolivre.com.br/air-fryer-oven-britania-11l-8-funcoes-1800w-painel-digital-baf11a/p/MLB62391404",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_788191-MLA105750115584_022026-O.webp",
@@ -5990,7 +5995,7 @@
   },
   "cafeteira-nespresso-essenza-mini-preta-127v": {
    "nome": "Cafeteira Nespresso Essenza Mini Preta 127V",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/2URZQyw",
    "ml": "https://www.mercadolivre.com.br/cafeteira-nespresso-essenza-mini-preta-127v/p/MLB19479467",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_762385-MLA99889045659_112025-O.webp",
@@ -6001,7 +6006,7 @@
   },
   "cafeteira-nespresso-essenza-mini-preta": {
    "nome": "Cafeteira Nespresso Essenza Mini Preta",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/1SHVUvm",
    "ml": "https://www.mercadolivre.com.br/cafeteira-nespresso-essenza-mini-preta/p/MLB15261607",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_764838-MLU76812765496_062024-O.webp",
@@ -6012,7 +6017,7 @@
   },
   "cafeteira-eletrica-ecm20-30-xicaras-efficient": {
    "nome": "Cafeteira Elétrica ECM20 30 Xícaras Efficient Função Manter Aquecido Cor Inox Preta",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/2sizVyZ",
    "ml": "https://www.mercadolivre.com.br/cafeteira-eletrica-ecm20-30-xicaras-efficient-funcao-manter-aquecido-cor-inox-preta-electrolux/p/MLB19784557",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_744545-MLA116380152181_082026-O.webp",
@@ -6023,7 +6028,7 @@
   },
   "cafeteira-espresso-luna-preta-tres-3": {
    "nome": "Cafeteira Espresso Luna Preta - TRES 3 Corações",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/2ZQuHff",
    "ml": "https://www.mercadolivre.com.br/cafeteira-espresso-luna-preta-tres-3-coracoes/p/MLB28203040",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_824355-MLA99481966886_112025-O.webp",
@@ -6266,7 +6271,7 @@
   },
   "panela-de-arroz-eletrica-midea-7": {
    "nome": "Panela De Arroz Elétrica Midea 7 Xícaras Cozimento Á Vapor Com Tampa De Vidro",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/2qmYsvf",
    "ml": "https://www.mercadolivre.com.br/panela-de-arroz-eletrica-midea-7-xicaras-cozimento-a-vapor-com-tampa-de-vidro/p/MLB50247850",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_663052-MLA99972044161_112025-O.webp",
@@ -6277,7 +6282,7 @@
   },
   "panela-de-pressao-eletrica-philco-ppp01p": {
    "nome": "Panela De Pressão Elétrica Philco Ppp01p 6L",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/1RohWZF",
    "ml": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-philco-ppp01p-6l/p/MLB16141679",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_615987-MLA88000407342_072025-O.webp",
@@ -6288,7 +6293,7 @@
   },
   "panela-de-pressao-eletrica-electrolux-5l": {
    "nome": "Panela de Pressão Elétrica Electrolux 5L Cor Inox Efficient por Rita Lobo PCE20",
-   "categoria": "gerais",
+   "categoria": "cozinha",
    "afiliado": "https://meli.la/1DBnEVu",
    "ml": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-electrolux-5l-cor-inox-efficient-por-rita-lobo-pce20/p/MLB16051358",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_883011-MLA94921098264_102025-O.webp",
@@ -6387,7 +6392,7 @@
   },
   "aspirador-de-po-robo-philco-3": {
    "nome": "Aspirador de pó robô philco 3 em 1 pas23 Com Mop Preto",
-   "categoria": "gerais",
+   "categoria": "limpeza",
    "afiliado": "https://meli.la/2kGXUsQ",
    "ml": "https://www.mercadolivre.com.br/aspirador-de-po-robo-philco-3-em-1-pas23-com-mop-preto/p/MLB45423603",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_688438-MLA99935266235_112025-O.webp",
@@ -6420,18 +6425,21 @@
   },
   "robo-aspirador-de-po-wap-robot": {
    "nome": "Robô Aspirador de Pó WAP ROBOT W90 PÉROLA Automático 3 em 1",
-   "categoria": "gerais",
-   "afiliado": "https://meli.la/2oBHb4R",
-   "ml": "https://www.mercadolivre.com.br/robo-aspirador-de-po-wap-robot-w90-perola-automatico-3-em-1/p/MLB37886166",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_757657-MLA99984543749_112025-O.webp",
-   "videos": [],
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/1DHSA3n",
+   "ml": "https://www.mercadolivre.com.br/p/MLB19731776",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_748103-MLA99906601653_112025-F.jpg",
+   "videos": [
+    "casa-robo"
+   ],
    "busca": "robo aspirador de po wap robot w90 perola automatico 3 em 1",
    "vendidos": 10000,
-   "nota": 4.6
+   "nota": 4.6,
+   "atalho": "w90"
   },
   "robo-aspirador-de-po-s40-inteligente": {
    "nome": "Robô Aspirador De Pó S40 Inteligente Xiaomi Vacuum S40",
-   "categoria": "gerais",
+   "categoria": "limpeza",
    "afiliado": "https://meli.la/1fY91Lu",
    "ml": "https://www.mercadolivre.com.br/robo-aspirador-de-po-s40-inteligente-xiaomi-vacuum-s40/p/MLB54775758",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_790539-MLA116486715531_082026-O.webp",
@@ -6441,15 +6449,18 @@
    "nota": 4.9
   },
   "robo-aspirador-mi-robot-vacuum-s40c": {
-   "nome": "Robo aspirador Mi Robot Vacuum S40c Branco 127/220v",
-   "categoria": "gerais",
-   "afiliado": "https://meli.la/22PPHm2",
-   "ml": "https://www.mercadolivre.com.br/robo-aspirador-mi-robot-vacuum-s40c-branco-127220v/p/MLB54458534",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_772094-MLA114806763330_082026-O.webp",
-   "videos": [],
+   "nome": "Robô Aspirador Xiaomi S40C Inteligente Branco Bivolt",
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/2GgRmyB",
+   "ml": "https://www.mercadolivre.com.br/p/MLB63436594",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_795942-MLA117310426121_092026-F.jpg",
+   "videos": [
+    "casa-robo"
+   ],
    "busca": "robo aspirador mi robot vacuum s40c branco 127 220v",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "atalho": "s40c"
   },
   "luminaria-mesa-abajur-quarto-articulavel-com": {
    "nome": "Luminária Mesa Abajur Quarto Articulável Com Garra E Base Cor Da Cúpula Branco Cor Da",
@@ -6519,7 +6530,7 @@
   },
   "robo-aspirador-xiaomi-s20-plus-b108gl": {
    "nome": "Robô Aspirador Xiaomi S20 + Plus B108gl 2024 Branco",
-   "categoria": "gerais",
+   "categoria": "limpeza",
    "afiliado": "https://meli.la/1ZVu7N1",
    "ml": "https://www.mercadolivre.com.br/robo-aspirador-xiaomi-s20-plus-b108gl-2024-branco/p/MLB39108148",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_687498-MLA99506245010_112025-O.webp",
@@ -6530,7 +6541,7 @@
   },
   "robo-aspirador-de-po-inteligente-xiaomi": {
    "nome": "Robô Aspirador De Pó Inteligente Xiaomi Bivolt Branco",
-   "categoria": "gerais",
+   "categoria": "limpeza",
    "afiliado": "https://meli.la/2ETAynb",
    "ml": "https://www.mercadolivre.com.br/robo-aspirador-de-po-inteligente-xiaomi-bivolt-branco/p/MLB40940973",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_707013-MLA99927877625_112025-O.webp",
@@ -6541,7 +6552,7 @@
   },
   "echo-dot-5-geracao-smart-speaker": {
    "nome": "Echo Dot 5ª Geração, Smart Speaker Com Alexa, Branca, Amazon Branco",
-   "categoria": "gerais",
+   "categoria": "casa-inteligente",
    "afiliado": "https://meli.la/1vrHtx4",
    "ml": "https://www.mercadolivre.com.br/echo-dot-5-geracao-smart-speaker-com-alexa-branca-amazon-branco/p/MLB58978915",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_776743-MLA120067213965_102026-O.webp",
@@ -6552,7 +6563,7 @@
   },
   "alexa-amazon-echo-dot-5a-geracao": {
    "nome": "Alexa Amazon Echo Dot 5a Geração Bluetooth Portugues Bi Volt Azul",
-   "categoria": "gerais",
+   "categoria": "casa-inteligente",
    "afiliado": "https://meli.la/2vooDCD",
    "ml": "https://www.mercadolivre.com.br/alexa-amazon-echo-dot-5a-geracao-bluetooth-portugues-bi-volt-azul/p/MLB63800476",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_821901-MLA102932682504_012026-O.webp",
@@ -6563,7 +6574,7 @@
   },
   "echo-dot-5-geracao-assistente-virtual": {
    "nome": "Echo Dot 5ª Geração Assistente Virtual Alexa Branco Amazon",
-   "categoria": "gerais",
+   "categoria": "casa-inteligente",
    "afiliado": "https://meli.la/1MfZELD",
    "ml": "https://www.mercadolivre.com.br/echo-dot-5-geracao-assistente-virtual-alexa-branco-amazon/p/MLB19795012",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_903280-MLA97920997286_112025-O.webp",
@@ -6675,7 +6686,7 @@
   },
   "echo-dot-5-geracao-alto-falante": {
    "nome": "Echo Dot 5ª Geração Alto-falante De 1,73 Branca Amazon",
-   "categoria": "gerais",
+   "categoria": "casa-inteligente",
    "afiliado": "https://meli.la/1c9n9br",
    "ml": "https://www.mercadolivre.com.br/echo-dot-5-geracao-altofalante-de-173-branca-amazon/up/MLBU1975302513",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_948969-MLB85934519429_062025-O.webp",
@@ -6709,14 +6720,17 @@
   },
   "robo-aspirador-xiaomi-vacuum-h50-branco": {
    "nome": "Robô Aspirador Xiaomi Vacuum H50 Branco 220V Original",
-   "categoria": "gerais",
+   "categoria": "limpeza",
    "afiliado": "https://meli.la/2rkrj8c",
    "ml": "https://www.mercadolivre.com.br/robo-aspirador-xiaomi-vacuum-h50-branco-220v-original/p/MLB69227149",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_968455-MLA114824513814_082026-O.webp",
-   "videos": [],
+   "videos": [
+    "casa-robo"
+   ],
    "busca": "robo aspirador xiaomi vacuum h50 branco 220v original",
    "vendidos": 5000,
-   "nota": 4.8
+   "nota": 4.8,
+   "atalho": "h50"
   },
   "teclado-gamer-mecanico-knup-kp-te114": {
    "nome": "Teclado Gamer Mecânico Knup KP-TE114 Opto-Mecânico com Switch Blue RGB Português",
@@ -6913,6 +6927,328 @@
     "xiaomi-comprar-fugir"
    ],
    "busca": "poco f8 pro"
+  },
+  "ar-condicionado-elgin-eco-inverter-iii-12000": {
+   "nome": "Ar-condicionado Elgin Eco Inverter III Wi-Fi 12.000 BTUs Frio 220V",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/1SRnZSG",
+   "ml": "https://www.mercadolivre.com.br/up/MLBU5488139171",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_699729-MLB119359991071_102026-P.webp",
+   "busca": "ar condicionado split inverter 12000 btus",
+   "atalho": "elgin12",
+   "videos": [
+    "casa-ar",
+    "casa-clima-ou-ar"
+   ]
+  },
+  "ar-condicionado-gree-g-side-12000": {
+   "nome": "Ar-condicionado Gree G-Side Auto Inverter 12.000 BTUs Frio 220V",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/1VWFRCn",
+   "ml": "https://www.mercadolivre.com.br/up/MLBU5175218097",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_911741-MLB120498379526_112026-P.webp",
+   "busca": "ar condicionado split inverter 12000 btus",
+   "atalho": "gree12",
+   "videos": [
+    "casa-ar",
+    "casa-clima-ou-ar"
+   ]
+  },
+  "ar-condicionado-lg-dual-inverter-voice-12000": {
+   "nome": "Ar-condicionado LG Dual Inverter Voice +AI 12.000 BTUs Frio 220V",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/33vsi84",
+   "ml": "https://www.mercadolivre.com.br/p/MLB69444067",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_787720-MLA111539319321_052026-F.jpg",
+   "busca": "ar condicionado split inverter 12000 btus",
+   "atalho": "lg12",
+   "videos": [
+    "casa-ar"
+   ]
+  },
+  "ar-condicionado-samsung-windfree-ai-12000": {
+   "nome": "Ar-condicionado Samsung WindFree AI Pro 12.000 BTUs Frio",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/1dc5xFh",
+   "ml": "https://www.mercadolivre.com.br/p/MLB80593129",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_793295-MLA119589322329_102026-F.jpg",
+   "busca": "ar condicionado split inverter 12000 btus",
+   "atalho": "windfree",
+   "videos": [
+    "casa-ar"
+   ]
+  },
+  "ar-condicionado-elgin-eco-inverter-iii-9000": {
+   "nome": "Ar-condicionado Elgin Eco Inverter III Wi-Fi 9.000 BTUs Frio",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/289DVCv",
+   "ml": "https://www.mercadolivre.com.br/p/MLB66154233",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_953350-MLA108032205437_032026-F.jpg",
+   "busca": "ar condicionado split inverter 9000 btus quarto",
+   "atalho": "elgin9"
+  },
+  "ar-condicionado-philco-inverter-9000": {
+   "nome": "Ar-condicionado Philco Inverter 9.000 BTUs Frio PAC9000IFM15",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/1UF36A3",
+   "ml": "https://www.mercadolivre.com.br/p/MLB38166205",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_772957-MLU77420983496_072024-F.jpg",
+   "busca": "ar condicionado split inverter 9000 btus quarto",
+   "atalho": "philco9"
+  },
+  "climatizador-britania-bcl05a": {
+   "nome": "Climatizador Britânia BCL05A 5 L 4 em 1",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/1ahHhRj",
+   "ml": "https://www.mercadolivre.com.br/p/MLB42864715",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_695471-MLA80274525928_112024-F.jpg",
+   "busca": "climatizador de ar",
+   "atalho": "bcl05a",
+   "videos": [
+    "casa-climatizadores",
+    "casa-clima-ou-ar"
+   ]
+  },
+  "climatizador-philco-pcl10qf": {
+   "nome": "Climatizador Philco PCL10QF Quente e Frio",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/2GAwwVZ",
+   "ml": "https://www.mercadolivre.com.br/p/MLB42049809",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_986584-MLA99576442160_122025-F.jpg",
+   "busca": "climatizador de ar aquecedor",
+   "atalho": "pcl10",
+   "videos": [
+    "casa-climatizadores"
+   ]
+  },
+  "climatizador-ventisol-clin16": {
+   "nome": "Climatizador Ventisol CLIN16 16 L 130 W",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/18nzFfs",
+   "ml": "https://www.mercadolivre.com.br/p/MLB26208174",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_665541-MLA91981620699_092025-F.jpg",
+   "busca": "climatizador de ar",
+   "atalho": "clin16",
+   "videos": [
+    "casa-climatizadores"
+   ]
+  },
+  "climatizador-ventisol-clin35-pro": {
+   "nome": "Climatizador Ventisol CLIN35 Pro 35 L",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/2qjspEi",
+   "ml": "https://www.mercadolivre.com.br/p/MLB34920681",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_729237-MLA99950039347_112025-F.jpg",
+   "busca": "climatizador de ar sala",
+   "atalho": "clin35",
+   "videos": [
+    "casa-climatizadores",
+    "casa-clima-ou-ar"
+   ]
+  },
+  "climatizador-ventisol-cli45-pro": {
+   "nome": "Climatizador Industrial Ventisol CLI45 Pro 45 L 210 W",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/1YCdDoJ",
+   "ml": "https://www.mercadolivre.com.br/p/MLB22370299",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_882756-MLA74805955363_022024-F.jpg",
+   "busca": "climatizador de ar industrial varanda",
+   "atalho": "cli45",
+   "videos": [
+    "casa-climatizadores"
+   ]
+  },
+  "robo-aspirador-xiaomi-h40": {
+   "nome": "Robô Aspirador Xiaomi Robot Vacuum H40 com Base Autoesvaziante",
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/2dwjTao",
+   "ml": "https://www.mercadolivre.com.br/p/MLB73196519",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_611684-MLA111969005664_062026-F.jpg",
+   "busca": "robo aspirador de po",
+   "atalho": "h40",
+   "videos": [
+    "casa-robo"
+   ]
+  },
+  "robo-aspirador-xiaomi-h50-pro": {
+   "nome": "Robô Aspirador Xiaomi Robot Vacuum H50 Pro 15.000 Pa",
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/1215T8e",
+   "ml": "https://www.mercadolivre.com.br/p/MLB80525202",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_877335-MLA119269751973_102026-F.jpg",
+   "busca": "robo aspirador de po passa pano",
+   "atalho": "h50pro",
+   "videos": [
+    "casa-robo"
+   ]
+  },
+  "camera-tp-link-tapo-c200": {
+   "nome": "Câmera de Segurança Wi-Fi TP-Link Tapo C200 360° Full HD",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/1ip2PkW",
+   "ml": "https://www.mercadolivre.com.br/p/MLB18593981",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_984810-MLA95712397240_102025-F.jpg",
+   "busca": "camera seguranca wifi interna",
+   "atalho": "c200",
+   "videos": [
+    "casa-cameras"
+   ]
+  },
+  "camera-intelbras-mibo-imx": {
+   "nome": "Câmera de Segurança Wi-Fi Intelbras Mibo iMX",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/1tRKU1p",
+   "ml": "https://www.mercadolivre.com.br/p/MLB22980968",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_708250-MLU77381610967_072024-F.jpg",
+   "busca": "camera seguranca wifi interna",
+   "atalho": "imx",
+   "videos": [
+    "casa-cameras"
+   ]
+  },
+  "camera-tp-link-tapo-c500": {
+   "nome": "Câmera Externa Wi-Fi TP-Link Tapo C500 360° Full HD",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/1h14qJ2",
+   "ml": "https://www.mercadolivre.com.br/p/MLB23037572",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_794417-MLA99985509435_112025-F.jpg",
+   "busca": "camera seguranca wifi externa",
+   "atalho": "c500",
+   "videos": [
+    "casa-cameras"
+   ]
+  },
+  "camera-intelbras-im5-sc": {
+   "nome": "Câmera Externa Wi-Fi Intelbras iM5 SC Full HD",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/155QEWw",
+   "ml": "https://www.mercadolivre.com.br/p/MLB27705742",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_956317-MLA99482016644_112025-F.jpg",
+   "busca": "camera seguranca wifi externa",
+   "atalho": "im5",
+   "videos": [
+    "casa-cameras"
+   ]
+  },
+  "camera-intelbras-mibo-im7-full-color": {
+   "nome": "Câmera Externa Wi-Fi Intelbras Mibo iM7 Full Color 360°",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/2Pq9mRv",
+   "ml": "https://www.mercadolivre.com.br/p/MLB22871027",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_886592-MLA99393712056_112025-F.jpg",
+   "busca": "camera seguranca wifi externa colorida",
+   "atalho": "im7",
+   "videos": [
+    "casa-cameras"
+   ]
+  },
+  "fechadura-digital-intelbras-fr-101": {
+   "nome": "Fechadura Digital de Sobrepor Intelbras FR 101",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/1fG2djS",
+   "ml": "https://www.mercadolivre.com.br/p/MLB20938205",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_985748-MLA113670424044_072026-F.jpg",
+   "busca": "fechadura digital eletronica senha",
+   "atalho": "fr101"
+  },
+  "fechadura-digital-intelbras-fr-201": {
+   "nome": "Fechadura Digital de Sobrepor Intelbras FR 201 (senha e tag)",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/15T2EZx",
+   "ml": "https://www.mercadolivre.com.br/p/MLB20938209",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_620656-MLA99989546237_112025-F.jpg",
+   "busca": "fechadura digital eletronica senha tag",
+   "atalho": "fr201"
+  },
+  "fechadura-digital-intelbras-fr-320": {
+   "nome": "Fechadura Digital de Embutir Intelbras FR 320 (senha e cartão)",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/1DwHj7m",
+   "ml": "https://www.mercadolivre.com.br/p/MLB25556255",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_975009-MLA99453300460_112025-F.jpg",
+   "busca": "fechadura digital eletronica embutir",
+   "atalho": "fr320"
+  },
+  "tomada-inteligente-tapo-p110": {
+   "nome": "Tomada Inteligente Wi-Fi TP-Link Tapo P110 com Medidor de Consumo",
+   "categoria": "casa-inteligente",
+   "afiliado": "https://meli.la/34aTpzG",
+   "ml": "https://www.mercadolivre.com.br/p/MLB37042297",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_924364-MLA99454374196_112025-F.jpg",
+   "busca": "tomada inteligente smart plug alexa",
+   "atalho": "p110"
+  },
+  "tomada-inteligente-positivo-10a": {
+   "nome": "Smart Plug Wi-Fi Positivo Casa Inteligente 10A",
+   "categoria": "casa-inteligente",
+   "afiliado": "https://meli.la/2eChRPc",
+   "ml": "https://www.mercadolivre.com.br/p/MLB19951450",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_703588-MLA114453366637_072026-F.jpg",
+   "busca": "tomada inteligente smart plug alexa",
+   "atalho": "plug"
+  },
+  "lampada-inteligente-tapo-l530e": {
+   "nome": "Lâmpada Inteligente Wi-Fi TP-Link Tapo L530E Colorida",
+   "categoria": "casa-inteligente",
+   "afiliado": "https://meli.la/1LjbdUX",
+   "ml": "https://www.mercadolivre.com.br/p/MLB65246849",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_903852-MLA106512197183_022026-F.jpg",
+   "busca": "lampada inteligente smart alexa rgb",
+   "atalho": "l530e"
+  },
+  "lampada-inteligente-positivo-rgb": {
+   "nome": "Smart Lâmpada Wi-Fi Positivo Casa Inteligente Colorida",
+   "categoria": "casa-inteligente",
+   "afiliado": "https://meli.la/2w5sVvt",
+   "ml": "https://www.mercadolivre.com.br/p/MLB24089518",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_981051-MLA99454060178_112025-F.jpg",
+   "busca": "lampada inteligente smart alexa rgb",
+   "atalho": "lampada"
+  },
+  "controle-universal-positivo-smart": {
+   "nome": "Smart Controle Universal Positivo Casa Inteligente",
+   "categoria": "casa-inteligente",
+   "afiliado": "https://meli.la/2sqLKsJ",
+   "ml": "https://www.mercadolivre.com.br/p/MLB53999261",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_669197-MLA105501646150_012026-F.jpg",
+   "busca": "controle universal infravermelho alexa ar condicionado",
+   "atalho": "controle"
+  },
+  "air-fryer-philco-paf55b-redstone": {
+   "nome": "Air Fryer Philco PAF55B 5,5 L Redstone",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/1882j9h",
+   "ml": "https://www.mercadolivre.com.br/p/MLB49952088",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_653432-MLA85652345293_062025-F.jpg",
+   "busca": "air fryer fritadeira sem oleo",
+   "atalho": "paf55",
+   "videos": [
+    "casa-airfryer"
+   ]
+  },
+  "air-fryer-walita-na130": {
+   "nome": "Air Fryer Philips Walita Série 1000 NA130 6,2 L",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/25ASx3R",
+   "ml": "https://www.mercadolivre.com.br/p/MLB52188249",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_623708-MLA99577999648_122025-F.jpg",
+   "busca": "air fryer fritadeira sem oleo",
+   "atalho": "na130",
+   "videos": [
+    "casa-airfryer"
+   ]
+  },
+  "air-fryer-walita-na341": {
+   "nome": "Air Fryer Philips Walita Série 3000 NA341 7,2 L com Visor",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/2rhJ2T8",
+   "ml": "https://www.mercadolivre.com.br/p/MLB49545031",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_818147-MLA99507423644_112025-F.jpg",
+   "busca": "air fryer fritadeira sem oleo",
+   "atalho": "na341",
+   "videos": [
+    "casa-airfryer"
+   ]
   }
  },
  "paginas": [
@@ -6977,49 +7313,96 @@
    "nome": "Celulares",
    "icone": "📱",
    "banner": "Celulares que valem MUITO a pena",
-   "banner_sub": "Os melhores de cada faixa de preço, do básico ao topo de linha."
+   "banner_sub": "Os melhores de cada faixa de preço, do básico ao topo de linha.",
+   "lado": "tech"
   },
   {
    "id": "tvs",
    "nome": "TVs",
    "icone": "📺",
    "banner": "As TVs que eu compraria hoje",
-   "banner_sub": "4K, QLED e QNED com o preço conferido todo dia."
+   "banner_sub": "4K, QLED e QNED com o preço conferido todo dia.",
+   "lado": "tech"
   },
   {
    "id": "notebooks",
    "nome": "Notebooks",
    "icone": "💻",
    "banner": "Notebooks pra estudar, trabalhar e jogar",
-   "banner_sub": "Do básico pro dia a dia ao gamer com RTX."
+   "banner_sub": "Do básico pro dia a dia ao gamer com RTX.",
+   "lado": "tech"
   },
   {
    "id": "tablets",
    "nome": "Tablets",
    "icone": "📲",
    "banner": "Tablets que valem a pena",
-   "banner_sub": "iPad, Galaxy Tab e Redmi Pad pelo menor preço."
+   "banner_sub": "iPad, Galaxy Tab e Redmi Pad pelo menor preço.",
+   "lado": "tech"
   },
   {
    "id": "vestiveis",
    "nome": "Vestíveis",
    "icone": "⌚",
    "banner": "Smartwatches e fones que valem a pena",
-   "banner_sub": "Amazfit, Galaxy Watch, Apple Watch, JBL e mais pelo menor preço."
+   "banner_sub": "Amazfit, Galaxy Watch, Apple Watch, JBL e mais pelo menor preço.",
+   "lado": "tech"
   },
   {
    "id": "videogames",
    "nome": "Videogames",
    "icone": "🎮",
    "banner": "PlayStation, Xbox e Nintendo",
-   "banner_sub": "Os consoles com o melhor preço no Mercado Livre."
+   "banner_sub": "Os consoles com o melhor preço no Mercado Livre.",
+   "lado": "tech"
   },
   {
    "id": "gerais",
    "nome": "Achados gerais",
    "icone": "🛒",
    "banner": "Achados que valem cada centavo",
-   "banner_sub": "Air fryer, fones, caixas de som, casa e mais: os mais vendidos e bem avaliados."
+   "banner_sub": "Air fryer, fones, caixas de som, casa e mais: os mais vendidos e bem avaliados.",
+   "lado": "tech"
+  },
+  {
+   "id": "ar-e-clima",
+   "nome": "Ar e clima",
+   "icone": "❄️",
+   "lado": "casa",
+   "banner": "Verão sem susto na conta de luz",
+   "banner_sub": "Ar-condicionado, climatizador e ventilador que valem a pena."
+  },
+  {
+   "id": "limpeza",
+   "nome": "Limpeza",
+   "icone": "🧹",
+   "lado": "casa",
+   "banner": "A casa limpa sem você pegar na vassoura",
+   "banner_sub": "Robôs aspiradores do básico ao que lava e seca o pano sozinho."
+  },
+  {
+   "id": "cozinha",
+   "nome": "Cozinha",
+   "icone": "🍳",
+   "lado": "casa",
+   "banner": "Air fryer e cozinha que valem a pena",
+   "banner_sub": "Air fryer, cafeteira, liquidificador e panela elétrica pelo menor preço."
+  },
+  {
+   "id": "seguranca",
+   "nome": "Segurança",
+   "icone": "🔒",
+   "lado": "casa",
+   "banner": "Sua casa vigiada pelo celular",
+   "banner_sub": "Câmeras Wi-Fi e fechaduras digitais de marcas que respondem o cliente."
+  },
+  {
+   "id": "casa-inteligente",
+   "nome": "Casa inteligente",
+   "icone": "💡",
+   "lado": "casa",
+   "banner": "Casa inteligente gastando pouco",
+   "banner_sub": "Alexa, tomada, lâmpada e controle universal para começar."
   }
  ],
  "videos": {
@@ -7050,6 +7433,42 @@
   "samsung10": {
    "titulo": "5 Galaxy pra COMPRAR e 5 pra FUGIR em 2026",
    "url": "https://www.youtube.com/watch?v=mEru4MiwKKI"
+  },
+  "casa-airfryer": {
+   "titulo": "A Melhor Air Fryer de 2026 NÃO é a Mais Cara!",
+   "url": "",
+   "lado": "casa",
+   "aba": "Air fryer"
+  },
+  "casa-cameras": {
+   "titulo": "NÃO Compre Câmera de Segurança Sem Saber Disso em 2026",
+   "url": "",
+   "lado": "casa",
+   "aba": "Câmeras"
+  },
+  "casa-robo": {
+   "titulo": "Qual Robô Aspirador Comprar em 2026? Os 5 que Valem a Pena",
+   "url": "",
+   "lado": "casa",
+   "aba": "Robô aspirador"
+  },
+  "casa-climatizadores": {
+   "titulo": "Os 5 Melhores Climatizadores Custo-Benefício em 2026",
+   "url": "",
+   "lado": "casa",
+   "aba": "Climatizadores"
+  },
+  "casa-ar": {
+   "titulo": "O Melhor Ar-Condicionado de 2026 NÃO é o Mais Caro!",
+   "url": "",
+   "lado": "casa",
+   "aba": "Ar-condicionado"
+  },
+  "casa-clima-ou-ar": {
+   "titulo": "Climatizador ou Ar-Condicionado: Qual Vale a Pena em 2026?",
+   "url": "",
+   "lado": "casa",
+   "aba": "Climatizador ou ar?"
   }
  }
 }

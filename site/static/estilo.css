@@ -79,6 +79,12 @@ h1, h2, h3 { margin: 0; line-height: 1.15; }
 .cats a { text-decoration: none; font-size: 14px; font-weight: 600; padding: 6px 12px; border-radius: 999px; white-space: nowrap; color: var(--suave); background: var(--cartao); border: 1px solid var(--linha); }
 .cats a:hover { color: var(--texto); }
 .cats a.ativo { background: var(--amarelo); color: #000; border-color: var(--amarelo); }
+/* chave Tech | Casa: cada lado é uma vitrine própria (matheusqec.com.br e matheusqec.com.br/casa) */
+.lado-chave { display: inline-flex; flex-shrink: 0; gap: 2px; padding: 3px; background: var(--cartao); border: 1px solid var(--linha); border-radius: 999px; }
+.lado-chave a { display: inline-flex; align-items: center; justify-content: center; gap: 6px; text-decoration: none; font-family: var(--titulo);
+  font-size: 14px; font-weight: 600; color: var(--suave); padding: 6px 14px; border-radius: 999px; white-space: nowrap; }
+.lado-chave a:hover { color: var(--texto); }
+.lado-chave a[aria-current="page"] { background: var(--amarelo); color: #000; }
 
 /* ---------- carrossel de banners ---------- */
 .carrossel { position: relative; margin-top: 18px; }
@@ -130,6 +136,14 @@ h1, h2, h3 { margin: 0; line-height: 1.15; }
 .trilha { margin: 20px 0 0; font-size: 14px; color: var(--suave); }
 .trilha a { color: var(--acento); text-decoration: none; }
 .vazio { text-align: center; color: var(--suave); padding: 40px 0; }
+/* "Dos vídeos do canal" (lado Casa): título do vídeo escolhido nas abinhas */
+.video-atual { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: -4px 0 14px; color: var(--suave); font-size: 14px; }
+.video-atual b { color: var(--texto); font-family: var(--titulo); }
+.video-atual b::before { content: "▶ "; color: var(--acento); }
+.video-atual a { color: var(--acento); font-weight: 600; text-decoration: none; }
+.ponte { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin: 28px 0; padding: 14px 18px;
+  border: 1px dashed var(--linha); border-radius: var(--raio); color: var(--suave); }
+.ponte a { color: var(--acento); font-weight: 700; text-decoration: none; }
 
 /* ---------- página de categoria: ordenar + filtros ---------- */
 .cat-topo { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin: 10px 0 16px; }
@@ -225,6 +239,8 @@ summary.filtros-topo::-webkit-details-marker { display: none; }
 @media (max-width: 720px) {
   .topo-linha { flex-wrap: wrap; gap: 10px; }
   .busca { order: 3; flex-basis: 100%; max-width: none; }
+  .lado-chave { order: 2; flex-basis: 100%; }
+  .lado-chave a { flex: 1; padding: 7px 10px; }
   .marca { font-size: 15px; gap: 8px; }
   .marca img { width: 34px; height: 34px; }
   .temas button { width: 30px; height: 30px; }

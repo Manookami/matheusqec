@@ -200,6 +200,22 @@ def lista_videos(p):
     return [v] if isinstance(v, str) else list(v)  # o hub às vezes grava um vídeo só como texto
 
 
+# ---------- lados do site: Tech (matheusqec.com.br) e Casa (matheusqec.com.br/casa) ----------
+LADOS = ("tech", "casa")
+
+
+def lado_da_categoria(cat_id, produtos):
+    """Cada categoria pertence a um lado ("lado" no produtos.json); sem marcação = Tech."""
+    for c in produtos["categorias"]:
+        if c["id"] == cat_id:
+            return c.get("lado") or "tech"
+    return "tech"
+
+
+def lado_do_produto(pid, produtos):
+    return lado_da_categoria(produtos["produtos"][pid].get("categoria"), produtos)
+
+
 def pesos_categoria(produtos):
     """Categoria que o canal mais cobre vem primeiro: conta em quantos vídeos cada categoria aparece.
     Achados gerais ficam sempre por último."""

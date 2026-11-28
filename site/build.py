@@ -13,7 +13,8 @@ from html import escape
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "robo"))
-from comum import ARQ_PRECOS, ARQ_PRODUTOS, atalho, ler_json, link_produto, quedas, reais, relevancia, resumo_preco  # noqa: E402
+from comum import (ARQ_PRECOS, ARQ_PRODUTOS, atalho, lado_do_produto, ler_json, link_produto, lista_videos,  # noqa: E402
+                   quedas, reais, relevancia, resumo_preco)
 
 AQUI = Path(__file__).resolve().parent
 DIST = Path(os.environ.get("QEC_DIST") or AQUI / "dist")
@@ -50,6 +51,27 @@ def preco_html(valor):
     return f'<span class="moeda">R$</span>{inteiro}' + (f"<sup>{cent:02d}</sup>" if cent else "")
 
 
+# ---------- os dois lados do site ----------
+# Tech = matheusqec.com.br (canal principal) e Casa = matheusqec.com.br/casa (canal Casa). Cada lado tem início, ofertas,
+# busca e abas próprios, e todo link interno de uma página aponta para o mesmo lado: quem entra pela Casa só sai dela
+# pela chave Tech | Casa do topo.
+
+def raiz(lado):
+    return "/casa/" if lado == "casa" else "/"
+
+
+def cats_do_lado(dados, lado):
+    return [c for c in dados["categorias"] if (c.get("lado") or "tech") == lado]
+
+
+def url_cat(c):
+    return f'{raiz(c.get("lado") or "tech")}{c["id"]}/'
+
+
+def do_lado(pids, dados, lado):
+    return [p for p in pids if lado_do_produto(p, dados) == lado]
+
+
 def imagem(pid, dados, precos):
     return dados["produtos"][pid].get("imagem") or precos.get(pid, {}).get("imagem") or "/static/avatar.webp"
 
@@ -82,7 +104,7 @@ def cartao(pid, dados, precos):
     else:
         valor = '<div class="esgotado">Ver preço no Mercado Livre</div>'
     busca = f"{prod['nome']} {prod.get('busca', '')}".lower()
-    atributos = (f'data-busca="{e(busca)}" data-cat="{e(prod.get("categoria"))}" '
+    atributos = (f'data-busca="{e(busca)}" data-cat="{e(prod.get("categoria"))}" data-videos="{e(" ".join(lista_videos(prod)))}" '
                  f'data-preco="{r["atual"] if r and not esgotado else ""}" data-desc="{r["desconto"] if r and not esgotado else 0}"')
     return f"""<a class="card" href="{e(url)}" target="_blank" rel="sponsored nofollow noopener" {atributos}>
   {fita}<div class="card-foto"><img src="{e(imagem(pid, dados, precos))}" alt="{e(prod['nome'])}" loading="lazy" width="300" height="300"></div>
@@ -97,12 +119,19 @@ def grade(pids, dados, precos):
 
 # ---------- moldura da página ----------
 
-def pagina(titulo, corpo, dados, descricao="", caminho="/", ativo=""):
+def pagina(titulo, corpo, dados, descricao="", caminho="/", ativo="", lado="tech"):
     site = dados["site"]
     url = site["url"].rstrip("/") + caminho
+    casa = lado == "casa"
+    r = raiz(lado)
+    youtube = site.get("youtube_casa") if casa and site.get("youtube_casa") else site["youtube"]
     cats = "".join(
-        f'<a href="/{c["id"]}/" class="{"ativo" if c["id"] == ativo else ""}">{c["icone"]} {e(c["nome"])}</a>'
-        for c in dados["categorias"])
+        f'<a href="{url_cat(c)}" class="{"ativo" if c["id"] == ativo else ""}">{c["icone"]} {e(c["nome"])}</a>'
+        for c in cats_do_lado(dados, lado))
+    aqui = ' aria-current="page"'
+    chave = ('<nav class="lado-chave" aria-label="Escolher a vitrine">'
+             f'<a href="/"{"" if casa else aqui}>📱 Tech</a><a href="/casa/"{aqui if casa else ""}>🏠 Casa</a></nav>')
+    dica = "Buscar ar-condicionado, air fryer, robô…" if casa else "Buscar celular, TV, notebook…"
     precos = ler_json(ARQ_PRECOS)
     datas = sorted(p.get("atualizado", "") for p in precos.values() if p.get("atualizado"))
     conferido = ""
@@ -129,24 +158,25 @@ try {{ var t = localStorage.getItem('tema'); if (t === 'claro' || t === 'escuro'
 </head><body>
 <header class="topo">
   <div class="envolve topo-linha">
-    <a class="marca" href="/"><img src="/static/avatar.webp" alt="" width="44" height="44"><b>Qual Eu <span>Compro?</span></b></a>
-    <form class="busca" action="/busca/" role="search"><input name="q" type="search" placeholder="Buscar celular, TV, notebook…" aria-label="Buscar">
+    <a class="marca" href="{r}"><img src="/static/avatar.webp" alt="" width="44" height="44"><b>Qual Eu <span>Compro?</span></b></a>
+    {chave}
+    <form class="busca" action="{r}busca/" role="search"><input name="q" type="search" placeholder="{dica}" aria-label="Buscar">
     <button aria-label="Buscar">{ICONE_BUSCA}</button></form>
     <div class="temas" role="group" aria-label="Tema">
       <button data-tema="claro" title="Modo claro" aria-label="Modo claro">{ICONE_SOL}</button>
       <button data-tema="sistema" title="Seguir o sistema" aria-label="Seguir o sistema">{ICONE_TELA}</button>
       <button data-tema="escuro" title="Modo escuro" aria-label="Modo escuro">{ICONE_LUA}</button>
     </div>
-    <a class="yt" href="{e(site['youtube'])}" target="_blank" rel="noopener">{ICONE_PLAY}<span>Ver o canal</span></a>
+    <a class="yt" href="{e(youtube)}" target="_blank" rel="noopener">{ICONE_PLAY}<span>Ver o canal</span></a>
   </div>
   <div class="envolve cats-caixa"><button class="cats-seta esq" type="button" aria-label="Ver abas anteriores" hidden>‹</button>
-  <nav class="cats"><a href="/" class="{'ativo' if ativo == 'inicio' else ''}">🏠 Início</a><a href="/ofertas/" class="{'ativo' if ativo == 'ofertas' else ''}">🔥 Ofertas</a>{cats}</nav>
+  <nav class="cats"><a href="{r}" class="{'ativo' if ativo == 'inicio' else ''}">🏠 Início</a><a href="{r}ofertas/" class="{'ativo' if ativo == 'ofertas' else ''}">🔥 Ofertas</a>{cats}</nav>
   <button class="cats-seta dir" type="button" aria-label="Ver mais abas" hidden>›</button></div>
 </header>
 <main class="envolve">{corpo}</main>
 <footer class="rodape"><div class="envolve">
-  <p><b>Qual Eu Compro?</b> · {e(site.get('descricao'))}
-  <a href="{e(site['youtube'])}" target="_blank" rel="noopener">Ver o canal no YouTube →</a></p>
+  <p><b>Qual Eu Compro?</b> · {e(site.get('descricao_casa') if casa else site.get('descricao'))}
+  <a href="{e(youtube)}" target="_blank" rel="noopener">Ver o canal no YouTube →</a></p>
   <p class="miudo">Os botões levam ao Mercado Livre pelo link de afiliado do Matheus: se você comprar, ele ganha uma
   comissão e você não paga nada a mais. {conferido} O preço final é sempre o que aparece no Mercado Livre.</p>
 </div></footer>
@@ -168,12 +198,16 @@ def escolhidos(pids, dados, precos, n):
     return sorted(pids, key=chave)[:n]
 
 
-def slide_marca(dados):
+def slide_marca(dados, lado="tech"):
     site = dados["site"]
+    if lado == "casa":
+        titulo, desc = "Eu pesquiso.<br><span>Sua casa agradece.</span>", site.get("descricao_casa")
+    else:
+        titulo, desc = "Eu pesquiso.<br><span>Você compra certo.</span>", site.get("descricao")
     return f"""<div class="slide slide-marca">
   <div class="marca-texto"><span class="tarja">Matheus · Qual Eu Compro?</span>
-  <h1>Eu pesquiso.<br><span>Você compra certo.</span></h1></div>
-  <p class="descricao">{e(site.get('descricao'))}</p>
+  <h1>{titulo}</h1></div>
+  <p class="descricao">{e(desc)}</p>
   <img class="avatar" src="/static/avatar.webp" alt="Avatar do Matheus" width="150" height="150">
 </div>"""
 
@@ -188,7 +222,7 @@ def slide_categoria(c, dados, precos):
     # "a partir de": o mais barato que ainda faz sentido na categoria (acessório perdido não conta)
     menor = min(v for v in valores if v >= mediana * 0.15)
     fotos = "".join(f'<span class="mini"><img src="{e(imagem(p, dados, precos))}" alt="" loading="lazy"></span>' for p in top)
-    return f"""<a class="slide slide-cat" href="/{c['id']}/">
+    return f"""<a class="slide slide-cat" href="{url_cat(c)}">
   <div class="slide-texto"><span class="tarja">{c['icone']} {e(c['nome'])}</span>
   <h2>{e(c.get('banner') or c['nome'])}</h2><p>{e(c.get('banner_sub'))}</p>
   <span class="slide-cta">A partir de <b>{reais(menor)}</b> · Ver todos →</span></div>
@@ -196,8 +230,8 @@ def slide_categoria(c, dados, precos):
 </a>"""
 
 
-def carrossel(dados, precos):
-    slides = [slide_marca(dados)] + [s for c in dados["categorias"] if (s := slide_categoria(c, dados, precos))]
+def carrossel(dados, precos, lado="tech"):
+    slides = [slide_marca(dados, lado)] + [s for c in cats_do_lado(dados, lado) if (s := slide_categoria(c, dados, precos))]
     pontos = "".join(f'<button aria-label="Banner {i + 1}"></button>' for i in range(len(slides)))
     return f"""<section class="carrossel" aria-roledescription="carrossel">
   <div class="trilho">{''.join(slides)}</div>
@@ -213,38 +247,68 @@ def secao(titulo, pids, dados, precos, link=None, sid="", extra=""):
             f'{grade(pids, dados, precos)}</section>')
 
 
-def gerar_home(dados, precos):
-    todos = list(dados["produtos"])
+def secao_videos(pids, dados, precos):
+    """Lado Casa: os produtos de cada vídeo do canal, com uma abinha por vídeo (o mais novo primeiro).
+    Vídeo novo = o último cadastrado em dados["videos"] com "lado": "casa"."""
+    vids = [(k, v) for k, v in dados.get("videos", {}).items() if v.get("lado") == "casa"][::-1]
+    usados = [(k, v) for k, v in vids if any(k in lista_videos(dados["produtos"][p]) for p in pids)]
+    if not usados:
+        return ""
+    dentro = [p for p in pids if any(k in lista_videos(dados["produtos"][p]) for k, _ in usados)]
+    abas = ('<div class="abas" data-abas="videos">' + "".join(
+        f'<button class="{"ativo" if i == 0 else ""}" data-video="{e(k)}" data-titulo="{e(v["titulo"])}" data-url="{e(v.get("url"))}">'
+        f'{e(v.get("aba") or v["titulo"])}</button>' for i, (k, v) in enumerate(usados)) + "</div>")
+    k0, v0 = usados[0]
+    info = (f'<p class="video-atual" data-video-atual="videos"><b>{e(v0["titulo"])}</b>'
+            f'<a href="{e(v0.get("url") or "#")}" target="_blank" rel="noopener"{"" if v0.get("url") else " hidden"}>Ver o vídeo →</a></p>')
+    return (f'<section class="secao" data-secao="videos"><div class="secao-topo"><h2>🎬 Dos vídeos do canal</h2>{abas}</div>'
+            f'{info}{grade(dentro, dados, precos)}</section>')
+
+
+def gerar_home(dados, precos, lado="tech"):
+    todos = do_lado(list(dados["produtos"]), dados, lado)
+    cats = cats_do_lado(dados, lado)
     com_preco = [p for p in todos if preco_hoje(p, dados, precos)]
     em_queda = [p for p in com_preco if (resumo_valido(p, dados, precos) or {}).get("desconto", 0) >= FITA_MINIMA]
     # destaques: primeiro os relevantes que estão com desconto real, depois completa com os do canal
     destaques = (escolhidos(em_queda, dados, precos, 10)
                  + [p for p in escolhidos(com_preco, dados, precos, 10) if p not in em_queda])[:10]
     abas = ('<div class="abas" data-abas="destaques"><button class="ativo" data-cat="">Todos</button>'
-            + "".join(f'<button data-cat="{c["id"]}">{e(c["nome"])}</button>' for c in dados["categorias"]
+            + "".join(f'<button data-cat="{c["id"]}">{e(c["nome"])}</button>' for c in cats
                       if any(dados["produtos"][p]["categoria"] == c["id"] for p in destaques))
             + "</div>")
     canal = [p for p in escolhidos(todos, dados, precos, len(todos)) if dados["produtos"][p].get("videos")]
-    corpo = carrossel(dados, precos) + secao("🔥 Destaques", destaques, dados, precos, sid="destaques", extra=abas)
-    corpo += secao("⭐ Recomendados no canal", canal, dados, precos, sid="canal")
-    for c in dados["categorias"]:
+    corpo = carrossel(dados, precos, lado)
+    if lado == "casa":  # quem vem de um vídeo do Casa acha logo o produto que acabou de ver
+        corpo += secao_videos(canal, dados, precos)
+    corpo += secao("🔥 Destaques", destaques, dados, precos, sid="destaques", extra=abas)
+    if lado != "casa":
+        corpo += secao("⭐ Recomendados no canal", canal, dados, precos, sid="canal")
+    for c in cats:
         pids = escolhidos([p for p in todos if dados["produtos"][p].get("categoria") == c["id"]], dados, precos, 999)
         # na página inicial só uma vitrine de cada categoria; o resto fica na página dela
         corpo += secao(f'{c["icone"]} {e(c["nome"])} <small>{len(pids)} produtos</small>', pids[:POR_SECAO],
-                       dados, precos, f'/{c["id"]}/', c["id"])
+                       dados, precos, url_cat(c), c["id"])
+    if lado == "casa":
+        return pagina("Qual Eu Compro? Casa · as indicações do Matheus para a sua casa", corpo, dados,
+                      "Ar-condicionado, climatizador, air fryer, robô aspirador, câmeras e casa inteligente indicados no canal "
+                      "Qual Eu Compro? Casa, com o preço de hoje no Mercado Livre.", "/casa/", "inicio", "casa")
     return pagina("Qual Eu Compro? · as indicações do Matheus com o menor preço", corpo, dados,
                   "Celulares, TVs, notebooks, tablets, videogames e smartwatches indicados no canal Qual Eu Compro, com o preço de hoje no Mercado Livre.",
                   ativo="inicio")
 
 
-def gerar_busca(dados, precos):
-    """Todos os produtos numa página só; o loja.js mostra apenas os que batem com ?q=."""
-    pids = list(dados["produtos"])
-    corpo = f"""<p class="trilha"><a href="/">Início</a> › Busca</p>
+def gerar_busca(dados, precos, lado="tech"):
+    """Todos os produtos numa página só; o loja.js mostra apenas os que batem com ?q=. A busca acha produto dos
+    dois lados (quem procura "air fryer" no Tech também encontra), mas os do lado atual vêm primeiro."""
+    pids = sorted(dados["produtos"], key=lambda p: lado_do_produto(p, dados) != lado)
+    r = raiz(lado)
+    corpo = f"""<p class="trilha"><a href="{r}">Início</a> › Busca</p>
 <div class="cat-topo"><h1>🔍 <span data-termo>Buscar</span> <small><span data-contagem>0</span> produtos</small></h1>{ORDENS}</div>
 <div class="cat-corpo">{filtros(pids, dados, precos)}
 <div data-busca-pagina>{grade(pids, dados, precos)}<p id="vazio" class="vazio" hidden>Nenhum produto encontrado. Tente outra palavra.</p></div></div>"""
-    return pagina("Buscar · Qual Eu Compro?", corpo, dados, "Busque entre todos os produtos do Qual Eu Compro?", "/busca/")
+    return pagina("Buscar · Qual Eu Compro?", corpo, dados, "Busque entre todos os produtos do Qual Eu Compro?",
+                  f"{r}busca/", lado=lado)
 
 
 def faixas_preco(valores):
@@ -282,26 +346,36 @@ ORDENS = '''<div class="ordem" role="group" aria-label="Ordenar por"><span>Orden
 
 def gerar_categoria(c, dados, precos):
     pids = escolhidos([p for p in dados["produtos"] if dados["produtos"][p].get("categoria") == c["id"]], dados, precos, 999)
-    corpo = f"""<p class="trilha"><a href="/">Início</a> › {e(c["nome"])}</p>
+    lado = c.get("lado") or "tech"
+    corpo = f"""<p class="trilha"><a href="{raiz(lado)}">Início</a> › {e(c["nome"])}</p>
 <div class="cat-topo"><h1>{c["icone"]} {e(c["nome"])} <small><span data-contagem>{len(pids)}</span> de {len(pids)} produtos</small></h1>{ORDENS}</div>
 <div class="cat-corpo">{filtros(pids, dados, precos)}
 <div>{grade(pids, dados, precos)}<p id="vazio" class="vazio" hidden>Nenhum produto com esses filtros.</p></div></div>"""
     return pagina(f'{c["nome"]} · Qual Eu Compro?', corpo, dados,
-                  f'{c["nome"]} indicados no canal Qual Eu Compro com o preço de hoje.', f'/{c["id"]}/', c["id"])
+                  f'{c["nome"]} indicados no canal Qual Eu Compro com o preço de hoje.', url_cat(c), c["id"], lado)
 
 
-def gerar_ofertas(dados, precos):
-    pids = [p for p in escolhidos(list(dados["produtos"]), dados, precos, 999)
+def gerar_ofertas(dados, precos, lado="tech"):
+    todos = do_lado(list(dados["produtos"]), dados, lado)
+    pids = [p for p in escolhidos(todos, dados, precos, 999)
             if (resumo_valido(p, dados, precos) or {}).get("desconto", 0) >= FITA_MINIMA]
     caiu = escolhidos([q["produto"] for q in quedas(dados, precos)
-                       if q["produto"] not in pids and resumo_valido(q["produto"], dados, precos)], dados, precos, 999)
-    corpo = '<p class="trilha"><a href="/">Início</a> › Ofertas</p>'
+                       if q["produto"] in todos and q["produto"] not in pids and resumo_valido(q["produto"], dados, precos)],
+                      dados, precos, 999)
+    r = raiz(lado)
+    corpo = f'<p class="trilha"><a href="{r}">Início</a> › Ofertas</p>'
     corpo += secao(f"🔥 Preço caiu de verdade <small>{len(pids)} produtos</small>", pids, dados, precos, sid="ofertas")
     corpo += secao("📉 Caiu nos últimos dias", caiu, dados, precos, sid="caiu")
     if not pids and not caiu:
         corpo += ('<div class="painel vazio-ofertas"><h3>Nenhuma queda de preço de verdade agora</h3>'
                   '<p>Aqui só entra produto cujo preço caiu em relação ao que ele custou nos últimos 30 dias. '
                   'O "de R$ X por R$ Y" dos anúncios não conta.</p></div>')
+    if lado == "casa":  # ponte discreta para quem também quer ver celular
+        corpo += ('<p class="ponte"><span>Procurando celular, TV ou notebook em oferta?</span>'
+                  '<a href="/ofertas/">Ver ofertas de tecnologia →</a></p>')
+        return pagina("Ofertas de casa · Qual Eu Compro?", corpo, dados,
+                      "Ar-condicionado, air fryer, robô aspirador e outros itens de casa indicados no canal que baixaram de preço de verdade.",
+                      "/casa/ofertas/", "ofertas", "casa")
     return pagina("Ofertas · Qual Eu Compro?", corpo, dados,
                   "Os produtos indicados no canal Qual Eu Compro que baixaram de preço de verdade.", "/ofertas/", "ofertas")
 
@@ -402,7 +476,7 @@ border-radius:8px;text-decoration:none}}</style>
 def main():
     dados = ler_json(ARQ_PRODUTOS)
     precos = ler_json(ARQ_PRECOS)
-    reservados = ({"static", "ofertas", "busca", "ir", "index.html", "404.html"} | {pg["slug"] for pg in dados["paginas"]}
+    reservados = ({"static", "ofertas", "busca", "ir", "casa", "index.html", "404.html"} | {pg["slug"] for pg in dados["paginas"]}
                   | {c["id"] for c in dados["categorias"]})
     atalhos = {}
     for pid in dados["produtos"]:
@@ -417,9 +491,11 @@ def main():
         shutil.copy(f, DIST / "static" / f.name)
 
     arquivos = {"index.html": gerar_home(dados, precos), "ofertas/index.html": gerar_ofertas(dados, precos),
-                "busca/index.html": gerar_busca(dados, precos)}
+                "busca/index.html": gerar_busca(dados, precos),
+                "casa/index.html": gerar_home(dados, precos, "casa"), "casa/ofertas/index.html": gerar_ofertas(dados, precos, "casa"),
+                "casa/busca/index.html": gerar_busca(dados, precos, "casa")}
     for c in dados["categorias"]:
-        arquivos[f"{c['id']}/index.html"] = gerar_categoria(c, dados, precos)
+        arquivos[url_cat(c).strip("/") + "/index.html"] = gerar_categoria(c, dados, precos)
     for pg in dados["paginas"]:
         arquivos[f"{pg['slug']}/index.html"] = gerar_analise(pg, dados, precos)
     for pid in dados["produtos"]:
@@ -431,7 +507,8 @@ def main():
         (DIST / nome).write_text(html, encoding="utf-8")
 
     base = dados["site"]["url"].rstrip("/")
-    urls = ([base + "/", base + "/ofertas/"] + [f"{base}/{c['id']}/" for c in dados["categorias"]]
+    urls = ([base + "/", base + "/ofertas/", base + "/casa/", base + "/casa/ofertas/"]
+            + [base + url_cat(c) for c in dados["categorias"]]
             + [f"{base}/{pg['slug']}/" for pg in dados["paginas"]])
     (DIST / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                       + "".join(f"<url><loc>{u}</loc><lastmod>{date.today()}</lastmod></url>" for u in urls)

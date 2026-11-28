@@ -209,11 +209,37 @@ confere("50% OFF" not in home, "o '50% OFF' do anúncio do ML não aparece no si
 busca = (dist / "busca" / "index.html").read_text(encoding="utf-8")
 confere(busca.count('class="card"') == len(produtos["produtos"]), f"página de busca tem todos os {len(produtos['produtos'])} produtos")
 confere(home.count('class="card"') < len(produtos["produtos"]), "página inicial mostra só uma vitrine de cada categoria")
-confere(all((dist / c["id"] / "index.html").exists() for c in produtos["categorias"]), "uma página por categoria")
+confere(all((dist / ("casa/" if c.get("lado") == "casa" else "") / c["id"] / "index.html").exists()
+             for c in produtos["categorias"]), "uma página por categoria (as do Casa em /casa/)")
 confere('class="carrossel"' in home and home.count('class="slide ') >= 2, "página inicial tem carrossel com vários banners")
 confere(produtos["site"]["descricao"] in home, "banner principal mostra a descrição do canal")
 cat = (dist / "celulares" / "index.html").read_text(encoding="utf-8")
 confere('name="faixa"' in cat and 'data-ordem="menor"' in cat, "categoria tem filtro de preço e ordenação")
+
+# ---- os dois lados: Tech (/) e Casa (/casa/) ----
+lado_cat = {c["id"]: c.get("lado") or "tech" for c in produtos["categorias"]}
+if "casa" in lado_cat.values():
+    casa_home = (dist / "casa" / "index.html").read_text(encoding="utf-8")
+    cats_card = lambda html: set(re.findall(r'class="card"[^>]*data-cat="([^"]*)"', html))
+    confere(cats_card(home) and all(lado_cat.get(c, "tech") == "tech" for c in cats_card(home)),
+            "início Tech só mostra produto de tecnologia (nada de casa)")
+    confere(cats_card(casa_home) and all(lado_cat.get(c) == "casa" for c in cats_card(casa_home)),
+            "início Casa só mostra produto de casa (nada de celular)")
+    confere('href="/casa/" aria-current="page"' in casa_home and 'href="/" aria-current="page"' in home,
+            "chave Tech | Casa marca o lado certo")
+    # quem está na Casa não cai no Tech sem querer: todo link interno de página da Casa fica na Casa
+    # (exceções de propósito: a chave "Tech" e a ponte "ofertas de tecnologia")
+    vazam = []
+    for html in (dist / "casa").rglob("*.html"):
+        txt = re.sub(r'<nav class="lado-chave".*?</nav>', "", html.read_text(encoding="utf-8"), flags=re.S)
+        txt = re.sub(r'<p class="ponte">.*?</p>', "", txt, flags=re.S)
+        for href in re.findall(r'href="(/[^"#?]*)"', txt):
+            if not href.startswith(("/casa/", "/static/")):
+                vazam.append(f"{html.relative_to(dist)} -> {href}")
+    confere(not vazam, "páginas da Casa só levam para a Casa" + (": " + ", ".join(vazam[:5]) if vazam else ""))
+    tech_vazam = [h for h in re.findall(r'href="(/[^"#?]*)"', re.sub(r'<nav class="lado-chave".*?</nav>', "", home, flags=re.S))
+                  if h.startswith("/casa")]
+    confere(not tech_vazam, "início Tech não manda para a Casa (só pela chave)")
 
 # todo link interno aponta para algo que existe
 quebrados = []

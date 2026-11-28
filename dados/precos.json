@@ -43859,108 +43859,6 @@
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_830667-MLB50890345433_072022-F.jpg",
   "fonte": "pagina"
  },
- "robo-aspirador-de-po-wap-robot": {
-  "historico": [
-   {
-    "data": "2026-10-27",
-    "preco": 399
-   },
-   {
-    "data": "2026-11-06",
-    "preco": 399
-   },
-   {
-    "data": "2026-11-07",
-    "preco": 399
-   },
-   {
-    "data": "2026-11-09",
-    "preco": 394
-   },
-   {
-    "data": "2026-11-10",
-    "preco": 394
-   },
-   {
-    "data": "2026-11-11",
-    "preco": 394
-   },
-   {
-    "data": "2026-11-12",
-    "preco": 394
-   },
-   {
-    "data": "2026-11-13",
-    "preco": 394
-   },
-   {
-    "data": "2026-11-14",
-    "preco": 394
-   },
-   {
-    "data": "2026-11-15",
-    "preco": 389.99
-   },
-   {
-    "data": "2026-11-16",
-    "preco": 379.99
-   },
-   {
-    "data": "2026-11-17",
-    "preco": 379.99
-   },
-   {
-    "data": "2026-11-18",
-    "preco": 394
-   },
-   {
-    "data": "2026-11-19",
-    "preco": 394
-   },
-   {
-    "data": "2026-11-20",
-    "preco": 394
-   },
-   {
-    "data": "2026-11-21",
-    "preco": 394
-   },
-   {
-    "data": "2026-11-22",
-    "preco": 394
-   },
-   {
-    "data": "2026-11-23",
-    "preco": 394
-   },
-   {
-    "data": "2026-11-24",
-    "preco": 323.1
-   },
-   {
-    "data": "2026-11-25",
-    "preco": 341.05
-   },
-   {
-    "data": "2026-11-26",
-    "preco": 294.38
-   },
-   {
-    "data": "2026-11-27",
-    "preco": 278.72
-   },
-   {
-    "data": "2026-11-28",
-    "preco": 295.71
-   }
-  ],
-  "preco_original": null,
-  "disponivel": true,
-  "atualizado": "2026-11-28T12:32:36",
-  "frete_gratis": true,
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_757657-MLA99984543749_112025-F.jpg",
-  "fonte": "pagina"
- },
  "mochila-bolsa-para-notebook-15-6": {
   "historico": [
    {
@@ -44161,104 +44059,6 @@
   "atualizado": "2026-11-28T12:32:39",
   "frete_gratis": true,
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_907544-MLA113626006882_072026-F.jpg",
-  "fonte": "pagina"
- },
- "robo-aspirador-mi-robot-vacuum-s40c": {
-  "historico": [
-   {
-    "data": "2026-10-27",
-    "preco": 999.99
-   },
-   {
-    "data": "2026-11-06",
-    "preco": 911.05
-   },
-   {
-    "data": "2026-11-07",
-    "preco": 959
-   },
-   {
-    "data": "2026-11-09",
-    "preco": 999
-   },
-   {
-    "data": "2026-11-10",
-    "preco": 949
-   },
-   {
-    "data": "2026-11-11",
-    "preco": 979
-   },
-   {
-    "data": "2026-11-12",
-    "preco": 1008
-   },
-   {
-    "data": "2026-11-13",
-    "preco": 988
-   },
-   {
-    "data": "2026-11-14",
-    "preco": 1009
-   },
-   {
-    "data": "2026-11-15",
-    "preco": 1015
-   },
-   {
-    "data": "2026-11-16",
-    "preco": 989
-   },
-   {
-    "data": "2026-11-17",
-    "preco": 1015
-   },
-   {
-    "data": "2026-11-18",
-    "preco": 1039
-   },
-   {
-    "data": "2026-11-19",
-    "preco": 1039
-   },
-   {
-    "data": "2026-11-20",
-    "preco": 1019
-   },
-   {
-    "data": "2026-11-21",
-    "preco": 1018
-   },
-   {
-    "data": "2026-11-22",
-    "preco": 1018
-   },
-   {
-    "data": "2026-11-23",
-    "preco": 999
-   },
-   {
-    "data": "2026-11-24",
-    "preco": 1011.0
-   },
-   {
-    "data": "2026-11-25",
-    "preco": 1047.0
-   },
-   {
-    "data": "2026-11-26",
-    "preco": 1007.0
-   },
-   {
-    "data": "2026-11-28",
-    "preco": 1252.0
-   }
-  ],
-  "preco_original": null,
-  "disponivel": true,
-  "atualizado": "2026-11-28T12:32:42",
-  "frete_gratis": true,
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_772094-MLA114806763330_082026-F.jpg",
   "fonte": "pagina"
  },
  "relogio-amazfit-active-2-smartwatch-cinza": {
@@ -56511,5 +56311,377 @@
   "preco_original": null,
   "atualizado": "2026-11-28T12:34:51",
   "fonte": "pagina"
+ },
+ "robo-aspirador-de-po-wap-robot": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 294.31
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:08:57"
+ },
+ "ar-condicionado-elgin-eco-inverter-iii-12000": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 2328.0
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:09:02"
+ },
+ "ar-condicionado-gree-g-side-12000": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 2449.0
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:09:05"
+ },
+ "ar-condicionado-lg-dual-inverter-voice-12000": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 2825.0
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:09:07"
+ },
+ "ar-condicionado-samsung-windfree-ai-12000": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 2399.0
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:09:10"
+ },
+ "ar-condicionado-elgin-eco-inverter-iii-9000": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 1710.0
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:09:12"
+ },
+ "ar-condicionado-philco-inverter-9000": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 2449.0
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:09:15"
+ },
+ "climatizador-britania-bcl05a": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 433.0
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:09:18"
+ },
+ "climatizador-philco-pcl10qf": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 1038.0
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:09:20"
+ },
+ "climatizador-ventisol-clin16": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 517.75
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:09:23"
+ },
+ "climatizador-ventisol-clin35-pro": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 847.71
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:09:25"
+ },
+ "robo-aspirador-xiaomi-h40": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 1958.0
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:09:30"
+ },
+ "robo-aspirador-xiaomi-h50-pro": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 4899.0
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:09:33"
+ },
+ "camera-tp-link-tapo-c200": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 209.0
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:09:35"
+ },
+ "camera-intelbras-mibo-imx": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 146.42
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:09:38"
+ },
+ "camera-tp-link-tapo-c500": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 267.94
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:09:41"
+ },
+ "camera-intelbras-mibo-im7-full-color": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 490.0
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:09:46"
+ },
+ "fechadura-digital-intelbras-fr-101": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 262.28
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:09:49"
+ },
+ "fechadura-digital-intelbras-fr-201": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 779.0
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:09:51"
+ },
+ "fechadura-digital-intelbras-fr-320": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 999.9
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:09:54"
+ },
+ "tomada-inteligente-tapo-p110": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 64.55
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:09:56"
+ },
+ "tomada-inteligente-positivo-10a": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 78.0
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:09:59"
+ },
+ "lampada-inteligente-tapo-l530e": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 57.65
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:10:01"
+ },
+ "lampada-inteligente-positivo-rgb": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 69.48
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:10:04"
+ },
+ "air-fryer-philco-paf55b-redstone": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 394.86
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:10:09"
+ },
+ "air-fryer-walita-na130": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 289.0
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:10:11"
+ },
+ "air-fryer-walita-na341": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 779.9
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:10:14"
+ },
+ "robo-aspirador-mi-robot-vacuum-s40c": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 1190.0
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:10:49"
+ },
+ "climatizador-ventisol-cli45-pro": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 1194.0
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:10:52"
+ },
+ "camera-intelbras-im5-sc": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 172.42
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:10:55"
+ },
+ "controle-universal-positivo-smart": {
+  "historico": [
+   {
+    "data": "2026-11-28",
+    "preco": 35.19
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-11-28T20:10:58"
  }
 }
