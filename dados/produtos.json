@@ -453,8 +453,7 @@
    "busca": "iphone 16e 128 gb preto distribuidor autorizado",
    "vendidos": 10000,
    "nota": 4.9,
-   "atalho": "iphone16e",
-   "afiliado_errado": true
+   "atalho": "iphone16e"
   },
   "iphone-17-256-gb-8-gb": {
    "nome": "iPhone 17 256 GB 8 GB Preto - Distribuidor Autorizado",
@@ -490,8 +489,7 @@
    "videos": [],
    "busca": "apple iphone 15 128 gb azul distribuidor autorizado",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "apple-iphone-16-128-gb-ultramarine": {
    "nome": "Apple iPhone 16 (128 GB) - Ultramarine - Distribuidor Autorizado",
@@ -1293,8 +1291,7 @@
    "ml": "https://www.mercadolivre.com.br/apple-iphone-15-128-gb-preto-distribuidor-autorizado/p/MLB1027172677",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_680991-MLA95497804976_102025-O.webp",
    "videos": [],
-   "busca": "iphone 15 apple",
-   "afiliado_errado": true
+   "busca": "iphone 15 apple"
   },
   "galaxy-a56": {
    "nome": "Samsung Galaxy A56 5G 256GB",
@@ -1304,7 +1301,8 @@
    "ml": "https://www.mercadolivre.com.br/p/MLB47113930",
    "videos": [],
    "busca": "samsung galaxy a56",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_956669-MLA100187157363_122025-O.webp"
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_956669-MLA100187157363_122025-O.webp",
+   "afiliado_errado": true
   },
   "galaxy-a36": {
    "nome": "Samsung Galaxy A36 5G 128GB",
@@ -1454,7 +1452,8 @@
    "videos": [],
    "busca": "smart tv profissional lg 43 full hd processador a5 ger6 ai alexa",
    "vendidos": 50000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smart-tv-aiwa-43-android-full": {
    "nome": "Smart TV AIWA 43” Android Full HD Borda Ultrafina HDR10 Dolby Áudio AWS-TV-43-BL-02-A",
@@ -2515,7 +2514,8 @@
    "videos": [],
    "busca": "notebook asus vivobook 15 intel core i5 1334u 16gb ram 1tb ssd",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-15-6-acer-aspire-go-2": {
    "nome": "Notebook 15.6\" Acer Aspire Go com Tela Full HD Processador Intel Core i5 de 13ª Geração",
@@ -2570,8 +2570,7 @@
    "videos": [],
    "busca": "notebook inspiron i15 i1300 a80p i7 16gb 1tb w11 preto dell",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-samsung-galaxy-book-go-snapdragon": {
    "nome": "Notebook Samsung Galaxy Book Go Snapdragon 7c Kryo 468 Octa-core 4GB RAM 128GB SSD 14\"",
@@ -3874,8 +3873,7 @@
    "videos": [],
    "busca": "fone de ouvido galaxy buds fe grafite",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "samsung-galaxy-buds-3-pro-cinza": {
    "nome": "Samsung Galaxy Buds 3 Pro cinza",
@@ -3897,7 +3895,8 @@
    "videos": [],
    "busca": "fone de ouvido bluetooth samsung galaxy buds 2 com cancelamento de ruido",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "headphone-gamer-havit-h630bt-bluetooth-5": {
    "nome": "Headphone Gamer Havit H630bt Bluetooth 5.3 On-ear 3d 55h Cor Preto",
@@ -4313,8 +4312,7 @@
    "busca": "controlador sem fio gamesir t4 nova lite 2 preto",
    "vendidos": 100,
    "nota": 4.8,
-   "fixado": true,
-   "afiliado_errado": true
+   "fixado": true
   },
   "controlador-de-pc-sem-fio-gamesir": {
    "nome": "Controlador De Pc Sem Fio Gamesir Nova 2 Lite",
@@ -4934,7 +4932,8 @@
    "videos": [],
    "busca": "nintendo switch lite 32gb standard azul",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "controle-sem-fio-dualsense-edge-midnight": {
    "nome": "Controle Sem Fio Dualsense Edge Midnight Black Ps5",
@@ -5240,7 +5239,8 @@
    "videos": [],
    "busca": "jogo grand theft auto v gta 5 ps5 midia fisica",
    "vendidos": 100,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "controle-flydigi-direwolf-3-wireless-1000hz": {
    "nome": "Controle Flydigi Direwolf 3 Wireless 1000Hz PC Switch Android iOS",
@@ -5637,7 +5637,8 @@
    "videos": [],
    "busca": "mochila notebook masculina executiva impermeavel reforcada antifurto usb trabalho faculdade",
    "vendidos": 50000,
-   "nota": 5
+   "nota": 5,
+   "afiliado_errado": true
   },
   "fritadeira-air-fryer-forno-oven-12l": {
    "nome": "Fritadeira Air Fryer Forno Oven 12L, Mondial, 2000W - AFON-12L-BI",
@@ -6079,7 +6080,8 @@
    "videos": [],
    "busca": "carregador portatil power bank turbo i2go 20000mah 20w com display digital",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "carregador-portatil-power-bank-basike-20000mah": {
    "nome": "Carregador Portátil Power Bank Basike 20000mAh 22.5W Rápido Cabos Embutidos Tipo C iPhone",
@@ -7174,7 +7176,8 @@
    "ml": "https://www.mercadolivre.com.br/p/MLB19951450",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_703588-MLA114453366637_072026-F.jpg",
    "busca": "tomada inteligente smart plug alexa",
-   "atalho": "plug"
+   "atalho": "plug",
+   "afiliado_errado": true
   },
   "lampada-inteligente-tapo-l530e": {
    "nome": "Lâmpada Inteligente Wi-Fi TP-Link Tapo L530E Colorida",
