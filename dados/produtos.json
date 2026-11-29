@@ -6269,17 +6269,6 @@
    "vendidos": 10000,
    "nota": 4.9
   },
-  "panela-de-arroz-eletrica-midea-7": {
-   "nome": "Panela De Arroz Elétrica Midea 7 Xícaras Cozimento Á Vapor Com Tampa De Vidro",
-   "categoria": "cozinha",
-   "afiliado": "https://meli.la/2qmYsvf",
-   "ml": "https://www.mercadolivre.com.br/panela-de-arroz-eletrica-midea-7-xicaras-cozimento-a-vapor-com-tampa-de-vidro/p/MLB50247850",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_663052-MLA99972044161_112025-O.webp",
-   "videos": [],
-   "busca": "panela de arroz eletrica midea 7 xicaras cozimento a vapor com tampa",
-   "vendidos": 10000,
-   "nota": 4.9
-  },
   "panela-de-pressao-eletrica-philco-ppp01p": {
    "nome": "Panela De Pressão Elétrica Philco Ppp01p 6L",
    "categoria": "cozinha",
@@ -7249,6 +7238,530 @@
    "videos": [
     "casa-airfryer"
    ]
+  },
+  "aspirador-de-po-sem-fio-arno-x-force-flex-9-60-rh20": {
+   "nome": "Aspirador de Pó Sem Fio Arno X-FORCE FLEX 9.60 RH20",
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/2RniZS5",
+   "ml": "https://www.mercadolivre.com.br/p/MLB45075015",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_685966-MLA99524601684_122025-F.jpg",
+   "busca": "aspirador de po sem fio arno x force flex 9 60 rh20"
+  },
+  "aspirador-de-po-sem-fio-arno-x-pert-7-60-rh6a": {
+   "nome": "Aspirador De Pó Sem Fio Arno X-pert 7.60 Rh6a",
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/31JmMXh",
+   "ml": "https://www.mercadolivre.com.br/p/MLB42517422",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_841227-MLA95658198506_102025-F.jpg",
+   "busca": "aspirador de po sem fio arno x pert 7 60 rh6a"
+  },
+  "aspirador-de-po-vertical-sem-fio-electrolux-ergorapido-2-em": {
+   "nome": "Aspirador de Pó Vertical Sem Fio Electrolux Ergorapido 2 em 1 Cyclone até 21 min",
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/1WNuzqM",
+   "ml": "https://www.mercadolivre.com.br/p/MLB14155420",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_642858-MLA99507570454_112025-F.jpg",
+   "busca": "aspirador de po vertical sem fio electrolux ergorapido 2 em"
+  },
+  "aspirador-de-po-portatil-wap-eco-rapido-com-iluminacao-led-v": {
+   "nome": "Aspirador de Pó Portátil WAP Eco Rápido com Iluminação Led Vertical 2 velocidade",
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/2KcBuHd",
+   "ml": "https://www.mercadolivre.com.br/p/MLB26797984",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_686228-MLA99478894450_112025-F.jpg",
+   "busca": "aspirador de po portatil wap eco rapido com iluminacao led v"
+  },
+  "aspirador-de-po-vertical-e-portatil-wap-high-speed-plus-1350": {
+   "nome": "Aspirador de Pó Vertical e Portátil WAP High Speed Plus 1350W 3 em 1",
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/2RTgBFS",
+   "ml": "https://www.mercadolivre.com.br/p/MLB22511808",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_887734-MLA99375017938_112025-F.jpg",
+   "busca": "aspirador de po vertical e portatil wap high speed plus 1350"
+  },
+  "aspirador-de-po-turbo-cycle-hepa-ap-41-bli-1550w-mondial": {
+   "nome": "Aspirador De Pó Turbo Cycle Hepa AP-41-BLI 1550W Mondial",
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/2MDLFmb",
+   "ml": "https://www.mercadolivre.com.br/p/MLB46014457",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_601803-MLA99525724096_122025-F.jpg",
+   "busca": "aspirador de po turbo cycle hepa ap 41 bli 1550w mondial"
+  },
+  "aspirador-de-agua-e-po-wap-gtw-10-compacto-1400w-10-litros-a": {
+   "nome": "Aspirador De Água e Pó Wap Gtw 10 Compacto 1400w 10 Litros Amarelo",
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/198SPbf",
+   "ml": "https://www.mercadolivre.com.br/p/MLB8923630",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_944970-MLA99949674111_112025-F.jpg",
+   "busca": "aspirador de agua e po wap gtw 10 compacto 1400w 10 litros a"
+  },
+  "aspirador-de-po-e-agua-wap-gtw-inox-15-barril-1700w-com-boca": {
+   "nome": "Aspirador de Pó e Água WAP GTW Inox 15 Barril 1700W com Bocal de Sopro",
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/2KzCb9T",
+   "ml": "https://www.mercadolivre.com.br/p/MLB20862597",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_793058-MLA99918578101_112025-F.jpg",
+   "busca": "aspirador de po e agua wap gtw inox 15 barril 1700w com boca"
+  },
+  "lavadora-de-alta-pressao-aqua-power-mondial-preto-1400w-lap": {
+   "nome": "Lavadora De Alta Pressão Aqua Power Mondial Preto 1400w Lap-04-gy",
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/26GZe36",
+   "ml": "https://www.mercadolivre.com.br/p/MLB69328684",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_650927-MLA120371414079_102026-F.jpg",
+   "busca": "lavadora de alta pressao aqua power mondial preto 1400w lap"
+  },
+  "lavadora-de-alta-pressao-karcher-k5-2100-psi-380l-h-1900w-mo": {
+   "nome": "Lavadora de Alta Pressão Kärcher K5 2100 PSI 380L/h 1900W Motor Indução",
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/2p7RZmq",
+   "ml": "https://www.mercadolivre.com.br/p/MLB18611174",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_937307-MLA120000092598_112026-F.jpg",
+   "busca": "lavadora de alta pressao karcher k5 2100 psi 380l h 1900w mo"
+  },
+  "lavadora-de-alta-pressao-wap-wl4000-2000w-vazao-420l-h-1950": {
+   "nome": "Lavadora de Alta Pressão WAP WL4000 2000W Vazão 420L/h 1950 PSI",
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/1kHzwxX",
+   "ml": "https://www.mercadolivre.com.br/p/MLB26797816",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_900593-MLA115890445705_082026-F.jpg",
+   "busca": "lavadora de alta pressao wap wl4000 2000w vazao 420l h 1950"
+  },
+  "mop-giratorio-fit-flash-limp-com-balde-centrifuga": {
+   "nome": "Mop Giratório Fit Flash Limp com Balde Centrífuga",
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/1UbmAS1",
+   "ml": "https://www.mercadolivre.com.br/p/MLB22914977",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_789483-MLA99405663630_112025-F.jpg",
+   "busca": "mop giratorio fit flash limp com balde centrifuga"
+  },
+  "aspirador-de-po-portatil-wap-handson-50w-com-filtro-hepa-e-a": {
+   "nome": "Aspirador de Pó Portátil WAP Handson 50W com Filtro HEPA e Acessórios",
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/296uj4c",
+   "ml": "https://www.mercadolivre.com.br/p/MLB26797986",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_698810-MLA99453731788_112025-F.jpg",
+   "busca": "aspirador de po portatil wap handson 50w com filtro hepa e a"
+  },
+  "micro-ondas-de-bancada-consul-32l-com-menu-facil-cinza-espel": {
+   "nome": "Micro-ondas de Bancada Consul 32L com Menu Fácil Cinza Espelhado",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/2CguuFq",
+   "ml": "https://www.mercadolivre.com.br/p/MLB19310684",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_770408-MLA118809263756_102026-F.jpg",
+   "busca": "micro ondas de bancada consul 32l com menu facil cinza espel"
+  },
+  "micro-ondas-panasonic-nn-st67l-34-litros-inox": {
+   "nome": "Micro-ondas Panasonic NN-ST67L 34 Litros Inox",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/2DgyiFQ",
+   "ml": "https://www.mercadolivre.com.br/p/MLB18219632",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_671575-MLA99509474864_112025-F.jpg",
+   "busca": "micro ondas panasonic nn st67l 34 litros inox"
+  },
+  "micro-ondas-electrolux-36l-branco-efficient-com-descongelame": {
+   "nome": "Micro-ondas Electrolux 36L Branco Efficient com Descongelamento Assistido ME36B",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/1Q4wnTr",
+   "ml": "https://www.mercadolivre.com.br/p/MLB19790746",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_700594-MLA99497292644_112025-F.jpg",
+   "busca": "micro ondas electrolux 36l branco efficient com descongelame"
+  },
+  "micro-ondas-philco-33l-1400w-limpa-facil-pmo39e": {
+   "nome": "Micro-ondas Philco 33L 1400W Limpa Fácil PMO39E",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/25WuUJj",
+   "ml": "https://www.mercadolivre.com.br/p/MLB75041717",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_975474-MLA114224278473_072026-F.jpg",
+   "busca": "micro ondas philco 33l 1400w limpa facil pmo39e"
+  },
+  "batedeira-planetaria-mondial-700w-bp-03-p": {
+   "nome": "Batedeira Planetária Mondial 700W BP-03-P",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/1w58fqW",
+   "ml": "https://www.mercadolivre.com.br/p/MLB18623993",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_728880-MLA99495345066_112025-F.jpg",
+   "busca": "batedeira planetaria mondial 700w bp 03 p"
+  },
+  "batedeira-planetaria-oster-4l-850w-black-iii-obat640": {
+   "nome": "Batedeira Planetária Oster 4L 850W Black III OBAT640",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/1T4G39h",
+   "ml": "https://www.mercadolivre.com.br/p/MLB25678427",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_611822-MLA100064864757_122025-F.jpg",
+   "busca": "batedeira planetaria oster 4l 850w black iii obat640"
+  },
+  "mixer-power-inox-3-em-1-elgin-1-000w": {
+   "nome": "Mixer Power Inox 3 Em 1 Elgin 1.000w",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/2jhmBDY",
+   "ml": "https://www.mercadolivre.com.br/p/MLB68677320",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_987273-MLA110948594511_042026-F.jpg",
+   "busca": "mixer power inox 3 em 1 elgin 1 000w"
+  },
+  "chaleira-eletrica-pratic-mondial-1200w-ce-06": {
+   "nome": "Chaleira Elétrica Pratic Mondial 1200W CE-06",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/25QDMk9",
+   "ml": "https://www.mercadolivre.com.br/p/MLB8980300",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_858572-MLA99998105541_112025-F.jpg",
+   "busca": "chaleira eletrica pratic mondial 1200w ce 06"
+  },
+  "grill-e-sanduicheira-pgr21pi-maxx-clean-1000w-cinza-philco": {
+   "nome": "Grill E Sanduicheira PGR21PI Maxx Clean 1000W Cinza Philco",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/121THTh",
+   "ml": "https://www.mercadolivre.com.br/p/MLB22852655",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_742609-MLA95694260070_102025-F.jpg",
+   "busca": "grill e sanduicheira pgr21pi maxx clean 1000w cinza philco"
+  },
+  "forno-eletrico-britania-44l-preto-dupla-resistencia-1500w-bf": {
+   "nome": "Forno Elétrico Britânia 44L Preto Dupla Resistência 1500W BFE44P",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/2nwsV3w",
+   "ml": "https://www.mercadolivre.com.br/p/MLB40535137",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_692583-MLA100276103564_122025-F.jpg",
+   "busca": "forno eletrico britania 44l preto dupla resistencia 1500w bf"
+  },
+  "purificador-de-agua-consul-branco-prata-cpb34asvna": {
+   "nome": "Purificador de Água Consul Branco/Prata CPB34ASVNA",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/325Mfku",
+   "ml": "https://www.mercadolivre.com.br/p/MLB23463576",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_946189-MLA115405170646_082026-F.jpg",
+   "busca": "purificador de agua consul branco prata cpb34asvna"
+  },
+  "purificador-de-agua-gelada-ibbl-e-due-full-range-branco": {
+   "nome": "Purificador De Água Gelada Ibbl E-due Full Range Branco",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/1m8ZSov",
+   "ml": "https://www.mercadolivre.com.br/p/MLB23154549",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_688096-MLA99526848550_122025-F.jpg",
+   "busca": "purificador de agua gelada ibbl e due full range branco"
+  },
+  "cooktop-de-inducao-philco-pctq1-funcao-turbo-4-bocas": {
+   "nome": "Cooktop De Indução Philco PCTQ1 Função Turbo 4 Bocas",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/1jVWRs1",
+   "ml": "https://www.mercadolivre.com.br/p/MLB36753783",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_607671-MLA100036947903_122025-F.jpg",
+   "busca": "cooktop de inducao philco pctq1 funcao turbo 4 bocas"
+  },
+  "cooktop-de-inducao-fischer-4-bocas-vitroceramica-com-touch-s": {
+   "nome": "Cooktop de Indução Fischer 4 Bocas Vitrocerâmica com Touch Screen 220V",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/2nLGyZ4",
+   "ml": "https://www.mercadolivre.com.br/p/MLB42110532",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_897055-MLA99982934627_112025-F.jpg",
+   "busca": "cooktop de inducao fischer 4 bocas vitroceramica com touch s"
+  },
+  "frigobar-philco-pfg50p-47-litros-preto": {
+   "nome": "Frigobar Philco PFG50P 47 Litros Preto",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/2cx3Q6D",
+   "ml": "https://www.mercadolivre.com.br/p/MLB26864296",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_807319-MLA100072005065_122025-F.jpg",
+   "busca": "frigobar philco pfg50p 47 litros preto"
+  },
+  "frigobar-electrolux-47l-efficient-com-controle-de-temperatur": {
+   "nome": "Frigobar Electrolux 47L Efficient com Controle de Temperatura Branco EM50",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/28jYbas",
+   "ml": "https://www.mercadolivre.com.br/p/MLB32809349",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_712156-MLA99954312455_112025-F.jpg",
+   "busca": "frigobar electrolux 47l efficient com controle de temperatur"
+  },
+  "multiprocessador-philco-1700w-9-em-1-preto-pmp1600p": {
+   "nome": "Multiprocessador Philco 1700W 9 em 1 Preto PMP1600P",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/2wadUcG",
+   "ml": "https://www.mercadolivre.com.br/p/MLB14523112",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_611131-MLA114700161050_082026-F.jpg",
+   "busca": "multiprocessador philco 1700w 9 em 1 preto pmp1600p"
+  },
+  "multiprocessador-mondial-mpn-01-b-preto": {
+   "nome": "Multiprocessador Mondial MPN-01-B Preto",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/1bc6vCA",
+   "ml": "https://www.mercadolivre.com.br/p/MLB27010607",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_658732-MLA99506612662_112025-F.jpg",
+   "busca": "multiprocessador mondial mpn 01 b preto"
+  },
+  "air-fryer-elgin-quad-fry-4-2-litros-1400w-preto": {
+   "nome": "Air Fryer Elgin Quad Fry 4,2 Litros 1400W Preto",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/32G37Xj",
+   "ml": "https://www.mercadolivre.com.br/p/MLB52868715",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_831652-MLA119453464213_102026-F.jpg",
+   "busca": "air fryer elgin quad fry 4 2 litros 1400w preto"
+  },
+  "air-fryer-philips-walita-serie-1000-duplo-cesto-7-1l-preta-n": {
+   "nome": "Air Fryer Philips Walita Série 1000 Duplo Cesto 7,1L Preta NA150",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/31S2MwX",
+   "ml": "https://www.mercadolivre.com.br/p/MLB50912399",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_721662-MLA100001049895_112025-F.jpg",
+   "busca": "air fryer philips walita serie 1000 duplo cesto 7 1l preta n",
+   "atalho": "na150",
+   "videos": [
+    "casa-airfryer"
+   ]
+  },
+  "air-fryer-forno-25l-french-door-mondial-afdo-25l-fd": {
+   "nome": "Air Fryer Forno 25L French Door Mondial AFDO-25L-FD",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/2EaXrMW",
+   "ml": "https://www.mercadolivre.com.br/p/MLB54234927",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_680733-MLA99376307056_112025-F.jpg",
+   "busca": "air fryer forno 25l french door mondial afdo 25l fd"
+  },
+  "cafeteira-espresso-dolce-crema-20-bar-mondial-preto-inox-120": {
+   "nome": "Cafeteira Espresso Dolce Crema 20 Bar Mondial Preto/Inox 1200W",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/2zHRU3w",
+   "ml": "https://www.mercadolivre.com.br/p/MLB65923840",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_626074-MLA107530258907_022026-F.jpg",
+   "busca": "cafeteira espresso dolce crema 20 bar mondial preto inox 120"
+  },
+  "espremedor-premium-mondial-30w-e-02": {
+   "nome": "Espremedor Premium Mondial 30W E-02",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/1B1wkaY",
+   "ml": "https://www.mercadolivre.com.br/p/MLB19307438",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_852738-MLA99700511468_122025-F.jpg",
+   "busca": "espremedor premium mondial 30w e 02"
+  },
+  "panela-de-pressao-eletrica-digital-5l-mondial-900w-pe-38": {
+   "nome": "Panela de Pressão Elétrica Digital 5L Mondial 900W PE-38",
+   "categoria": "cozinha",
+   "afiliado": "https://meli.la/1WyXAMc",
+   "ml": "https://www.mercadolivre.com.br/p/MLB24073799",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_976725-MLA99501107342_112025-F.jpg",
+   "busca": "panela de pressao eletrica digital 5l mondial 900w pe 38"
+  },
+  "ar-condicionado-samsung-windfree-ai-inverter-18-000-btus-fri": {
+   "nome": "Ar-condicionado Samsung WindFree AI Inverter 18.000 BTUs Frio",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/1BKCnym",
+   "ml": "https://www.mercadolivre.com.br/p/MLB45575504",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_882593-MLA99986127131_112025-F.jpg",
+   "busca": "ar condicionado samsung windfree ai inverter 18 000 btus fri"
+  },
+  "ar-condicionado-lg-dual-inverter-voice-ai-18-000-btus-frio": {
+   "nome": "Ar-condicionado LG Dual Inverter Voice AI 18.000 BTUs Frio",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/2aSKSu2",
+   "ml": "https://www.mercadolivre.com.br/p/MLB65899161",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_767411-MLA107488595753_022026-F.jpg",
+   "busca": "ar condicionado lg dual inverter voice ai 18 000 btus frio"
+  },
+  "ar-condicionado-gree-g-top-auto-inverter-18-000-btus-frio": {
+   "nome": "Ar-condicionado Gree G-Top Auto Inverter 18.000 BTUs Frio",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/1sPyhdD",
+   "ml": "https://www.mercadolivre.com.br/p/MLB35805585",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_630282-MLA99447176786_112025-F.jpg",
+   "busca": "ar condicionado gree g top auto inverter 18 000 btus frio"
+  },
+  "ventilador-de-teto-ventisol-aires-inverter-branco-com-contro": {
+   "nome": "Ventilador De Teto Ventisol Aires Inverter Branco Com Controle Remoto",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/21HTV8x",
+   "ml": "https://www.mercadolivre.com.br/p/MLB20963980",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_802445-MLA95698063166_102025-F.jpg",
+   "busca": "ventilador de teto ventisol aires inverter branco com contro"
+  },
+  "ventilador-de-teto-ventisol-mistral-inverter-led-3-pas-com-c": {
+   "nome": "Ventilador De Teto Ventisol Mistral Inverter Led 3 Pás Com Controle Remoto",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/2YMNSjN",
+   "ml": "https://www.mercadolivre.com.br/p/MLB23873735",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_771802-MLA95697986066_102025-F.jpg",
+   "busca": "ventilador de teto ventisol mistral inverter led 3 pas com c"
+  },
+  "ventilador-de-coluna-40cm-super-turbo-tech-mondial-140w-vtx": {
+   "nome": "Ventilador de Coluna 40cm Super Turbo Tech Mondial 140W VTX-40C-8P",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/1fToyc1",
+   "ml": "https://www.mercadolivre.com.br/p/MLB15749217",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_615401-MLA100053866073_122025-F.jpg",
+   "busca": "ventilador de coluna 40cm super turbo tech mondial 140w vtx"
+  },
+  "ventilador-de-coluna-oscilante-60cm-ventisol-new": {
+   "nome": "Ventilador De Coluna Oscilante 60cm Ventisol New",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/1FtKt2i",
+   "ml": "https://www.mercadolivre.com.br/p/MLB18992049",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_697932-MLA114452694657_072026-F.jpg",
+   "busca": "ventilador de coluna oscilante 60cm ventisol new"
+  },
+  "umidificador-de-ar-wap-air-flow-digital-3-em-1": {
+   "nome": "Umidificador de Ar WAP Air Flow Digital 3 em 1",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/1CeiKiG",
+   "ml": "https://www.mercadolivre.com.br/p/MLB62020164",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_935904-MLA97949532039_112025-F.jpg",
+   "busca": "umidificador de ar wap air flow digital 3 em 1"
+  },
+  "umidificador-de-ar-ultrassonico-comfort-air-6-mondial-ua-07": {
+   "nome": "Umidificador De Ar Ultrassônico Comfort Air 6 Mondial UA-07",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/1DEu6H9",
+   "ml": "https://www.mercadolivre.com.br/p/MLB27692377",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_800244-MLA105466534272_012026-F.jpg",
+   "busca": "umidificador de ar ultrassonico comfort air 6 mondial ua 07"
+  },
+  "circulador-de-ar-britania-c50-oscillation-200w-prata": {
+   "nome": "Circulador de Ar Britânia C50 Oscillation 200W Prata",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/1K9U5Ue",
+   "ml": "https://www.mercadolivre.com.br/p/MLB15307381",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_753777-MLA84836068465_052025-F.jpg",
+   "busca": "circulador de ar britania c50 oscillation 200w prata"
+  },
+  "aquecedor-eletrico-cadence-miniconfort-aqc440-branco": {
+   "nome": "Aquecedor Elétrico Cadence MiniConfort AQC440 Branco",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/1UQH5X9",
+   "ml": "https://www.mercadolivre.com.br/p/MLB50300949",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_834082-MLA84781637996_052025-F.jpg",
+   "busca": "aquecedor eletrico cadence miniconfort aqc440 branco"
+  },
+  "camera-de-seguranca-inteligente-intelbras-im3-c-branca": {
+   "nome": "Câmera de Segurança Inteligente Intelbras iM3 C Branca",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/2wYuzb4",
+   "ml": "https://www.mercadolivre.com.br/p/MLB18596028",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_798191-MLA99474077760_112025-F.jpg",
+   "busca": "camera de seguranca inteligente intelbras im3 c branca"
+  },
+  "camera-inteligente-intelbras-ime-360-3mp-wi-fi-branca": {
+   "nome": "Câmera Inteligente Intelbras iMe 360 3MP Wi-Fi Branca",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/1bWcYZM",
+   "ml": "https://www.mercadolivre.com.br/p/MLB53403093",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_913608-MLA99464199898_112025-F.jpg",
+   "busca": "camera inteligente intelbras ime 360 3mp wi fi branca"
+  },
+  "camera-inteligente-intelbras-im7-3mp": {
+   "nome": "Câmera Inteligente Intelbras iM7+ 3MP",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/23Ef5a5",
+   "ml": "https://www.mercadolivre.com.br/p/MLB47535705",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_892568-MLA99939109103_112025-F.jpg",
+   "busca": "camera inteligente intelbras im7 3mp"
+  },
+  "camera-de-seguranca-wi-fi-tapo-c320ws-tp-link-2k-externa-ip6": {
+   "nome": "Câmera de Segurança Wi-Fi Tapo C320WS TP-Link 2K Externa IP66",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/2aEe2XM",
+   "ml": "https://www.mercadolivre.com.br/p/MLB19693785",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_764008-MLA99513800470_112025-F.jpg",
+   "busca": "camera de seguranca wi fi tapo c320ws tp link 2k externa ip6"
+  },
+  "camera-de-seguranca-wi-fi-externa-tp-link-tapo-c510w": {
+   "nome": "Câmera de Segurança Wi-Fi Externa TP-Link Tapo C510W",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/2UVA7Go",
+   "ml": "https://www.mercadolivre.com.br/p/MLB36615852",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_697635-MLA99933677779_112025-F.jpg",
+   "busca": "camera de seguranca wi fi externa tp link tapo c510w"
+  },
+  "videoporteiro-inteligente-wi-fi-intelbras-mvw-2000": {
+   "nome": "Videoporteiro Inteligente Wi-Fi Intelbras MVW 2000",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/1ESfJhG",
+   "ml": "https://www.mercadolivre.com.br/p/MLB66527263",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_934789-MLA109240593302_042026-F.jpg",
+   "busca": "videoporteiro inteligente wi fi intelbras mvw 2000"
+  },
+  "porteiro-eletronico-intelbras-allo-wt7-lite-preto": {
+   "nome": "Porteiro Eletrônico Intelbras Allo WT7 Lite Preto",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/2kAWcZa",
+   "ml": "https://www.mercadolivre.com.br/p/MLB22552018",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_974360-MLA99526802618_122025-F.jpg",
+   "busca": "porteiro eletronico intelbras allo wt7 lite preto"
+  },
+  "fechadura-digital-de-embutir-biometrica-intelbras-fr-221v": {
+   "nome": "Fechadura Digital de Embutir Biométrica Intelbras FR 221V",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/1S8o6Kt",
+   "ml": "https://www.mercadolivre.com.br/p/MLB62061940",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_650258-MLA110387251743_042026-F.jpg",
+   "busca": "fechadura digital de embutir biometrica intelbras fr 221v"
+  },
+  "fechadura-digital-de-sobrepor-intelbras-fd1000": {
+   "nome": "Fechadura Digital De Sobrepor Intelbras FD1000",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/2sopfH8",
+   "ml": "https://www.mercadolivre.com.br/p/MLB21894125",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_618205-MLA121507994395_112026-F.jpg",
+   "busca": "fechadura digital de sobrepor intelbras fd1000"
+  },
+  "amazon-echo-show-5-3a-geracao-com-alexa-preto": {
+   "nome": "Amazon Echo Show 5 3ª Geração com Alexa Preto",
+   "categoria": "casa-inteligente",
+   "afiliado": "https://meli.la/2Cetyii",
+   "ml": "https://www.mercadolivre.com.br/p/MLB39944739",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_876529-MLA111154245448_052026-F.jpg",
+   "busca": "amazon echo show 5 3a geracao com alexa preto"
+  },
+  "amazon-echo-show-8-tela-hd-8-7-grafite": {
+   "nome": "Amazon Echo Show 8 Tela HD 8,7 Grafite",
+   "categoria": "casa-inteligente",
+   "afiliado": "https://meli.la/2ypFB4S",
+   "ml": "https://www.mercadolivre.com.br/p/MLB63279129",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_942565-MLA113361409301_062026-F.jpg",
+   "busca": "amazon echo show 8 tela hd 8 7 grafite"
+  },
+  "interruptor-inteligente-touch-wi-fi-3-teclas-intelbras-eiw-1": {
+   "nome": "Interruptor Inteligente Touch Wi-Fi 3 Teclas Intelbras EIW 1003 Branco",
+   "categoria": "casa-inteligente",
+   "afiliado": "https://meli.la/1AD2fuo",
+   "ml": "https://www.mercadolivre.com.br/p/MLB64675857",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_626948-MLA117425202789_092026-F.jpg",
+   "busca": "interruptor inteligente touch wi fi 3 teclas intelbras eiw 1"
+  },
+  "interruptor-inteligente-touch-wi-fi-2-teclas-intelbras-eiw-1": {
+   "nome": "Interruptor Inteligente Touch Wi-Fi 2 Teclas Intelbras EIW 1002 Branco",
+   "categoria": "casa-inteligente",
+   "afiliado": "https://meli.la/2szi62M",
+   "ml": "https://www.mercadolivre.com.br/p/MLB64610003",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_794839-MLA115952463090_092026-F.jpg",
+   "busca": "interruptor inteligente touch wi fi 2 teclas intelbras eiw 1"
+  },
+  "smart-fita-led-wi-fi-rgb-positivo-casa-inteligente": {
+   "nome": "Smart Fita LED Wi-Fi RGB Positivo Casa Inteligente",
+   "categoria": "casa-inteligente",
+   "afiliado": "https://meli.la/1KbmUuD",
+   "ml": "https://www.mercadolivre.com.br/p/MLB22636671",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_661869-MLA95974857684_102025-F.jpg",
+   "busca": "smart fita led wi fi rgb positivo casa inteligente"
+  },
+  "lampada-led-10w-rgb-inteligente-wi-fi-smart-color-elgin": {
+   "nome": "Lâmpada Led 10W RGB Inteligente Wi-Fi Smart Color Elgin",
+   "categoria": "casa-inteligente",
+   "afiliado": "https://meli.la/2wyYnmc",
+   "ml": "https://www.mercadolivre.com.br/p/MLB21619136",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_712019-MLA112015833497_052026-F.jpg",
+   "busca": "lampada led 10w rgb inteligente wi fi smart color elgin"
+  },
+  "sensor-de-presenca-para-iluminacao-intelbras-esp-180-branco": {
+   "nome": "Sensor De Presença Para Iluminação Intelbras ESP 180 Branco",
+   "categoria": "casa-inteligente",
+   "afiliado": "https://meli.la/1GRdnKk",
+   "ml": "https://www.mercadolivre.com.br/p/MLB37697264",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_754345-MLA76962960263_062024-F.jpg",
+   "busca": "sensor de presenca para iluminacao intelbras esp 180 branco"
+  },
+  "caixa-de-som-inteligente-amazon-echo-dot-max": {
+   "nome": "Caixa de Som Inteligente Amazon Echo Dot Max",
+   "categoria": "casa-inteligente",
+   "afiliado": "https://meli.la/22otcMx",
+   "ml": "https://www.mercadolivre.com.br/p/MLB60085379",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_954177-MLA112214181672_062026-F.jpg",
+   "busca": "caixa de som inteligente amazon echo dot max"
   }
  },
  "paginas": [
