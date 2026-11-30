@@ -214,7 +214,8 @@
    "videos": [],
    "busca": "samsung galaxy a15 dual sim 4g 256gb azul escuro 8gb ram",
    "vendidos": 100000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "smartphone-samsung-galaxy-a06-4g-128gb": {
    "nome": "Smartphone Samsung Galaxy A06 4G 128GB 4GB RAM Dual Chip Câmera Traseira 50+2MP Frontal",
@@ -453,7 +454,8 @@
    "busca": "iphone 16e 128 gb preto distribuidor autorizado",
    "vendidos": 10000,
    "nota": 4.9,
-   "atalho": "iphone16e"
+   "atalho": "iphone16e",
+   "afiliado_errado": true
   },
   "iphone-17-256-gb-8-gb": {
    "nome": "iPhone 17 256 GB 8 GB Preto - Distribuidor Autorizado",
@@ -489,7 +491,8 @@
    "videos": [],
    "busca": "apple iphone 15 128 gb azul distribuidor autorizado",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "apple-iphone-16-128-gb-ultramarine": {
    "nome": "Apple iPhone 16 (128 GB) - Ultramarine - Distribuidor Autorizado",
@@ -1117,7 +1120,8 @@
    "videos": [],
    "busca": "smartphone galaxy a53 5g 6 5 128gb 8gb ram branco samsung",
    "vendidos": 5000,
-   "nota": 4.7
+   "nota": 4.7,
+   "afiliado_errado": true
   },
   "apple-iphone-12-128-gb-preto": {
    "nome": "Apple iPhone 12 (128 GB) - Preto",
@@ -1191,8 +1195,7 @@
    "videos": [],
    "busca": "iphone 17 pro max 512gb azul profundo distribuidor autorizado",
    "vendidos": 1000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "iphone-17-512-gb-preto-distribuidor": {
    "nome": "iPhone 17 512 GB - Preto - Distribuidor Autorizado",
@@ -1291,7 +1294,8 @@
    "ml": "https://www.mercadolivre.com.br/apple-iphone-15-128-gb-preto-distribuidor-autorizado/p/MLB1027172677",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_680991-MLA95497804976_102025-O.webp",
    "videos": [],
-   "busca": "iphone 15 apple"
+   "busca": "iphone 15 apple",
+   "afiliado_errado": true
   },
   "galaxy-a56": {
    "nome": "Samsung Galaxy A56 5G 256GB",
@@ -1575,7 +1579,8 @@
    "videos": [],
    "busca": "smart tv lg uhd ai ua75 43 polegadas hdr10 pro processador 7",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smart-tv-43-philco-p43vik-roku": {
    "nome": "Smart Tv 43 Philco P43vik Roku Led Dolby Audio Wi-fi Hdmi Hdr Full Hd 110/220v",
@@ -1619,7 +1624,8 @@
    "videos": [],
    "busca": "samsung vision ai tv 50 qled ultra 4k q7f 2025",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smart-tv-4k-50-lg-qned73": {
    "nome": "Smart TV 4K 50\" LG QNED73 Portal de Games Processador AI α7 Ger8 4K Super Upscaling",
@@ -1895,7 +1901,8 @@
    "videos": [],
    "busca": "smart tv 4k 43 lg uhd 43ut8000 processador a5 ger7 ai alexa",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "smart-tv-philips-50-4k-led": {
    "nome": "Smart Tv Philips 50'' 4k Led Hdr10+ Comando De Voz 50pug7300",
@@ -1941,7 +1948,8 @@
    "videos": [],
    "busca": "smart tv 55 55s62 4k uhd led google tv semp tcl",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smart-tv-u8100f-crystal-uhd-4k": {
    "nome": "Smart Tv U8100f Crystal Uhd 4k 2025 65 Preto Samsung Bivolt",
@@ -2432,7 +2440,8 @@
    "videos": [],
    "busca": "notebook dell inspiron i15 i1300 a60p 15 6 i5 16gb 1tb w11",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-dell-inspiron-i15-i1300-a30p": {
    "nome": "Notebook Dell Inspiron I15-i1300-a30p 15.6 I5 8gb 512gb W11 Preto",
@@ -2979,7 +2988,8 @@
    "videos": [],
    "busca": "notebook acer aspire 5 15 6 fhd i7 12650h 1tb nvme 32gb",
    "vendidos": 100,
-   "nota": 4.4
+   "nota": 4.4,
+   "afiliado_errado": true
   },
   "macbook-air-13-polegadas-m5-10cpu": {
    "nome": "Macbook Air 13 Polegadas M5 10cpu 8gpu 16gb 512gb Midnight",
@@ -3494,8 +3504,7 @@
    "ml": "https://www.mercadolivre.com.br/tablet-samsung-galaxy-tab-a9-wi-fi-64gb-4gb-ram-tela-11-grafite-sm-x210nzaazto/p/MLB29687357",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_669379-MLA95704100626_102025-O.webp",
    "videos": [],
-   "busca": "samsung galaxy tab a9 plus tablet",
-   "afiliado_errado": true
+   "busca": "samsung galaxy tab a9 plus tablet"
   },
   "redmi-pad-2": {
    "nome": "Xiaomi Redmi Pad 2 256GB",
@@ -3529,7 +3538,8 @@
    "videos": [],
    "busca": "headset logitech h390 usb a com microfone e controle de volume",
    "vendidos": 250000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "fone-de-ouvido-headphone-dapon-h02d": {
    "nome": "Fone De Ouvido Headphone Dapon H02D Bluetooth 5.1 Over-ear 22h Preto",
@@ -3607,8 +3617,7 @@
    "videos": [],
    "busca": "fone qcy t17 bluetooth 5 1 modo game e cancelamento de ruido",
    "vendidos": 50000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "fone-headphone-jbl-tune-520bt-bluetooth": {
    "nome": "Fone Headphone JBL Tune 520BT Bluetooth Branco",
@@ -3873,7 +3882,8 @@
    "videos": [],
    "busca": "fone de ouvido galaxy buds fe grafite",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "samsung-galaxy-buds-3-pro-cinza": {
    "nome": "Samsung Galaxy Buds 3 Pro cinza",
@@ -5339,7 +5349,8 @@
    "ml": "https://www.mercadolivre.com.br/console-xbox-series-x-1tb-standard-com-rapido-preto/p/MLB28560773",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_663232-MLA99954345863_112025-O.webp",
    "videos": [],
-   "busca": "xbox series x console microsoft"
+   "busca": "xbox series x console microsoft",
+   "afiliado_errado": true
   },
   "switch-2": {
    "nome": "Nintendo Switch 2 + Mario Kart World",
@@ -6213,8 +6224,7 @@
    "videos": [],
    "busca": "monitor lg ultragear 24g411a b 24 fhd 144hz 1ms mbr nvidia g",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "monitor-aoc-24-100hz-1ms-gaming": {
    "nome": "Monitor AOC 24\" 100Hz 1ms Gaming HDMI 24B35HM2",
@@ -6335,7 +6345,8 @@
    "videos": [],
    "busca": "carregador power bank sem fio samsung de 25w 10 000 mah cor",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "power-bank-10000-mah-turbo-22": {
    "nome": "Power Bank 10000 mah Turbo 22.5w Carregador Portátil Display Digital Usb C Universal",
@@ -6473,7 +6484,8 @@
    "videos": [],
    "busca": "luminaria noturno robo astronauta bluetooth som branco",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "luminaria-astronauta-led-infantil-estrela-branco": {
    "nome": "Luminária Astronauta Led Infantil Estrela Branco Luz Colorida Céu Teto Cupula Decorativa",
@@ -6745,8 +6757,7 @@
    "videos": [
     "notebooks-faixas",
     "notebooks4500"
-   ],
-   "afiliado_errado": true
+   ]
   },
   "positivo-vision-r15m-r5-16gb": {
    "nome": "Notebook Positivo Vision R15M Ryzen 5 5625U 16GB 512GB SSD Linux",
@@ -7083,7 +7094,8 @@
    "atalho": "c200",
    "videos": [
     "casa-cameras"
-   ]
+   ],
+   "afiliado_errado": true
   },
   "camera-intelbras-mibo-imx": {
    "nome": "Câmera de Segurança Wi-Fi Intelbras Mibo iMX",
