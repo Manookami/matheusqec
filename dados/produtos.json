@@ -25,7 +25,8 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_866201-MLA107519248919_022026-O.webp",
    "videos": [
     "s25ultra",
-    "samsung10"
+    "samsung10",
+    "s25-ultra-vs-s25-fe"
    ],
    "busca": "celular samsung galaxy s25 ultra 5g 256gb 12gb cam quad titanium black",
    "vendidos": 10000,
@@ -58,7 +59,8 @@
     "samsung10",
     "s25ultra",
     "a57-vs-edge70-fusion",
-    "nao-compre-samsung"
+    "nao-compre-samsung",
+    "ate-2000-comprar-fugir"
    ],
    "busca": "samsung galaxy a57 5g 128gb",
    "historico_inicial": [
@@ -165,7 +167,8 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_993303-MLA96666133268_112025-O.webp",
    "videos": [
     "samsung10",
-    "nao-compre-samsung"
+    "nao-compre-samsung",
+    "s25-ultra-vs-s25-fe"
    ],
    "busca": "samsung galaxy s25 fe"
   },
@@ -214,8 +217,7 @@
    "videos": [],
    "busca": "samsung galaxy a15 dual sim 4g 256gb azul escuro 8gb ram",
    "vendidos": 100000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "smartphone-samsung-galaxy-a06-4g-128gb": {
    "nome": "Smartphone Samsung Galaxy A06 4G 128GB 4GB RAM Dual Chip Câmera Traseira 50+2MP Frontal",
@@ -236,7 +238,8 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_617918-MLA96431049734_102025-O.webp",
    "videos": [
     "cel-ate-1000",
-    "nao-compre-samsung"
+    "nao-compre-samsung",
+    "ate-2000-comprar-fugir"
    ],
    "busca": "celular samsung galaxy a17 com ia 256gb 8gb ram cam de 50mp",
    "vendidos": 50000,
@@ -379,7 +382,8 @@
    "ml": "https://www.mercadolivre.com.br/smartphone-motorola-moto-g56-5g-256gb-8gb-ram8gb-ram-boost-camera-50mp-sony-lytia-600-ultrarresistencia-militar-e-ip68-ip69-cinza/p/MLB50301060",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_748002-MLA104773303805_012026-O.webp",
    "videos": [
-    "motorola-comprar-fugir"
+    "motorola-comprar-fugir",
+    "ate-2000-comprar-fugir"
    ],
    "busca": "smartphone motorola moto g56 5g 256gb 8gb ram 8gb ram boost camera",
    "vendidos": 10000,
@@ -491,8 +495,7 @@
    "videos": [],
    "busca": "apple iphone 15 128 gb azul distribuidor autorizado",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "apple-iphone-16-128-gb-ultramarine": {
    "nome": "Apple iPhone 16 (128 GB) - Ultramarine - Distribuidor Autorizado",
@@ -702,8 +705,7 @@
    "videos": [],
    "busca": "smartphone moto g75 5g 256gb vegan leather cor azul motorola",
    "vendidos": 10000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "motorola-edge-40-neo-5g-dual": {
    "nome": "Motorola Edge 40 Neo 5G Dual SIM 256 GB Black beauty 8 GB RAM",
@@ -794,8 +796,7 @@
    "videos": [],
    "busca": "motorola edge 30 neo 5g 256gb very peri 8gb ram",
    "vendidos": 10000,
-   "nota": 4.7,
-   "afiliado_errado": true
+   "nota": 4.7
   },
   "xiaomi-redmi-note-13-pro-5g": {
    "nome": "Xiaomi Redmi Note 13 Pro 5G Dual SIM 512 GB Preto 12 GB RAM",
@@ -1120,8 +1121,7 @@
    "videos": [],
    "busca": "smartphone galaxy a53 5g 6 5 128gb 8gb ram branco samsung",
    "vendidos": 5000,
-   "nota": 4.7,
-   "afiliado_errado": true
+   "nota": 4.7
   },
   "apple-iphone-12-128-gb-preto": {
    "nome": "Apple iPhone 12 (128 GB) - Preto",
@@ -1195,7 +1195,8 @@
    "videos": [],
    "busca": "iphone 17 pro max 512gb azul profundo distribuidor autorizado",
    "vendidos": 1000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "iphone-17-512-gb-preto-distribuidor": {
    "nome": "iPhone 17 512 GB - Preto - Distribuidor Autorizado",
@@ -1294,8 +1295,7 @@
    "ml": "https://www.mercadolivre.com.br/apple-iphone-15-128-gb-preto-distribuidor-autorizado/p/MLB1027172677",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_680991-MLA95497804976_102025-O.webp",
    "videos": [],
-   "busca": "iphone 15 apple",
-   "afiliado_errado": true
+   "busca": "iphone 15 apple"
   },
   "galaxy-a56": {
    "nome": "Samsung Galaxy A56 5G 256GB",
@@ -1316,7 +1316,8 @@
    "ml": "https://www.mercadolivre.com.br/smartphone-samsung-galaxy-a36-5g-128gb-6gb-ram-camera-tripla-de-ate-50mp-selfie-de-12mp-ip67-super-amoled-67-nfc-recursos-ai-android-e-seguranca-snapdragon-preto/p/MLB65952157",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_944288-MLA116511342948_092026-O.webp",
    "videos": [
-    "nao-compre-samsung"
+    "nao-compre-samsung",
+    "ate-2000-comprar-fugir"
    ],
    "busca": "samsung galaxy a36"
   },
@@ -1340,7 +1341,8 @@
    "videos": [
     "tvs50"
    ],
-   "busca": "smart tv aoc 50u7045"
+   "busca": "smart tv aoc 50u7045",
+   "afiliado_errado": true
   },
   "tv-hisense-50a6nv": {
    "nome": "Smart TV Hisense 50\" 4K 50A6NV",
@@ -1624,8 +1626,7 @@
    "videos": [],
    "busca": "samsung vision ai tv 50 qled ultra 4k q7f 2025",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smart-tv-4k-50-lg-qned73": {
    "nome": "Smart TV 4K 50\" LG QNED73 Portal de Games Processador AI α7 Ger8 4K Super Upscaling",
@@ -1702,7 +1703,8 @@
    "videos": [],
    "busca": "smart tv tcl 55 polegadas qled 4k p7k wifi bluetooth google tv",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smart-tv-samsung-led-55-lh55befh4ggxzd": {
    "nome": "Smart Tv Samsung Led 55 Lh55befh4ggxzd Led Crystal Processor 4k Uhd Tizen 110v/220v",
@@ -1846,7 +1848,8 @@
    "videos": [],
    "busca": "smart tv 43 full hd aoc roku tv 43s5045 78g hdmi 1",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smart-tv-tcl-50-polegadas-qled": {
    "nome": "Smart TV TCL 50 Polegadas QLED 4K P7K WiFi Bluetooth Google TV HDR10+ Dolby Atmos Dolby",
@@ -2500,8 +2503,7 @@
    "videos": [],
    "busca": "notebook gamer 15 6 acer nitro v 15 processador amd ryzen 7",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-acer-aspire-go-15-ag15": {
    "nome": "Notebook Acer Aspire Go 15 AG15-71P-53D9 Intel® Core I5-13420h 13ªg 16GB Ram 512SSD Linux",
@@ -2579,7 +2581,8 @@
    "videos": [],
    "busca": "notebook inspiron i15 i1300 a80p i7 16gb 1tb w11 preto dell",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-samsung-galaxy-book-go-snapdragon": {
    "nome": "Notebook Samsung Galaxy Book Go Snapdragon 7c Kryo 468 Octa-core 4GB RAM 128GB SSD 14\"",
@@ -2886,7 +2889,8 @@
    "videos": [],
    "busca": "notebook lenovo ideapad 1 amd ryzen 5 7520u 8gb 512gb ssd linux",
    "vendidos": 100,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-samsung-galaxy-book6-16-copilot": {
    "nome": "Notebook Samsung Galaxy Book6 16\" Copilot+ PC, Windows 11 Home, Ultra 7, 32GB, 1TB SSD,",
@@ -3118,7 +3122,8 @@
    "videos": [],
    "busca": "apple ipad wifi 9th geracao cinza espacial a2602 64gb 10 2",
    "vendidos": 50000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "tablet-lenovo-tab-10-1-wifi": {
    "nome": "Tablet Lenovo Tab 10.1' Wifi 5 64gb 4gb Ram Android 14 Cinza",
@@ -3504,7 +3509,8 @@
    "ml": "https://www.mercadolivre.com.br/tablet-samsung-galaxy-tab-a9-wi-fi-64gb-4gb-ram-tela-11-grafite-sm-x210nzaazto/p/MLB29687357",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_669379-MLA95704100626_102025-O.webp",
    "videos": [],
-   "busca": "samsung galaxy tab a9 plus tablet"
+   "busca": "samsung galaxy tab a9 plus tablet",
+   "afiliado_errado": true
   },
   "redmi-pad-2": {
    "nome": "Xiaomi Redmi Pad 2 256GB",
@@ -3538,8 +3544,7 @@
    "videos": [],
    "busca": "headset logitech h390 usb a com microfone e controle de volume",
    "vendidos": 250000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "fone-de-ouvido-headphone-dapon-h02d": {
    "nome": "Fone De Ouvido Headphone Dapon H02D Bluetooth 5.1 Over-ear 22h Preto",
@@ -3559,7 +3564,9 @@
    "afiliado": "https://meli.la/2hGqNhQ",
    "ml": "https://www.mercadolivre.com.br/fone-bluetooth-samsung-galaxy-buds-core-preto/p/MLB52845211",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_733029-MLA96883295535_102025-O.webp",
-   "videos": [],
+   "videos": [
+    "acessorios-galaxy"
+   ],
    "busca": "fone bluetooth samsung galaxy buds core preto",
    "vendidos": 100000,
    "nota": 4.9
@@ -3617,7 +3624,8 @@
    "videos": [],
    "busca": "fone qcy t17 bluetooth 5 1 modo game e cancelamento de ruido",
    "vendidos": 50000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "fone-headphone-jbl-tune-520bt-bluetooth": {
    "nome": "Fone Headphone JBL Tune 520BT Bluetooth Branco",
@@ -3702,7 +3710,9 @@
    "afiliado": "https://meli.la/25mLYho",
    "ml": "https://www.mercadolivre.com.br/smartwatch-samsung-galaxy-fit3-display-16-rose/p/MLB34506161",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_674204-MLA99446580250_112025-O.webp",
-   "videos": [],
+   "videos": [
+    "acessorios-galaxy"
+   ],
    "busca": "smartwatch samsung galaxy fit3 display 1 6 rose",
    "vendidos": 10000,
    "nota": 4.9
@@ -3793,8 +3803,7 @@
    "videos": [],
    "busca": "fone de ouvido bluetooth dapon h02d bluetooth 5 1 modo sem fio",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "fone-de-ouvido-bluetooth-sem-fio": {
    "nome": "Fone De Ouvido Bluetooth Sem Fio Branco Wave Buds 2 Jbl",
@@ -3879,11 +3888,12 @@
    "afiliado": "https://meli.la/1n2tb4s",
    "ml": "https://www.mercadolivre.com.br/fone-de-ouvido-galaxy-buds-fe-grafite/p/MLB29595951",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_748392-MLA96126661479_102025-O.webp",
-   "videos": [],
+   "videos": [
+    "acessorios-galaxy"
+   ],
    "busca": "fone de ouvido galaxy buds fe grafite",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "samsung-galaxy-buds-3-pro-cinza": {
    "nome": "Samsung Galaxy Buds 3 Pro cinza",
@@ -4091,7 +4101,9 @@
    "afiliado": "https://meli.la/2BwC8NU",
    "ml": "https://www.mercadolivre.com.br/smartwatch-samsung-galaxy-watch-8-40mm-prateado-com-bluetooth-e-wi-fi/p/MLB52053574",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_948561-MLA99497292352_112025-O.webp",
-   "videos": [],
+   "videos": [
+    "acessorios-galaxy"
+   ],
    "busca": "smartwatch samsung galaxy watch 8 40mm prateado com bluetooth e wi fi",
    "vendidos": 1000,
    "nota": 4.9
@@ -4322,7 +4334,8 @@
    "busca": "controlador sem fio gamesir t4 nova lite 2 preto",
    "vendidos": 100,
    "nota": 4.8,
-   "fixado": true
+   "fixado": true,
+   "afiliado_errado": true
   },
   "controlador-de-pc-sem-fio-gamesir": {
    "nome": "Controlador De Pc Sem Fio Gamesir Nova 2 Lite",
@@ -4942,8 +4955,7 @@
    "videos": [],
    "busca": "nintendo switch lite 32gb standard azul",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "controle-sem-fio-dualsense-edge-midnight": {
    "nome": "Controle Sem Fio Dualsense Edge Midnight Black Ps5",
@@ -5009,7 +5021,8 @@
    "videos": [],
    "busca": "nintendo switch sports fisico",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "pokemon-pokopia-ns2": {
    "nome": "Pokémon Pokopia - Ns2",
@@ -6100,7 +6113,9 @@
    "afiliado": "https://meli.la/1Cpx6fP",
    "ml": "https://www.mercadolivre.com.br/carregador-portatil-power-bank-basike-20000mah-225w-rapido-cabos-embutidos-tipo-c-iphone-samsung/p/MLB52327865",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_919783-MLA99989975911_112025-O.webp",
-   "videos": [],
+   "videos": [
+    "acessorios-galaxy"
+   ],
    "busca": "carregador portatil power bank basike 20000mah 22 5w rapido cabos embutidos tipo",
    "vendidos": 10000,
    "nota": 4.9
@@ -6342,7 +6357,9 @@
    "afiliado": "https://meli.la/1ZXy6YX",
    "ml": "https://www.mercadolivre.com.br/carregador-power-bank-sem-fio-samsung-de-25w-10000-mah-cor-bege-s23-ultra/p/MLB38038367",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_739879-MLU77507044263_072024-O.webp",
-   "videos": [],
+   "videos": [
+    "acessorios-galaxy"
+   ],
    "busca": "carregador power bank sem fio samsung de 25w 10 000 mah cor",
    "vendidos": 10000,
    "nota": 4.8,
@@ -6357,7 +6374,8 @@
    "videos": [],
    "busca": "power bank 10000 mah turbo 22 5w carregador portatil display digital usb",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "caixa-de-som-speaker-aiwa-aws": {
    "nome": "Caixa De Som Speaker Aiwa AWS-SP-01 Bluetooth Cor Preto",
@@ -6484,8 +6502,7 @@
    "videos": [],
    "busca": "luminaria noturno robo astronauta bluetooth som branco",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "luminaria-astronauta-led-infantil-estrela-branco": {
    "nome": "Luminária Astronauta Led Infantil Estrela Branco Luz Colorida Céu Teto Cupula Decorativa",
@@ -6757,7 +6774,8 @@
    "videos": [
     "notebooks-faixas",
     "notebooks4500"
-   ]
+   ],
+   "afiliado_errado": true
   },
   "positivo-vision-r15m-r5-16gb": {
    "nome": "Notebook Positivo Vision R15M Ryzen 5 5625U 16GB 512GB SSD Linux",
@@ -6904,7 +6922,8 @@
    "afiliado": "https://meli.la/2ZWuJzn",
    "ml": "https://www.mercadolivre.com.br/p/MLB65137487",
    "videos": [
-    "xiaomi-comprar-fugir"
+    "xiaomi-comprar-fugir",
+    "ate-2000-comprar-fugir"
    ],
    "busca": "redmi note 15 4g"
   },
@@ -7094,8 +7113,7 @@
    "atalho": "c200",
    "videos": [
     "casa-cameras"
-   ],
-   "afiliado_errado": true
+   ]
   },
   "camera-intelbras-mibo-imx": {
    "nome": "Câmera de Segurança Wi-Fi Intelbras Mibo iMX",
@@ -7997,6 +8015,18 @@
    "url": "",
    "lado": "casa",
    "aba": "Climatizador ou ar?"
+  },
+  "s25-ultra-vs-s25-fe": {
+   "titulo": "Galaxy S25 Ultra ou S25 FE: Vale Pagar Quase o Dobro?",
+   "url": "https://www.youtube.com/watch?v=AJlFyzS0VeE"
+  },
+  "ate-2000-comprar-fugir": {
+   "titulo": "5 Celulares até R$2.000 pra COMPRAR e 5 pra FUGIR",
+   "url": "https://www.youtube.com/watch?v=FgwJCpyJXlg"
+  },
+  "acessorios-galaxy": {
+   "titulo": "Os Acessórios que Valem a Pena pro Seu Galaxy (e os que São Furada)",
+   "url": "https://www.youtube.com/watch?v=l4LvVR1842U"
   }
  }
 }
