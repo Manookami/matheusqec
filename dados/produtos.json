@@ -322,7 +322,8 @@
    "videos": [],
    "busca": "samsung galaxy s24 fe 8gb ram 256gb rom 5g grafite",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smartphone-samsung-galaxy-a36-5g-128gb": {
    "nome": "Smartphone Samsung Galaxy A36 5g 128gb 6gb Ram Câmera Tripla De Até 50mp Selfie De 12mp",
@@ -432,8 +433,7 @@
    "videos": [],
    "busca": "smartphone motorola edge 60 5g 512gb 12gb ram 12gb ram boost tela",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smartphone-motorola-moto-g05-256gb-4gb": {
    "nome": "Smartphone Motorola Moto G05 256gb 4gb Ram e Camera 50mp Grafite",
@@ -495,7 +495,8 @@
    "videos": [],
    "busca": "apple iphone 15 128 gb azul distribuidor autorizado",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "apple-iphone-16-128-gb-ultramarine": {
    "nome": "Apple iPhone 16 (128 GB) - Ultramarine - Distribuidor Autorizado",
@@ -517,7 +518,8 @@
    "videos": [],
    "busca": "apple iphone 15 256 gb azul distribuidor autorizado",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "celular-smartphone-realme-c73-256gb-8gb": {
    "nome": "Celular Smartphone Realme C73 256gb 8gb Ram Dual Sim 120hz 6000mAh Verde",
@@ -672,7 +674,8 @@
    "videos": [],
    "busca": "samsung galaxy a55 5g dual sim 256 gb azul escuro 8 gb",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "samsung-galaxy-a34-5g-256-gb": {
    "nome": "Samsung Galaxy A34 5G 256 GB preto 8 GB RAM",
@@ -683,7 +686,8 @@
    "videos": [],
    "busca": "samsung galaxy a34 5g 256 gb preto 8 gb ram",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "smartphone-motorola-edge-50-fusion-5g": {
    "nome": "Smartphone Motorola Edge 50 Fusion 5G - 256GB 8GB RAM + 8GB RAM Boost 50MP Sony AI Camera",
@@ -694,7 +698,8 @@
    "videos": [],
    "busca": "smartphone motorola edge 50 fusion 5g 256gb 8gb ram 8gb ram boost",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "smartphone-moto-g75-5g-256gb-vegan": {
    "nome": "Smartphone Moto G75 5g 256gb Vegan Leather Cor Azul Motorola",
@@ -727,8 +732,7 @@
    "videos": [],
    "busca": "celular motorola moto g56 256gb 12gb ram 5g dual sim green",
    "vendidos": 10000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "xiaomi-poco-x6-pro-5g-dual": {
    "nome": "Xiaomi Poco X6 Pro 5G Dual SIM 256 GB Preto 8 GB RAM",
@@ -854,8 +858,7 @@
    "videos": [],
    "busca": "apple iphone 11 128 gb branco",
    "vendidos": 10000,
-   "nota": 4.6,
-   "afiliado_errado": true
+   "nota": 4.6
   },
   "celular-samsung-galaxy-s25-fe-jetblack": {
    "nome": "Celular Samsung Galaxy S25 Fe Jetblack 256gb",
@@ -972,7 +975,8 @@
    "videos": [],
    "busca": "smartphone motorola moto g86 5g moto buds 256gb 8gb ram 16gb ram",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "celular-xiaomi-poco-x8-pro-12gb": {
    "nome": "Celular Xiaomi Poco X8 Pro 12gb+12gb Ram 512gb Rom Dual Sim 6.59 Amoled Dimensity 8500",
@@ -1121,7 +1125,8 @@
    "videos": [],
    "busca": "smartphone galaxy a53 5g 6 5 128gb 8gb ram branco samsung",
    "vendidos": 5000,
-   "nota": 4.7
+   "nota": 4.7,
+   "afiliado_errado": true
   },
   "apple-iphone-12-128-gb-preto": {
    "nome": "Apple iPhone 12 (128 GB) - Preto",
@@ -1183,8 +1188,7 @@
    "videos": [],
    "busca": "iphone 17 pro max 256gb prateado distribuidor autorizado",
    "vendidos": 1000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "iphone-17-pro-max-512gb-azul": {
    "nome": "iPhone 17 Pro Max 512GB - Azul-profundo - Distribuidor Autorizado",
@@ -1341,8 +1345,7 @@
    "videos": [
     "tvs50"
    ],
-   "busca": "smart tv aoc 50u7045",
-   "afiliado_errado": true
+   "busca": "smart tv aoc 50u7045"
   },
   "tv-hisense-50a6nv": {
    "nome": "Smart TV Hisense 50\" 4K 50A6NV",
@@ -2209,7 +2212,8 @@
    "ml": "https://www.mercadolivre.com.br/smart-tv-55-lg-qned73-4k-webos-ai-magic/p/MLB64180180",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_830993-MLA110505911317_042026-O.webp",
    "videos": [],
-   "busca": "smart tv lg 55 qned"
+   "busca": "smart tv lg 55 qned",
+   "afiliado_errado": true
   },
   "tv-tcl-65-p7l": {
    "nome": "Smart TV TCL 65\" QLED 4K P7L",
@@ -2333,7 +2337,8 @@
    "videos": [],
    "busca": "notebook v15 anv15 51 58az 13 geracao 8gb intel core i5 acer",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-lenovo-ideapad-slim-3-15irh10": {
    "nome": "Notebook Lenovo Ideapad Slim 3 15irh10 Intel Core i5-13420h 16gb 512gb Ssd Windows 11",
@@ -2491,8 +2496,7 @@
    ],
    "busca": "notebook ideapad slim 3 ryzen 7 7735hs 8gb 512gb ssd amd radeon",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-gamer-15-6-acer-nitro": {
    "nome": "Notebook Gamer 15.6\" Acer Nitro V 15 Processador AMD Ryzen 7 7735HS Placa de vídeo NVIDIA",
@@ -2763,8 +2767,7 @@
    "videos": [],
    "busca": "notebook asus vivobook 16 intel core i7 1355u 16gb ram 1tb ssd",
    "vendidos": 1000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "notebook-lenovo-ideapad-1-amd-ryzen": {
    "nome": "Notebook Lenovo Ideapad 1 AMD Ryzen 3 7320U 4gb 256gb SSD Linux 15.6 HD 82x5s00600",
@@ -3509,8 +3512,7 @@
    "ml": "https://www.mercadolivre.com.br/tablet-samsung-galaxy-tab-a9-wi-fi-64gb-4gb-ram-tela-11-grafite-sm-x210nzaazto/p/MLB29687357",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_669379-MLA95704100626_102025-O.webp",
    "videos": [],
-   "busca": "samsung galaxy tab a9 plus tablet",
-   "afiliado_errado": true
+   "busca": "samsung galaxy tab a9 plus tablet"
   },
   "redmi-pad-2": {
    "nome": "Xiaomi Redmi Pad 2 256GB",
@@ -6374,8 +6376,7 @@
    "videos": [],
    "busca": "power bank 10000 mah turbo 22 5w carregador portatil display digital usb",
    "vendidos": 10000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "caixa-de-som-speaker-aiwa-aws": {
    "nome": "Caixa De Som Speaker Aiwa AWS-SP-01 Bluetooth Cor Preto",
@@ -6947,7 +6948,8 @@
    "videos": [
     "xiaomi-comprar-fugir"
    ],
-   "busca": "poco f8 pro"
+   "busca": "poco f8 pro",
+   "afiliado_errado": true
   },
   "ar-condicionado-elgin-eco-inverter-iii-12000": {
    "nome": "Ar-condicionado Elgin Eco Inverter III Wi-Fi 12.000 BTUs Frio 220V",
