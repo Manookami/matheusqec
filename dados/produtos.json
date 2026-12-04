@@ -458,8 +458,7 @@
    "busca": "iphone 16e 128 gb preto distribuidor autorizado",
    "vendidos": 10000,
    "nota": 4.9,
-   "atalho": "iphone16e",
-   "afiliado_errado": true
+   "atalho": "iphone16e"
   },
   "iphone-17-256-gb-8-gb": {
    "nome": "iPhone 17 256 GB 8 GB Preto - Distribuidor Autorizado",
@@ -473,7 +472,8 @@
    "busca": "iphone 17 256 gb 8 gb preto distribuidor autorizado",
    "vendidos": 10000,
    "nota": 4.9,
-   "atalho": "iphone17"
+   "atalho": "iphone17",
+   "afiliado_errado": true
   },
   "apple-iphone-16-256-gb-preto": {
    "nome": "Apple iPhone 16 (256 GB) - Preto - Distribuidor Autorizado",
@@ -518,8 +518,7 @@
    "videos": [],
    "busca": "apple iphone 15 256 gb azul distribuidor autorizado",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "celular-smartphone-realme-c73-256gb-8gb": {
    "nome": "Celular Smartphone Realme C73 256gb 8gb Ram Dual Sim 120hz 6000mAh Verde",
@@ -698,8 +697,7 @@
    "videos": [],
    "busca": "smartphone motorola edge 50 fusion 5g 256gb 8gb ram 8gb ram boost",
    "vendidos": 10000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "smartphone-moto-g75-5g-256gb-vegan": {
    "nome": "Smartphone Moto G75 5g 256gb Vegan Leather Cor Azul Motorola",
@@ -1188,7 +1186,8 @@
    "videos": [],
    "busca": "iphone 17 pro max 256gb prateado distribuidor autorizado",
    "vendidos": 1000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "iphone-17-pro-max-512gb-azul": {
    "nome": "iPhone 17 Pro Max 512GB - Azul-profundo - Distribuidor Autorizado",
@@ -1199,8 +1198,7 @@
    "videos": [],
    "busca": "iphone 17 pro max 512gb azul profundo distribuidor autorizado",
    "vendidos": 1000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "iphone-17-512-gb-preto-distribuidor": {
    "nome": "iPhone 17 512 GB - Preto - Distribuidor Autorizado",
@@ -1289,7 +1287,8 @@
    "videos": [
     "iphone-17e"
    ],
-   "busca": "iphone 16 apple"
+   "busca": "iphone 16 apple",
+   "afiliado_errado": true
   },
   "iphone-15": {
    "nome": "Apple iPhone 15 128GB",
@@ -1461,8 +1460,7 @@
    "videos": [],
    "busca": "smart tv profissional lg 43 full hd processador a5 ger6 ai alexa",
    "vendidos": 50000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smart-tv-aiwa-43-android-full": {
    "nome": "Smart TV AIWA 43” Android Full HD Borda Ultrafina HDR10 Dolby Áudio AWS-TV-43-BL-02-A",
@@ -2212,8 +2210,7 @@
    "ml": "https://www.mercadolivre.com.br/smart-tv-55-lg-qned73-4k-webos-ai-magic/p/MLB64180180",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_830993-MLA110505911317_042026-O.webp",
    "videos": [],
-   "busca": "smart tv lg 55 qned",
-   "afiliado_errado": true
+   "busca": "smart tv lg 55 qned"
   },
   "tv-tcl-65-p7l": {
    "nome": "Smart TV TCL 65\" QLED 4K P7L",
@@ -2337,8 +2334,7 @@
    "videos": [],
    "busca": "notebook v15 anv15 51 58az 13 geracao 8gb intel core i5 acer",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-lenovo-ideapad-slim-3-15irh10": {
    "nome": "Notebook Lenovo Ideapad Slim 3 15irh10 Intel Core i5-13420h 16gb 512gb Ssd Windows 11",
@@ -2496,7 +2492,8 @@
    ],
    "busca": "notebook ideapad slim 3 ryzen 7 7735hs 8gb 512gb ssd amd radeon",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-gamer-15-6-acer-nitro": {
    "nome": "Notebook Gamer 15.6\" Acer Nitro V 15 Processador AMD Ryzen 7 7735HS Placa de vídeo NVIDIA",
@@ -2767,7 +2764,8 @@
    "videos": [],
    "busca": "notebook asus vivobook 16 intel core i7 1355u 16gb ram 1tb ssd",
    "vendidos": 1000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "notebook-lenovo-ideapad-1-amd-ryzen": {
    "nome": "Notebook Lenovo Ideapad 1 AMD Ryzen 3 7320U 4gb 256gb SSD Linux 15.6 HD 82x5s00600",
@@ -3125,8 +3123,7 @@
    "videos": [],
    "busca": "apple ipad wifi 9th geracao cinza espacial a2602 64gb 10 2",
    "vendidos": 50000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "tablet-lenovo-tab-10-1-wifi": {
    "nome": "Tablet Lenovo Tab 10.1' Wifi 5 64gb 4gb Ram Android 14 Cinza",
@@ -3403,8 +3400,7 @@
    "videos": [],
    "busca": "samsung galaxy tab a9 64 gb 4 gb de ram prateado",
    "vendidos": 1000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "tablet-samsung-galaxy-tab-s11-5g": {
    "nome": "Tablet Samsung, Galaxy Tab S11 5G, Galaxy AI, S Pen, 256GB, 12GB RAM, Tela imersiva de",
@@ -3626,8 +3622,7 @@
    "videos": [],
    "busca": "fone qcy t17 bluetooth 5 1 modo game e cancelamento de ruido",
    "vendidos": 50000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "fone-headphone-jbl-tune-520bt-bluetooth": {
    "nome": "Fone Headphone JBL Tune 520BT Bluetooth Branco",
@@ -3704,7 +3699,8 @@
    "videos": [],
    "busca": "fone de ouvido jbl tune 530bt bluetooth sem fio preto headphone com",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smartwatch-samsung-galaxy-fit3-display-1": {
    "nome": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Rosé",
@@ -4336,8 +4332,7 @@
    "busca": "controlador sem fio gamesir t4 nova lite 2 preto",
    "vendidos": 100,
    "nota": 4.8,
-   "fixado": true,
-   "afiliado_errado": true
+   "fixado": true
   },
   "controlador-de-pc-sem-fio-gamesir": {
    "nome": "Controlador De Pc Sem Fio Gamesir Nova 2 Lite",
@@ -6241,7 +6236,8 @@
    "videos": [],
    "busca": "monitor lg ultragear 24g411a b 24 fhd 144hz 1ms mbr nvidia g",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "monitor-aoc-24-100hz-1ms-gaming": {
    "nome": "Monitor AOC 24\" 100Hz 1ms Gaming HDMI 24B35HM2",
@@ -6364,8 +6360,7 @@
    ],
    "busca": "carregador power bank sem fio samsung de 25w 10 000 mah cor",
    "vendidos": 10000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "power-bank-10000-mah-turbo-22": {
    "nome": "Power Bank 10000 mah Turbo 22.5w Carregador Portátil Display Digital Usb C Universal",
