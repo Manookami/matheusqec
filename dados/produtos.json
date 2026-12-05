@@ -472,8 +472,7 @@
    "busca": "iphone 17 256 gb 8 gb preto distribuidor autorizado",
    "vendidos": 10000,
    "nota": 4.9,
-   "atalho": "iphone17",
-   "afiliado_errado": true
+   "atalho": "iphone17"
   },
   "apple-iphone-16-256-gb-preto": {
    "nome": "Apple iPhone 16 (256 GB) - Preto - Distribuidor Autorizado",
@@ -495,8 +494,7 @@
    "videos": [],
    "busca": "apple iphone 15 128 gb azul distribuidor autorizado",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "apple-iphone-16-128-gb-ultramarine": {
    "nome": "Apple iPhone 16 (128 GB) - Ultramarine - Distribuidor Autorizado",
@@ -856,7 +854,8 @@
    "videos": [],
    "busca": "apple iphone 11 128 gb branco",
    "vendidos": 10000,
-   "nota": 4.6
+   "nota": 4.6,
+   "afiliado_errado": true
   },
   "celular-samsung-galaxy-s25-fe-jetblack": {
    "nome": "Celular Samsung Galaxy S25 Fe Jetblack 256gb",
@@ -1198,7 +1197,8 @@
    "videos": [],
    "busca": "iphone 17 pro max 512gb azul profundo distribuidor autorizado",
    "vendidos": 1000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "iphone-17-512-gb-preto-distribuidor": {
    "nome": "iPhone 17 512 GB - Preto - Distribuidor Autorizado",
@@ -1381,7 +1381,8 @@
     "tvs50"
    ],
    "busca": "smart tv samsung 50 u8600f",
-   "item": "MLB6087356290"
+   "item": "MLB6087356290",
+   "afiliado_errado": true
   },
   "tv-tcl-50p7k": {
    "nome": "Smart TV TCL 50\" QLED 4K 50P7K",
@@ -2210,7 +2211,8 @@
    "ml": "https://www.mercadolivre.com.br/smart-tv-55-lg-qned73-4k-webos-ai-magic/p/MLB64180180",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_830993-MLA110505911317_042026-O.webp",
    "videos": [],
-   "busca": "smart tv lg 55 qned"
+   "busca": "smart tv lg 55 qned",
+   "afiliado_errado": true
   },
   "tv-tcl-65-p7l": {
    "nome": "Smart TV TCL 65\" QLED 4K P7L",
@@ -3400,7 +3402,8 @@
    "videos": [],
    "busca": "samsung galaxy tab a9 64 gb 4 gb de ram prateado",
    "vendidos": 1000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "tablet-samsung-galaxy-tab-s11-5g": {
    "nome": "Tablet Samsung, Galaxy Tab S11 5G, Galaxy AI, S Pen, 256GB, 12GB RAM, Tela imersiva de",
@@ -3622,7 +3625,8 @@
    "videos": [],
    "busca": "fone qcy t17 bluetooth 5 1 modo game e cancelamento de ruido",
    "vendidos": 50000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "fone-headphone-jbl-tune-520bt-bluetooth": {
    "nome": "Fone Headphone JBL Tune 520BT Bluetooth Branco",
@@ -4320,7 +4324,8 @@
    "videos": [],
    "busca": "grand theft auto vi playstation 5",
    "vendidos": 100,
-   "fixado": true
+   "fixado": true,
+   "afiliado_errado": true
   },
   "controlador-sem-fio-gamesir-t4-nova": {
    "nome": "Controlador Sem Fio Gamesir T4 Nova Lite 2 Preto",
@@ -6360,7 +6365,8 @@
    ],
    "busca": "carregador power bank sem fio samsung de 25w 10 000 mah cor",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "power-bank-10000-mah-turbo-22": {
    "nome": "Power Bank 10000 mah Turbo 22.5w Carregador Portátil Display Digital Usb C Universal",
@@ -6943,8 +6949,7 @@
    "videos": [
     "xiaomi-comprar-fugir"
    ],
-   "busca": "poco f8 pro",
-   "afiliado_errado": true
+   "busca": "poco f8 pro"
   },
   "ar-condicionado-elgin-eco-inverter-iii-12000": {
    "nome": "Ar-condicionado Elgin Eco Inverter III Wi-Fi 12.000 BTUs Frio 220V",
