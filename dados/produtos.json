@@ -433,7 +433,8 @@
    "videos": [],
    "busca": "smartphone motorola edge 60 5g 512gb 12gb ram 12gb ram boost tela",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smartphone-motorola-moto-g05-256gb-4gb": {
    "nome": "Smartphone Motorola Moto G05 256gb 4gb Ram e Camera 50mp Grafite",
@@ -683,8 +684,7 @@
    "videos": [],
    "busca": "samsung galaxy a34 5g 256 gb preto 8 gb ram",
    "vendidos": 10000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "smartphone-motorola-edge-50-fusion-5g": {
    "nome": "Smartphone Motorola Edge 50 Fusion 5G - 256GB 8GB RAM + 8GB RAM Boost 50MP Sony AI Camera",
@@ -854,8 +854,7 @@
    "videos": [],
    "busca": "apple iphone 11 128 gb branco",
    "vendidos": 10000,
-   "nota": 4.6,
-   "afiliado_errado": true
+   "nota": 4.6
   },
   "celular-samsung-galaxy-s25-fe-jetblack": {
    "nome": "Celular Samsung Galaxy S25 Fe Jetblack 256gb",
@@ -1197,8 +1196,7 @@
    "videos": [],
    "busca": "iphone 17 pro max 512gb azul profundo distribuidor autorizado",
    "vendidos": 1000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "iphone-17-512-gb-preto-distribuidor": {
    "nome": "iPhone 17 512 GB - Preto - Distribuidor Autorizado",
@@ -1344,7 +1342,8 @@
    "videos": [
     "tvs50"
    ],
-   "busca": "smart tv aoc 50u7045"
+   "busca": "smart tv aoc 50u7045",
+   "afiliado_errado": true
   },
   "tv-hisense-50a6nv": {
    "nome": "Smart TV Hisense 50\" 4K 50A6NV",
@@ -2289,7 +2288,8 @@
    "videos": [],
    "busca": "notebook gamer acer nitro v anv15 51 57ws intel core i5 13420h",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-gamer-lenovo-loq-e-15iax9e": {
    "nome": "Notebook Gamer Lenovo LOQ-e 15iax9e Intel Core i5-12450hx 16gb 512gb Ssd Rtx 3050 Windows",
@@ -4324,8 +4324,7 @@
    "videos": [],
    "busca": "grand theft auto vi playstation 5",
    "vendidos": 100,
-   "fixado": true,
-   "afiliado_errado": true
+   "fixado": true
   },
   "controlador-sem-fio-gamesir-t4-nova": {
    "nome": "Controlador Sem Fio Gamesir T4 Nova Lite 2 Preto",
@@ -4337,7 +4336,8 @@
    "busca": "controlador sem fio gamesir t4 nova lite 2 preto",
    "vendidos": 100,
    "nota": 4.8,
-   "fixado": true
+   "fixado": true,
+   "afiliado_errado": true
   },
   "controlador-de-pc-sem-fio-gamesir": {
    "nome": "Controlador De Pc Sem Fio Gamesir Nova 2 Lite",
@@ -5023,8 +5023,7 @@
    "videos": [],
    "busca": "nintendo switch sports fisico",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "pokemon-pokopia-ns2": {
    "nome": "Pokémon Pokopia - Ns2",
@@ -5375,7 +5374,8 @@
    "ml": "https://www.mercadolivre.com.br/bundle-nintendo-switch-2-mario-kart-world-3-meses-nso/p/MLB80167828",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_642168-MLA118780566083_102026-O.webp",
    "videos": [],
-   "busca": "nintendo switch 2 console mario kart"
+   "busca": "nintendo switch 2 console mario kart",
+   "afiliado_errado": true
   },
   "switch-oled": {
    "nome": "Nintendo Switch OLED 64GB",

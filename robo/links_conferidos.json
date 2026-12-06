@@ -966,8 +966,8 @@
  },
  "notebook-gamer-acer-nitro-v-anv15": {
   "url": "https://meli.la/2pynxv3",
-  "titulo": "Notebook Gamer Acer Nitro V ANV15-51-57WS Intel® Core™ i5-13420H 13ªGeração 512SSD 8GB Nvidia® GeForce® RTX 3050 GDDR6 Linux Gutta 15,6&#x27; - R$ 5.199",
-  "parecido": 1.0
+  "titulo": "",
+  "parecido": 0.0
  },
  "notebook-gamer-lenovo-loq-e-15iax9e": {
   "url": "https://meli.la/1JwyAxW",
@@ -1031,7 +1031,7 @@
  },
  "notebook-samsung-galaxy-book4-windows-11": {
   "url": "https://meli.la/2v7188A",
-  "titulo": "Notebook Samsung Galaxy Book4 Windows 11 Home Intel Core I3 8gb 256gb Ssd 15.6&#x27;&#x27; Full Hd Led 1.55 Kg Grafite - R$ 3.787",
+  "titulo": "Notebook Samsung Galaxy Book4 Windows 11 Home Intel Core I3 8gb 256gb Ssd 15.6&#x27;&#x27; Full Hd Led 1.55 Kg Grafite - R$ 3.669",
   "parecido": 1.0
  },
  "notebook-dell-inspiron-i15-i1300-a60p": {
@@ -1876,7 +1876,7 @@
  },
  "controlador-sem-fio-gamesir-t4-nova": {
   "url": "https://meli.la/1JttvyX",
-  "titulo": "Controlador De Jogo Sem Fio Preto - R$ 179,09",
+  "titulo": "Controlador De Jogo Sem Fio Preto - R$ 172,19",
   "parecido": 0.2
  },
  "controlador-de-pc-sem-fio-gamesir": {
@@ -2206,7 +2206,7 @@
  },
  "nintendo-switch-console-nsha07776101fgr-32gb-console": {
   "url": "https://meli.la/2r2gYrk",
-  "titulo": "Console Nintendo Switch Neon + Mario Wonder + 3 meses online preto - R$ 2.299",
+  "titulo": "Console Nintendo Switch Neon + Mario Wonder + 3 meses online preto - R$ 2.290",
   "parecido": 0.4
  },
  "microsoft-xbox-series-s-512gb-kit": {
@@ -2341,8 +2341,8 @@
  },
  "switch-2": {
   "url": "https://meli.la/11JJXw1",
-  "titulo": "Bundle Nintendo Switch 2 + Mario Kart World + 3 Meses NSO - R$ 4.699",
-  "parecido": 1.0
+  "titulo": "",
+  "parecido": 0.0
  },
  "switch-oled": {
   "url": "https://meli.la/1BrxJMb",
