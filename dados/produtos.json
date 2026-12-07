@@ -433,8 +433,7 @@
    "videos": [],
    "busca": "smartphone motorola edge 60 5g 512gb 12gb ram 12gb ram boost tela",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smartphone-motorola-moto-g05-256gb-4gb": {
    "nome": "Smartphone Motorola Moto G05 256gb 4gb Ram e Camera 50mp Grafite",
@@ -695,7 +694,8 @@
    "videos": [],
    "busca": "smartphone motorola edge 50 fusion 5g 256gb 8gb ram 8gb ram boost",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "smartphone-moto-g75-5g-256gb-vegan": {
    "nome": "Smartphone Moto G75 5g 256gb Vegan Leather Cor Azul Motorola",
@@ -830,8 +830,7 @@
    "videos": [],
    "busca": "realme c55 dual sim 256 gb sunshower 8 gb ram",
    "vendidos": 10000,
-   "nota": 4.7,
-   "afiliado_errado": true
+   "nota": 4.7
   },
   "realme-c53-dual-sim-128-gb": {
    "nome": "Realme C53 Dual SIM 128 GB Champion gold 6 GB RAM",
@@ -854,7 +853,8 @@
    "videos": [],
    "busca": "apple iphone 11 128 gb branco",
    "vendidos": 10000,
-   "nota": 4.6
+   "nota": 4.6,
+   "afiliado_errado": true
   },
   "celular-samsung-galaxy-s25-fe-jetblack": {
    "nome": "Celular Samsung Galaxy S25 Fe Jetblack 256gb",
@@ -1196,7 +1196,8 @@
    "videos": [],
    "busca": "iphone 17 pro max 512gb azul profundo distribuidor autorizado",
    "vendidos": 1000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "iphone-17-512-gb-preto-distribuidor": {
    "nome": "iPhone 17 512 GB - Preto - Distribuidor Autorizado",
@@ -1285,8 +1286,7 @@
    "videos": [
     "iphone-17e"
    ],
-   "busca": "iphone 16 apple",
-   "afiliado_errado": true
+   "busca": "iphone 16 apple"
   },
   "iphone-15": {
    "nome": "Apple iPhone 15 128GB",
@@ -1571,7 +1571,8 @@
    "videos": [],
    "busca": "smart tv profissional 4k 43 lg uhd 43au801 processador 7 ai ger8",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smart-tv-lg-uhd-ai-ua75": {
    "nome": "Smart TV LG UHD AI UA75 43 polegadas HDR10 Pro Processador α7 AI Ger8 webOS 25",
@@ -2506,7 +2507,8 @@
    "videos": [],
    "busca": "notebook gamer 15 6 acer nitro v 15 processador amd ryzen 7",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-acer-aspire-go-15-ag15": {
    "nome": "Notebook Acer Aspire Go 15 AG15-71P-53D9 Intel® Core I5-13420h 13ªg 16GB Ram 512SSD Linux",
@@ -2676,8 +2678,7 @@
    "videos": [],
    "busca": "notebook vaio fe16 intel core i5 1334u 13 gen linux debian 12",
    "vendidos": 1000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-acer-aspire-go-15-i5": {
    "nome": "Notebook Acer Aspire Go 15 I5 1334u 8gb 256g Windows 11 Home Cinza",
@@ -3247,7 +3248,8 @@
    "videos": [],
    "busca": "tablet samsung galaxy tab a9 sm x110 64gb wi fi preto preto",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "tablet-infantil-patrulha-canina-4gb-ram": {
    "nome": "Tablet Infantil Patrulha Canina 4gb Ram 64gb Multi - Nb421",
@@ -3459,7 +3461,8 @@
    "videos": [],
    "busca": "tablet xiaomi redmi pad pro 12 1 8gb 256gb cor azul",
    "vendidos": 500,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "xiaomi-redmi-pad-2-pro-5ghz": {
    "nome": "Xiaomi Redmi Pad 2 Pro 5ghz 8gb Ram 256gb Tablet Sylver",
@@ -3625,8 +3628,7 @@
    "videos": [],
    "busca": "fone qcy t17 bluetooth 5 1 modo game e cancelamento de ruido",
    "vendidos": 50000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "fone-headphone-jbl-tune-520bt-bluetooth": {
    "nome": "Fone Headphone JBL Tune 520BT Bluetooth Branco",
@@ -4163,8 +4165,7 @@
    "videos": [],
    "busca": "apple watch se 3 gps caixa estelar de aluminio 40 mm pulseira",
    "vendidos": 1000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "apple-watch-se-3-gps-caixa-2": {
    "nome": "Apple Watch SE 3 GPS • Caixa meia-noite de alumínio – 40 mm • Pulseira esportiva meia-noit",
@@ -4324,7 +4325,8 @@
    "videos": [],
    "busca": "grand theft auto vi playstation 5",
    "vendidos": 100,
-   "fixado": true
+   "fixado": true,
+   "afiliado_errado": true
   },
   "controlador-sem-fio-gamesir-t4-nova": {
    "nome": "Controlador Sem Fio Gamesir T4 Nova Lite 2 Preto",
@@ -4336,8 +4338,7 @@
    "busca": "controlador sem fio gamesir t4 nova lite 2 preto",
    "vendidos": 100,
    "nota": 4.8,
-   "fixado": true,
-   "afiliado_errado": true
+   "fixado": true
   },
   "controlador-de-pc-sem-fio-gamesir": {
    "nome": "Controlador De Pc Sem Fio Gamesir Nova 2 Lite",
@@ -4957,7 +4958,8 @@
    "videos": [],
    "busca": "nintendo switch lite 32gb standard azul",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "controle-sem-fio-dualsense-edge-midnight": {
    "nome": "Controle Sem Fio Dualsense Edge Midnight Black Ps5",
@@ -5023,7 +5025,8 @@
    "videos": [],
    "busca": "nintendo switch sports fisico",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "pokemon-pokopia-ns2": {
    "nome": "Pokémon Pokopia - Ns2",
@@ -5149,7 +5152,8 @@
    "videos": [],
    "busca": "ea sports fc 27 ps5",
    "vendidos": 1000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "onimusha-way-of-the-sword-ps5": {
    "nome": "Onimusha: Way of the Sword - PS5",
@@ -5363,8 +5367,7 @@
    "ml": "https://www.mercadolivre.com.br/console-xbox-series-x-1tb-standard-com-rapido-preto/p/MLB28560773",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_663232-MLA99954345863_112025-O.webp",
    "videos": [],
-   "busca": "xbox series x console microsoft",
-   "afiliado_errado": true
+   "busca": "xbox series x console microsoft"
   },
   "switch-2": {
    "nome": "Nintendo Switch 2 + Mario Kart World",
@@ -5374,8 +5377,7 @@
    "ml": "https://www.mercadolivre.com.br/bundle-nintendo-switch-2-mario-kart-world-3-meses-nso/p/MLB80167828",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_642168-MLA118780566083_102026-O.webp",
    "videos": [],
-   "busca": "nintendo switch 2 console mario kart",
-   "afiliado_errado": true
+   "busca": "nintendo switch 2 console mario kart"
   },
   "switch-oled": {
    "nome": "Nintendo Switch OLED 64GB",
@@ -5531,7 +5533,8 @@
    "videos": [],
    "busca": "panela de arroz fast rice 5 premium mondial 400w npe 08 5x",
    "vendidos": 100000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "mouse-sem-fio-m280-preto-logitech": {
    "nome": "Mouse sem fio M280 Preto Logitech",
@@ -6106,8 +6109,7 @@
    "videos": [],
    "busca": "carregador portatil power bank turbo i2go 20000mah 20w com display digital",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "carregador-portatil-power-bank-basike-20000mah": {
    "nome": "Carregador Portátil Power Bank Basike 20000mAh 22.5W Rápido Cabos Embutidos Tipo C iPhone",
@@ -6241,8 +6243,7 @@
    "videos": [],
    "busca": "monitor lg ultragear 24g411a b 24 fhd 144hz 1ms mbr nvidia g",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "monitor-aoc-24-100hz-1ms-gaming": {
    "nome": "Monitor AOC 24\" 100Hz 1ms Gaming HDMI 24B35HM2",
