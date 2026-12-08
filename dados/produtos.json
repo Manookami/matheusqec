@@ -6962,7 +6962,8 @@
    "atalho": "elgin12",
    "videos": [
     "casa-ar",
-    "casa-clima-ou-ar"
+    "casa-clima-ou-ar",
+    "casa-ar-luz"
    ]
   },
   "ar-condicionado-gree-g-side-12000": {
@@ -7009,7 +7010,10 @@
    "ml": "https://www.mercadolivre.com.br/p/MLB66154233",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_953350-MLA108032205437_032026-F.jpg",
    "busca": "ar condicionado split inverter 9000 btus quarto",
-   "atalho": "elgin9"
+   "atalho": "elgin9",
+   "videos": [
+    "casa-ar-luz"
+   ]
   },
   "ar-condicionado-philco-inverter-9000": {
    "nome": "Ar-condicionado Philco Inverter 9.000 BTUs Frio PAC9000IFM15",
@@ -7799,6 +7803,30 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_954177-MLA112214181672_062026-F.jpg",
    "busca": "caixa de som inteligente amazon echo dot max"
   },
+  "ar-condicionado-lg-dual-inverter-ai-air-9000": {
+   "nome": "Ar-condicionado LG Dual Inverter AI Air 9.000 BTUs Frio 220V",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/16kaPHR",
+   "ml": "https://www.mercadolivre.com.br/p/MLB66700360",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_992372-MLA108801774151_032026-F.jpg",
+   "busca": "ar condicionado lg dual inverter ai air 9000 frio",
+   "atalho": "lgaiair9",
+   "videos": [
+    "casa-ar-luz"
+   ]
+  },
+  "ar-condicionado-daikin-full-inverter-9000": {
+   "nome": "Ar-condicionado Daikin Full Inverter FTKC09T5VL 9.000 BTUs Frio",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/1pTFZXU",
+   "ml": "https://www.mercadolivre.com.br/p/MLB62548400",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_803539-MLA99608995755_112025-F.jpg",
+   "busca": "ar condicionado daikin full inverter 9000 frio",
+   "atalho": "daikin9",
+   "videos": [
+    "casa-ar-luz"
+   ]
+  },
   "camera-lampada-hw-360-full-hd": {
    "nome": "Câmera Lâmpada Wi-Fi HW 360° Full HD (E27, visão noturna e áudio)",
    "categoria": "seguranca",
@@ -8078,6 +8106,12 @@
   "acessorios-galaxy": {
    "titulo": "Os Acessórios que Valem a Pena pro Seu Galaxy (e os que São Furada)",
    "url": "https://www.youtube.com/watch?v=l4LvVR1842U"
+  },
+  "casa-ar-luz": {
+   "titulo": "Os Ar-Condicionados que MENOS Gastam Luz em 2026 (Cuidado com os Falsos Econômicos!)",
+   "url": "",
+   "lado": "casa",
+   "aba": "Ar que gasta menos"
   },
   "casa-lampada-camera": {
    "titulo": "Lâmpada Câmera Vale a Pena? NÃO Compre Antes de Ver Isso",
