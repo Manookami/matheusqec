@@ -7798,6 +7798,54 @@
    "ml": "https://www.mercadolivre.com.br/p/MLB60085379",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_954177-MLA112214181672_062026-F.jpg",
    "busca": "caixa de som inteligente amazon echo dot max"
+  },
+  "camera-lampada-hw-360-full-hd": {
+   "nome": "Câmera Lâmpada Wi-Fi HW 360° Full HD (E27, visão noturna e áudio)",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/2tg65sR",
+   "ml": "https://www.mercadolivre.com.br/p/MLB50368081",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_618454-MLA113146753504_072026-F.jpg",
+   "busca": "camera lampada wifi 360 e27",
+   "atalho": "hw360",
+   "videos": [
+    "casa-lampada-camera"
+   ]
+  },
+  "camera-lampada-ekaza-eks-8177": {
+   "nome": "Câmera Lâmpada Wi-Fi Ekaza EKS-8177 1080p (acende luz, app iCSee)",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/1KopDgq",
+   "ml": "https://www.mercadolivre.com.br/p/MLB64211887",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_764490-MLA104109794032_012026-F.jpg",
+   "busca": "camera lampada wifi icsee",
+   "atalho": "eks8177",
+   "videos": [
+    "casa-lampada-camera"
+   ]
+  },
+  "camera-lampada-hw-kit-2": {
+   "nome": "Kit 2 Câmeras Lâmpada Wi-Fi HW 360° Full HD (E27, app Yoosee)",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/22VgLaX",
+   "ml": "https://www.mercadolivre.com.br/p/MLB50372838",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_682433-MLA113148105518_072026-F.jpg",
+   "busca": "kit 2 camera lampada wifi 360",
+   "atalho": "kithw",
+   "videos": [
+    "casa-lampada-camera"
+   ]
+  },
+  "camera-lampada-intelbras-im6-full-color": {
+   "nome": "Câmera Lâmpada Intelbras iM6 Full Color 3MP 360° Wi-Fi",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/1XsKtKN",
+   "ml": "https://www.mercadolivre.com.br/p/MLB44844303",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_646896-MLA100008395327_122025-F.jpg",
+   "busca": "camera lampada intelbras im6",
+   "atalho": "im6",
+   "videos": [
+    "casa-lampada-camera"
+   ]
   }
  },
  "paginas": [
@@ -8030,6 +8078,12 @@
   "acessorios-galaxy": {
    "titulo": "Os Acessórios que Valem a Pena pro Seu Galaxy (e os que São Furada)",
    "url": "https://www.youtube.com/watch?v=l4LvVR1842U"
+  },
+  "casa-lampada-camera": {
+   "titulo": "Lâmpada Câmera Vale a Pena? NÃO Compre Antes de Ver Isso",
+   "url": "",
+   "lado": "casa",
+   "aba": "Lâmpada câmera"
   }
  }
 }
