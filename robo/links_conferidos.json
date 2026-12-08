@@ -1,7 +1,7 @@
 {
  "celular-samsung-galaxy-s25-ultra-5g": {
   "url": "https://meli.la/1jnug4J",
-  "titulo": "Celular Samsung Galaxy S25 Ultra 5g, 256gb, 12gb, Câm. Quád. Titanium Black - R$ 5.299",
+  "titulo": "Celular Samsung Galaxy S25 Ultra 5g, 256gb, 12gb, Câm. Quád. Titanium Black - R$ 5.199",
   "parecido": 1.0
  },
  "celular-samsung-galaxy-s26-5g-256gb": {
@@ -151,8 +151,8 @@
  },
  "smartphone-motorola-edge-60-5g-512gb": {
   "url": "https://meli.la/1CFznbz",
-  "titulo": "Smartphone Motorola Edge 60 5g - 512gb 12gb Ram+12gb Ram Boost, Tela Quad-curve Moto Ai 50mp Sony Camera Ultrarresistencia Militar Ip68 + Ip69 - Verde - R$ 2.699",
-  "parecido": 1.0
+  "titulo": "",
+  "parecido": 0.0
  },
  "smartphone-motorola-moto-g05-256gb-4gb": {
   "url": "https://meli.la/2Zg1Xm5",
@@ -596,8 +596,8 @@
  },
  "smart-tv-profissional-lg-43-full": {
   "url": "https://meli.la/1teHeQc",
-  "titulo": "Smart TV Profissional LG 43&quot; Full HD Processador a5 Ger6 AI Alexa Integrada webOS 23 – 43LR671C-B - R$ 2.499",
-  "parecido": 1.0
+  "titulo": "",
+  "parecido": 0.0
  },
  "smart-tv-aiwa-43-android-full": {
   "url": "https://meli.la/2cPrWzZ",
@@ -1136,8 +1136,8 @@
  },
  "notebook-vaio-fe16-intel-core-i5": {
   "url": "https://meli.la/31Bq6ma",
-  "titulo": "Notebook VAIO FE16 Intel Core i5-1334U - 13ª Gen Linux Debian 12 - 8GB RAM 256GB SSD Tela 16&quot; IPS WUXGA Antirreflexo - Cinza Grafite - VJFE62F11X-B0911H - R$ 3.199",
-  "parecido": 1.0
+  "titulo": "",
+  "parecido": 0.0
  },
  "notebook-acer-aspire-go-15-i5": {
   "url": "https://meli.la/2qCgRt2",
@@ -1511,8 +1511,8 @@
  },
  "galaxy-tab-a9-plus": {
   "url": "https://meli.la/2dSCppn",
-  "titulo": "Tablet Samsung Galaxy Tab A9+ de 11&quot; Wi-Fi 64 GB Grafite - R$ 1.842",
-  "parecido": 0.8
+  "titulo": "",
+  "parecido": 0.0
  },
  "redmi-pad-2": {
   "url": "https://meli.la/2Ayv3iR",
@@ -1561,8 +1561,8 @@
  },
  "fone-qcy-t17-bluetooth-5-1": {
   "url": "https://meli.la/1LU6hVZ",
-  "titulo": "Fone Qcy T17 Bluetooth 5.1 Modo Game E Cancelamento De Ruído Cor Preto - R$ 197",
-  "parecido": 1.0
+  "titulo": "",
+  "parecido": 0.0
  },
  "fone-headphone-jbl-tune-520bt-bluetooth": {
   "url": "https://meli.la/11b3YNF",
@@ -1596,7 +1596,7 @@
  },
  "fone-de-ouvido-jbl-tune-530bt": {
   "url": "https://meli.la/2MMLD8b",
-  "titulo": "Fone de Ouvido On-ear Sem Fio JBL Tune 530BT Pure Bass Preto - R$ 206,40",
+  "titulo": "Fone de Ouvido On-ear Sem Fio JBL Tune 530BT Pure Bass Preto - R$ 209",
   "parecido": 0.43
  },
  "smartwatch-samsung-galaxy-fit3-display-1": {
@@ -1801,8 +1801,8 @@
  },
  "apple-watch-se-3-gps-caixa": {
   "url": "https://meli.la/1kkhY1W",
-  "titulo": "Apple Watch SE 3 GPS • Caixa estelar de alumínio – 40 mm • Pulseira esportiva estelar – P/M - Distribuidor Autorizado - R$ 2.804",
-  "parecido": 1.0
+  "titulo": "",
+  "parecido": 0.0
  },
  "apple-watch-se-3-gps-caixa-2": {
   "url": "https://meli.la/2uK2Hp6",
@@ -2206,7 +2206,7 @@
  },
  "nintendo-switch-console-nsha07776101fgr-32gb-console": {
   "url": "https://meli.la/2r2gYrk",
-  "titulo": "Console Nintendo Switch Neon + Mario Wonder + 3 meses online preto - R$ 2.350",
+  "titulo": "Console Nintendo Switch Neon + Mario Wonder + 3 meses online preto - R$ 2.166",
   "parecido": 0.4
  },
  "microsoft-xbox-series-s-512gb-kit": {
@@ -3512,6 +3512,51 @@
  "caixa-de-som-inteligente-amazon-echo-dot-max": {
   "url": "https://meli.la/22otcMx",
   "titulo": "Caixa de som inteligente Amazon Echo Dot Max - R$ 594,27",
+  "parecido": 1.0
+ },
+ "ar-condicionado-lg-dual-inverter-ai-air-9000": {
+  "url": "https://meli.la/16kaPHR",
+  "titulo": "Ar Condicionado Split LG Dual Inverter AI Air 9000 BTU Frio - R$ 3.941",
+  "parecido": 0.7
+ },
+ "ar-condicionado-daikin-full-inverter-9000": {
+  "url": "https://meli.la/1pTFZXU",
+  "titulo": "Ar Condicionado Split Hi Wall Inverter R-32 Full Daikin FTKC09T5VL 9.000 BTUs Frio Monofásico - R$ 3.121",
+  "parecido": 1.0
+ },
+ "camera-lampada-hw-360-full-hd": {
+  "url": "https://meli.la/2tg65sR",
+  "titulo": "Câmera de Segurança IP Wi-Fi Lâmpada E27 HW 360° Full HD com Visão Noturna e Áudio - HW - R$ 61,38",
+  "parecido": 1.0
+ },
+ "camera-lampada-ekaza-eks-8177": {
+  "url": "https://meli.la/1KopDgq",
+  "titulo": "Camera Ip Segurança Lampada Eks Icsee Wi-fi 1080p Espiã Cor Branca - R$ 48,44",
+  "parecido": 0.5
+ },
+ "camera-lampada-hw-kit-2": {
+  "url": "https://meli.la/22VgLaX",
+  "titulo": "Kit C/ 2 Câmeras Lâmpada Ip Wi-fi 360° | Visão Colorida | Áudio | Sensor De Movimento | E27 App Yoosee- Hw - R$ 128,25",
+  "parecido": 0.8
+ },
+ "camera-lampada-intelbras-im6-full-color": {
+  "url": "https://meli.la/1XsKtKN",
+  "titulo": "Câmera Lâmpada Intelbras Im6 Full Color 3mp 360 Wifi Interna Cor Branco - R$ 199",
+  "parecido": 1.0
+ },
+ "redmi-buds-6-play": {
+  "url": "https://meli.la/19NrHYF",
+  "titulo": "Fone De Ouvido Sem Fio Xiaomi Redmi Buds 6 Play Preto - R$ 88,90",
+  "parecido": 1.0
+ },
+ "ugreen-45w-gan": {
+  "url": "https://meli.la/2aPrGxp",
+  "titulo": "Carregador de Parede Ugreen 45W GaN com Porta USB C para Smartphones e Notebooks Branco - R$ 113,99",
+  "parecido": 1.0
+ },
+ "jbl-go-essential-2": {
+  "url": "https://meli.la/2jNpjp1",
+  "titulo": "Caixa de Som Bluetooth Portátil - JBL Go Essential 2 - JBL Original Pro Sound, IP67, até 5h de Bateria, USB-C e Design Ultracompacto - Preta - R$ 206,31",
   "parecido": 1.0
  }
 }

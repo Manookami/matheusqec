@@ -26,7 +26,8 @@
    "videos": [
     "s25ultra",
     "samsung10",
-    "s25-ultra-vs-s25-fe"
+    "s25-ultra-vs-s25-fe",
+    "xiaomi-ficou-cara"
    ],
    "busca": "celular samsung galaxy s25 ultra 5g 256gb 12gb cam quad titanium black",
    "vendidos": 10000,
@@ -39,7 +40,8 @@
    "ml": "https://www.mercadolivre.com.br/celular-samsung-galaxy-s26-5g-256gb-12gb-ram-galaxy-ai-camera-tripla-de-501210-tela-de-63-preto/p/MLB65560106",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_615210-MLA109050269404_032026-O.webp",
    "videos": [
-    "samsung10"
+    "samsung10",
+    "xiaomi-ficou-cara"
    ],
    "busca": "celular samsung galaxy s26 5g 256gb 12gb ram galaxy ai camera tripla",
    "vendidos": 1000,
@@ -100,7 +102,8 @@
     "celularhoje",
     "celulares5",
     "moto-edge-70-pro",
-    "xiaomi-comprar-fugir"
+    "xiaomi-comprar-fugir",
+    "xiaomi-ficou-cara"
    ],
    "busca": "poco x8 pro"
   },
@@ -297,7 +300,9 @@
    "afiliado": "https://meli.la/12dy9e2",
    "ml": "https://www.mercadolivre.com.br/samsung-galaxy-s25-5g-256gb-12gb-camera-tripla-azul-marinho/p/MLB45502223",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_839006-MLA100007826225_122025-O.webp",
-   "videos": [],
+   "videos": [
+    "xiaomi-ficou-cara"
+   ],
    "busca": "samsung galaxy s25 5g 256gb 12gb camera tripla azul marinho",
    "vendidos": 10000,
    "nota": 4.9
@@ -308,7 +313,9 @@
    "afiliado": "https://meli.la/2jVnbfJ",
    "ml": "https://www.mercadolivre.com.br/celular-samsung-galaxy-s25-fe-5g-128gb-8gb-ram-camera-tripla-de-50128-tela-grande-de-67-jetblack/p/MLB61692896",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_840870-MLA96785958150_112025-O.webp",
-   "videos": [],
+   "videos": [
+    "xiaomi-ficou-cara"
+   ],
    "busca": "celular samsung galaxy s25 fe 5g 128gb 8gb ram camera tripla de",
    "vendidos": 10000,
    "nota": 4.9
@@ -322,8 +329,7 @@
    "videos": [],
    "busca": "samsung galaxy s24 fe 8gb ram 256gb rom 5g grafite",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smartphone-samsung-galaxy-a36-5g-128gb": {
    "nome": "Smartphone Samsung Galaxy A36 5g 128gb 6gb Ram Câmera Tripla De Até 50mp Selfie De 12mp",
@@ -344,7 +350,8 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_969960-MLA116373017861_082026-O.webp",
    "videos": [
     "motorola-comprar-fugir",
-    "moto-edge-70-pro"
+    "moto-edge-70-pro",
+    "xiaomi-ficou-cara"
    ],
    "busca": "smartphone motorola edge 60 pro 5g 256gb 12gb ram camera traseira 50",
    "vendidos": 10000,
@@ -433,7 +440,8 @@
    "videos": [],
    "busca": "smartphone motorola edge 60 5g 512gb 12gb ram 12gb ram boost tela",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smartphone-motorola-moto-g05-256gb-4gb": {
    "nome": "Smartphone Motorola Moto G05 256gb 4gb Ram e Camera 50mp Grafite",
@@ -671,8 +679,7 @@
    "videos": [],
    "busca": "samsung galaxy a55 5g dual sim 256 gb azul escuro 8 gb",
    "vendidos": 10000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "samsung-galaxy-a34-5g-256-gb": {
    "nome": "Samsung Galaxy A34 5G 256 GB preto 8 GB RAM",
@@ -760,7 +767,9 @@
    "afiliado": "https://meli.la/1NdBGxh",
    "ml": "https://www.mercadolivre.com.br/poco-c85-256gb-dual-sim-preto/p/MLB61672268",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_621622-MLA97218141337_112025-O.webp",
-   "videos": [],
+   "videos": [
+    "xiaomi-ficou-cara"
+   ],
    "busca": "poco c85 256gb dual sim preto",
    "vendidos": 10000,
    "nota": 4.8
@@ -957,7 +966,9 @@
    "afiliado": "https://meli.la/2bCZaPS",
    "ml": "https://www.mercadolivre.com.br/celular-samsung-galaxy-a57-5g-128gb-8gb-ram-recursos-ai/p/MLB67410010",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_759289-MLA112991671232_072026-O.webp",
-   "videos": [],
+   "videos": [
+    "xiaomi-ficou-cara"
+   ],
    "busca": "celular samsung galaxy a57 5g 128gb 8gb ram recursos ai",
    "vendidos": 5000,
    "nota": 4.9
@@ -1342,8 +1353,7 @@
    "videos": [
     "tvs50"
    ],
-   "busca": "smart tv aoc 50u7045",
-   "afiliado_errado": true
+   "busca": "smart tv aoc 50u7045"
   },
   "tv-hisense-50a6nv": {
    "nome": "Smart TV Hisense 50\" 4K 50A6NV",
@@ -1460,7 +1470,8 @@
    "videos": [],
    "busca": "smart tv profissional lg 43 full hd processador a5 ger6 ai alexa",
    "vendidos": 50000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smart-tv-aiwa-43-android-full": {
    "nome": "Smart TV AIWA 43” Android Full HD Borda Ultrafina HDR10 Dolby Áudio AWS-TV-43-BL-02-A",
@@ -1850,8 +1861,7 @@
    "videos": [],
    "busca": "smart tv 43 full hd aoc roku tv 43s5045 78g hdmi 1",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smart-tv-tcl-50-polegadas-qled": {
    "nome": "Smart TV TCL 50 Polegadas QLED 4K P7K WiFi Bluetooth Google TV HDR10+ Dolby Atmos Dolby",
@@ -1953,8 +1963,7 @@
    "videos": [],
    "busca": "smart tv 55 55s62 4k uhd led google tv semp tcl",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smart-tv-u8100f-crystal-uhd-4k": {
    "nome": "Smart Tv U8100f Crystal Uhd 4k 2025 65 Preto Samsung Bivolt",
@@ -2678,7 +2687,8 @@
    "videos": [],
    "busca": "notebook vaio fe16 intel core i5 1334u 13 gen linux debian 12",
    "vendidos": 1000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-acer-aspire-go-15-i5": {
    "nome": "Notebook Acer Aspire Go 15 I5 1334u 8gb 256g Windows 11 Home Cinza",
@@ -3248,8 +3258,7 @@
    "videos": [],
    "busca": "tablet samsung galaxy tab a9 sm x110 64gb wi fi preto preto",
    "vendidos": 10000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "tablet-infantil-patrulha-canina-4gb-ram": {
    "nome": "Tablet Infantil Patrulha Canina 4gb Ram 64gb Multi - Nb421",
@@ -3514,7 +3523,8 @@
    "ml": "https://www.mercadolivre.com.br/tablet-samsung-galaxy-tab-a9-wi-fi-64gb-4gb-ram-tela-11-grafite-sm-x210nzaazto/p/MLB29687357",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_669379-MLA95704100626_102025-O.webp",
    "videos": [],
-   "busca": "samsung galaxy tab a9 plus tablet"
+   "busca": "samsung galaxy tab a9 plus tablet",
+   "afiliado_errado": true
   },
   "redmi-pad-2": {
    "nome": "Xiaomi Redmi Pad 2 256GB",
@@ -3569,7 +3579,8 @@
    "ml": "https://www.mercadolivre.com.br/fone-bluetooth-samsung-galaxy-buds-core-preto/p/MLB52845211",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_733029-MLA96883295535_102025-O.webp",
    "videos": [
-    "acessorios-galaxy"
+    "acessorios-galaxy",
+    "acessorios-levar"
    ],
    "busca": "fone bluetooth samsung galaxy buds core preto",
    "vendidos": 100000,
@@ -3628,7 +3639,8 @@
    "videos": [],
    "busca": "fone qcy t17 bluetooth 5 1 modo game e cancelamento de ruido",
    "vendidos": 50000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "fone-headphone-jbl-tune-520bt-bluetooth": {
    "nome": "Fone Headphone JBL Tune 520BT Bluetooth Branco",
@@ -4165,7 +4177,8 @@
    "videos": [],
    "busca": "apple watch se 3 gps caixa estelar de aluminio 40 mm pulseira",
    "vendidos": 1000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "apple-watch-se-3-gps-caixa-2": {
    "nome": "Apple Watch SE 3 GPS • Caixa meia-noite de alumínio – 40 mm • Pulseira esportiva meia-noit",
@@ -4206,7 +4219,9 @@
    "afiliado": "https://meli.la/1PjUubX",
    "ml": "https://www.mercadolivre.com.br/pulseira-inteligente-xiaomi-smart-band-9-active-bege/p/MLB57792127",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_833603-MLA96421762836_102025-O.webp",
-   "videos": [],
+   "videos": [
+    "acessorios-levar"
+   ],
    "busca": "pulseira inteligente xiaomi smart band 9 active bege",
    "vendidos": 1000,
    "nota": 4.8
@@ -4275,7 +4290,9 @@
    "afiliado": "https://meli.la/1zrc6JU",
    "ml": "https://www.mercadolivre.com.br/controle-gamepad-gamesir-x5-lite-usb-c-android-iphone-1516-mobile-hall-effect-turbo-leve-preto/p/MLB50567982",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_877627-MLA99998011217_112025-O.webp",
-   "videos": [],
+   "videos": [
+    "acessorios-levar"
+   ],
    "busca": "controle gamepad gamesir x5 lite usb c android iphone 15 16 mobile",
    "vendidos": 10000,
    "nota": 4.8,
@@ -4325,8 +4342,7 @@
    "videos": [],
    "busca": "grand theft auto vi playstation 5",
    "vendidos": 100,
-   "fixado": true,
-   "afiliado_errado": true
+   "fixado": true
   },
   "controlador-sem-fio-gamesir-t4-nova": {
    "nome": "Controlador Sem Fio Gamesir T4 Nova Lite 2 Preto",
@@ -5025,8 +5041,7 @@
    "videos": [],
    "busca": "nintendo switch sports fisico",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "pokemon-pokopia-ns2": {
    "nome": "Pokémon Pokopia - Ns2",
@@ -5152,8 +5167,7 @@
    "videos": [],
    "busca": "ea sports fc 27 ps5",
    "vendidos": 1000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "onimusha-way-of-the-sword-ps5": {
    "nome": "Onimusha: Way of the Sword - PS5",
@@ -5533,8 +5547,7 @@
    "videos": [],
    "busca": "panela de arroz fast rice 5 premium mondial 400w npe 08 5x",
    "vendidos": 100000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "mouse-sem-fio-m280-preto-logitech": {
    "nome": "Mouse sem fio M280 Preto Logitech",
@@ -6007,7 +6020,9 @@
    "afiliado": "https://meli.la/2GeyJwq",
    "ml": "https://www.mercadolivre.com.br/cabo-usb-tipo-c-para-tipo-c-60w-de-1m-plus-do-brasil-super-rapido-e-blindado/p/MLB35569927",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_995361-MLA110157953034_042026-O.webp",
-   "videos": [],
+   "videos": [
+    "acessorios-levar"
+   ],
    "busca": "cabo usb tipo c para tipo c 60w de 1m plus do",
    "vendidos": 50000,
    "nota": 4.8
@@ -6118,7 +6133,8 @@
    "ml": "https://www.mercadolivre.com.br/carregador-portatil-power-bank-basike-20000mah-225w-rapido-cabos-embutidos-tipo-c-iphone-samsung/p/MLB52327865",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_919783-MLA99989975911_112025-O.webp",
    "videos": [
-    "acessorios-galaxy"
+    "acessorios-galaxy",
+    "acessorios-levar"
    ],
    "busca": "carregador portatil power bank basike 20000mah 22 5w rapido cabos embutidos tipo",
    "vendidos": 10000,
@@ -6362,7 +6378,8 @@
    "ml": "https://www.mercadolivre.com.br/carregador-power-bank-sem-fio-samsung-de-25w-10000-mah-cor-bege-s23-ultra/p/MLB38038367",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_739879-MLU77507044263_072024-O.webp",
    "videos": [
-    "acessorios-galaxy"
+    "acessorios-galaxy",
+    "acessorios-levar"
    ],
    "busca": "carregador power bank sem fio samsung de 25w 10 000 mah cor",
    "vendidos": 10000,
@@ -6375,7 +6392,9 @@
    "afiliado": "https://meli.la/2dzbadS",
    "ml": "https://www.mercadolivre.com.br/power-bank-10000-mah-turbo-225w-carregador-portatil-display-digital-usb-c-universal-iphone-samsung-xiaomi-motorola-audiophile/p/MLB69628935",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_851625-MLA111650159287_052026-O.webp",
-   "videos": [],
+   "videos": [
+    "acessorios-levar"
+   ],
    "busca": "power bank 10000 mah turbo 22 5w carregador portatil display digital usb",
    "vendidos": 10000,
    "nota": 4.8
@@ -6864,7 +6883,8 @@
    "afiliado": "https://meli.la/1YvLgtE",
    "ml": "https://www.mercadolivre.com.br/p/MLB54570111",
    "videos": [
-    "cel-ate-1000"
+    "cel-ate-1000",
+    "xiaomi-ficou-cara"
    ],
    "busca": "redmi 15",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_776912-MLA99367333406_112025-O.webp"
@@ -6913,7 +6933,8 @@
    "afiliado": "https://meli.la/2e5rpa1",
    "ml": "https://www.mercadolivre.com.br/p/MLB66140724",
    "videos": [
-    "redmi-note-15-vs-pro"
+    "redmi-note-15-vs-pro",
+    "xiaomi-ficou-cara"
    ],
    "busca": "redmi note 15 pro 5g 256gb",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_620544-MLA108009160235_032026-O.webp"
@@ -6948,7 +6969,8 @@
    "afiliado": "https://meli.la/1TCfq4B",
    "ml": "https://www.mercadolivre.com.br/p/MLB81709657",
    "videos": [
-    "xiaomi-comprar-fugir"
+    "xiaomi-comprar-fugir",
+    "xiaomi-ficou-cara"
    ],
    "busca": "poco f8 pro"
   },
@@ -7874,6 +7896,42 @@
    "videos": [
     "casa-lampada-camera"
    ]
+  },
+  "redmi-buds-6-play": {
+   "nome": "Fone Sem Fio Xiaomi Redmi Buds 6 Play Preto",
+   "categoria": "vestiveis",
+   "atalho": "buds6play",
+   "afiliado": "https://meli.la/19NrHYF",
+   "ml": "https://www.mercadolivre.com.br/p/MLB39962085",
+   "busca": "redmi buds 6 play",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_777461-MLA120150093464_112026-O.webp",
+   "videos": [
+    "acessorios-levar"
+   ]
+  },
+  "ugreen-45w-gan": {
+   "nome": "Carregador de Parede Ugreen 45W GaN USB-C",
+   "categoria": "gerais",
+   "atalho": "ugreen45",
+   "afiliado": "https://meli.la/2aPrGxp",
+   "ml": "https://www.mercadolivre.com.br/p/MLB73061145",
+   "busca": "carregador ugreen 45w gan",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_774376-MLA111880959458_062026-O.webp",
+   "videos": [
+    "acessorios-levar"
+   ]
+  },
+  "jbl-go-essential-2": {
+   "nome": "Caixa de Som JBL Go Essential 2 Preta",
+   "categoria": "gerais",
+   "atalho": "jblgo2",
+   "afiliado": "https://meli.la/2jNpjp1",
+   "ml": "https://www.mercadolivre.com.br/p/MLB57723873",
+   "busca": "jbl go essential 2",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_828055-MLA93305570205_092025-O.webp",
+   "videos": [
+    "acessorios-levar"
+   ]
   }
  },
  "paginas": [
@@ -7928,6 +7986,55 @@
     {
      "data": "2026-11-27",
      "nome": "Black Friday"
+    }
+   ]
+  },
+  {
+   "slug": "xiaomi-ou-samsung-12-12",
+   "categoria": "Celulares",
+   "titulo": "Xiaomi ou Samsung no 12.12?",
+   "resumo": "Depois da Black Friday vários Xiaomi e Poco ficaram mais caros, e os Samsung da linha S estão no menor preço.",
+   "video": {
+    "titulo": "Por que a Xiaomi Ficou CARA Depois da Black Friday (e o Samsung Ficou Mais Barato)",
+    "url": "https://www.youtube.com/watch?v=JJiuewRrJpI"
+   },
+   "escolha": {
+    "produto": "celular-samsung-galaxy-s25-fe-5g",
+    "selo": "Minha escolha",
+    "pros": [
+     "Topo de linha pelo preço de intermediário",
+     "Zoom óptico de 3x",
+     "7 anos de atualização",
+     "No menor preço que o robô do site já registrou, ou muito perto"
+    ],
+    "contras": [
+     "Bateria menor que a dos Xiaomi",
+     "Carrega a 45 W, menos que os Poco"
+    ]
+   },
+   "alternativas": [
+    {
+     "produto": "samsung-galaxy-s25-5g-256gb-12gb",
+     "para": "Quer Snapdragon 8 Elite e tamanho compacto"
+    },
+    {
+     "produto": "celular-samsung-galaxy-s25-ultra-5g",
+     "para": "Quer o melhor celular sem pagar R$ 10 mil"
+    },
+    {
+     "produto": "poco-x8-pro",
+     "para": "Prefere Xiaomi: espere voltar pra perto de R$ 2.400"
+    }
+   ],
+   "quando_comprar": "Os Samsung linha S já estão no menor preço. Xiaomi: compare com o menor preço da Black Friday antes de comprar. Presente de Natal: compre até ~15/12.",
+   "datas": [
+    {
+     "data": "2026-12-12",
+     "nome": "12.12"
+    },
+    {
+     "data": "2026-12-25",
+     "nome": "Natal"
     }
    ]
   }
@@ -8118,6 +8225,14 @@
    "url": "",
    "lado": "casa",
    "aba": "Lâmpada câmera"
+  },
+  "xiaomi-ficou-cara": {
+   "titulo": "Por que a Xiaomi Ficou CARA Depois da Black Friday (e o Samsung Ficou Mais Barato)",
+   "url": "https://www.youtube.com/watch?v=JJiuewRrJpI"
+  },
+  "acessorios-levar": {
+   "titulo": "Os Melhores Acessórios de Celular pra Levar com Você (Kit de Bolso)",
+   "url": ""
   }
  }
 }
