@@ -440,8 +440,7 @@
    "videos": [],
    "busca": "smartphone motorola edge 60 5g 512gb 12gb ram 12gb ram boost tela",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smartphone-motorola-moto-g05-256gb-4gb": {
    "nome": "Smartphone Motorola Moto G05 256gb 4gb Ram e Camera 50mp Grafite",
@@ -524,7 +523,8 @@
    "videos": [],
    "busca": "apple iphone 15 256 gb azul distribuidor autorizado",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "celular-smartphone-realme-c73-256gb-8gb": {
    "nome": "Celular Smartphone Realme C73 256gb 8gb Ram Dual Sim 120hz 6000mAh Verde",
@@ -690,7 +690,8 @@
    "videos": [],
    "busca": "samsung galaxy a34 5g 256 gb preto 8 gb ram",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "smartphone-motorola-edge-50-fusion-5g": {
    "nome": "Smartphone Motorola Edge 50 Fusion 5G - 256GB 8GB RAM + 8GB RAM Boost 50MP Sony AI Camera",
@@ -816,7 +817,8 @@
    "videos": [],
    "busca": "xiaomi redmi note 13 pro 5g dual sim 512 gb preto 12",
    "vendidos": 10000,
-   "nota": 4.7
+   "nota": 4.7,
+   "afiliado_errado": true
   },
   "xiaomi-redmi-12c-dual-sim-128": {
    "nome": "Xiaomi Redmi 12C Dual SIM 128 GB Graphite gray 4 GB RAM",
@@ -1051,8 +1053,7 @@
    "videos": [],
    "busca": "smartphone xiaomi redmi note 14 256gb 8gb ram preto lacrado original",
    "vendidos": 5000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "xiaomi-redmi-note-13-4g-esim": {
    "nome": "Xiaomi Redmi Note 13 4G (esim) Dual SIM 256 GB azul 8 GB RAM",
@@ -1252,7 +1253,8 @@
    "videos": [],
    "busca": "apple iphone 15 128 gb cor rosa",
    "vendidos": 1000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "smartphone-realme-c75-5g-256gb-8gb": {
    "nome": "Smartphone Realme C75 5g 256gb 8gb Ram Dual Sim",
@@ -1963,7 +1965,8 @@
    "videos": [],
    "busca": "smart tv 55 55s62 4k uhd led google tv semp tcl",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smart-tv-u8100f-crystal-uhd-4k": {
    "nome": "Smart Tv U8100f Crystal Uhd 4k 2025 65 Preto Samsung Bivolt",
@@ -2220,8 +2223,7 @@
    "ml": "https://www.mercadolivre.com.br/smart-tv-55-lg-qned73-4k-webos-ai-magic/p/MLB64180180",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_830993-MLA110505911317_042026-O.webp",
    "videos": [],
-   "busca": "smart tv lg 55 qned",
-   "afiliado_errado": true
+   "busca": "smart tv lg 55 qned"
   },
   "tv-tcl-65-p7l": {
    "nome": "Smart TV TCL 65\" QLED 4K P7L",
@@ -2516,8 +2518,7 @@
    "videos": [],
    "busca": "notebook gamer 15 6 acer nitro v 15 processador amd ryzen 7",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-acer-aspire-go-15-ag15": {
    "nome": "Notebook Acer Aspire Go 15 AG15-71P-53D9 Intel® Core I5-13420h 13ªg 16GB Ram 512SSD Linux",
@@ -2595,8 +2596,7 @@
    "videos": [],
    "busca": "notebook inspiron i15 i1300 a80p i7 16gb 1tb w11 preto dell",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-samsung-galaxy-book-go-snapdragon": {
    "nome": "Notebook Samsung Galaxy Book Go Snapdragon 7c Kryo 468 Octa-core 4GB RAM 128GB SSD 14\"",
@@ -2664,8 +2664,7 @@
    "videos": [],
    "busca": "notebook gamer asus tuf gaming a16 amd ryzen 7 rtx 4050 16gb",
    "vendidos": 1000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-acer-nitro-v15-anv15-52": {
    "nome": "Notebook Acer Nitro V15 ANV15‑52‑51E4 – Intel Core i5-13420H 13ª Geração 16GB DDR5 NVIDIA",
@@ -2777,8 +2776,7 @@
    "videos": [],
    "busca": "notebook asus vivobook 16 intel core i7 1355u 16gb ram 1tb ssd",
    "vendidos": 1000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "notebook-lenovo-ideapad-1-amd-ryzen": {
    "nome": "Notebook Lenovo Ideapad 1 AMD Ryzen 3 7320U 4gb 256gb SSD Linux 15.6 HD 82x5s00600",
@@ -3070,7 +3068,8 @@
    "ml": "https://www.mercadolivre.com.br/notebook-gamer-156-nitro-v-15-processador-intel-core-i9-placa-de-video-nvidia-geforce-rtx-4060-memoria-ram-de-16gb-ddr5-ssd-de-512gb-tela-ips-full-hd-de-165hz-windows-11/p/MLB52361455",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_606666-MLA118254793335_092026-O.webp",
    "videos": [],
-   "busca": "notebook gamer acer nitro v15 rtx"
+   "busca": "notebook gamer acer nitro v15 rtx",
+   "afiliado_errado": true
   },
   "tablet-samsung-galaxy-tab-a11-128gb": {
    "nome": "Tablet Samsung Galaxy Tab A11+, 128gb, 6gb Ram, Tela De 11 , Câmera Traseira 8mp, Wifi,",
@@ -3775,7 +3774,8 @@
    "videos": [],
    "busca": "smartwatch amazfit gts 4 mini 1 65 a2176 black",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "xiaomi-smart-band-mi-band-9": {
    "nome": "Xiaomi Smart Band Mi Band 9 Active Relógio Preto Lisa",
@@ -5679,8 +5679,7 @@
    "videos": [],
    "busca": "mochila notebook masculina executiva impermeavel reforcada antifurto usb trabalho faculdade",
    "vendidos": 50000,
-   "nota": 5,
-   "afiliado_errado": true
+   "nota": 5
   },
   "fritadeira-air-fryer-forno-oven-12l": {
    "nome": "Fritadeira Air Fryer Forno Oven 12L, Mondial, 2000W - AFON-12L-BI",
@@ -6472,7 +6471,8 @@
    "ml": "https://www.mercadolivre.com.br/p/MLB19731776",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_748103-MLA99906601653_112025-F.jpg",
    "videos": [
-    "casa-robo"
+    "casa-robo",
+    "casa-robo-sem-saber"
    ],
    "busca": "robo aspirador de po wap robot w90 perola automatico 3 em 1",
    "vendidos": 10000,
@@ -6497,7 +6497,9 @@
    "ml": "https://www.mercadolivre.com.br/p/MLB63436594",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_795942-MLA117310426121_092026-F.jpg",
    "videos": [
-    "casa-robo"
+    "casa-robo",
+    "casa-robo-sem-saber",
+    "casa-1212"
    ],
    "busca": "robo aspirador mi robot vacuum s40c branco 127 220v",
    "vendidos": 10000,
@@ -6767,7 +6769,8 @@
    "ml": "https://www.mercadolivre.com.br/robo-aspirador-xiaomi-vacuum-h50-branco-220v-original/p/MLB69227149",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_968455-MLA114824513814_082026-O.webp",
    "videos": [
-    "casa-robo"
+    "casa-robo",
+    "casa-robo-sem-saber"
    ],
    "busca": "robo aspirador xiaomi vacuum h50 branco 220v original",
    "vendidos": 5000,
@@ -6985,7 +6988,9 @@
    "videos": [
     "casa-ar",
     "casa-clima-ou-ar",
-    "casa-ar-luz"
+    "casa-ar-luz",
+    "casa-ar-comprar-fugir",
+    "casa-1212"
    ]
   },
   "ar-condicionado-gree-g-side-12000": {
@@ -6998,7 +7003,9 @@
    "atalho": "gree12",
    "videos": [
     "casa-ar",
-    "casa-clima-ou-ar"
+    "casa-clima-ou-ar",
+    "casa-ar-comprar-fugir",
+    "casa-1212"
    ]
   },
   "ar-condicionado-lg-dual-inverter-voice-12000": {
@@ -7010,7 +7017,8 @@
    "busca": "ar condicionado split inverter 12000 btus",
    "atalho": "lg12",
    "videos": [
-    "casa-ar"
+    "casa-ar",
+    "casa-ar-comprar-fugir"
    ]
   },
   "ar-condicionado-samsung-windfree-ai-12000": {
@@ -7022,7 +7030,9 @@
    "busca": "ar condicionado split inverter 12000 btus",
    "atalho": "windfree",
    "videos": [
-    "casa-ar"
+    "casa-ar",
+    "casa-ar-comprar-fugir",
+    "casa-1212"
    ]
   },
   "ar-condicionado-elgin-eco-inverter-iii-9000": {
@@ -7080,7 +7090,8 @@
    "busca": "climatizador de ar",
    "atalho": "clin16",
    "videos": [
-    "casa-climatizadores"
+    "casa-climatizadores",
+    "casa-1212"
    ]
   },
   "climatizador-ventisol-clin35-pro": {
@@ -7117,7 +7128,9 @@
    "busca": "robo aspirador de po",
    "atalho": "h40",
    "videos": [
-    "casa-robo"
+    "casa-robo",
+    "casa-robo-sem-saber",
+    "casa-1212"
    ]
   },
   "robo-aspirador-xiaomi-h50-pro": {
@@ -7129,7 +7142,9 @@
    "busca": "robo aspirador de po passa pano",
    "atalho": "h50pro",
    "videos": [
-    "casa-robo"
+    "casa-robo",
+    "casa-robo-sem-saber",
+    "casa-1212"
    ]
   },
   "camera-tp-link-tapo-c200": {
@@ -7141,7 +7156,8 @@
    "busca": "camera seguranca wifi interna",
    "atalho": "c200",
    "videos": [
-    "casa-cameras"
+    "casa-cameras",
+    "casa-1212"
    ]
   },
   "camera-intelbras-mibo-imx": {
@@ -7165,7 +7181,8 @@
    "busca": "camera seguranca wifi externa",
    "atalho": "c500",
    "videos": [
-    "casa-cameras"
+    "casa-cameras",
+    "casa-1212"
    ]
   },
   "camera-intelbras-im5-sc": {
@@ -7189,7 +7206,8 @@
    "busca": "camera seguranca wifi externa colorida",
    "atalho": "im7",
    "videos": [
-    "casa-cameras"
+    "casa-cameras",
+    "casa-1212"
    ]
   },
   "fechadura-digital-intelbras-fr-101": {
@@ -7199,7 +7217,10 @@
    "ml": "https://www.mercadolivre.com.br/p/MLB20938205",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_985748-MLA113670424044_072026-F.jpg",
    "busca": "fechadura digital eletronica senha",
-   "atalho": "fr101"
+   "atalho": "fr101",
+   "videos": [
+    "casa-fechadura"
+   ]
   },
   "fechadura-digital-intelbras-fr-201": {
    "nome": "Fechadura Digital de Sobrepor Intelbras FR 201 (senha e tag)",
@@ -7751,7 +7772,11 @@
    "afiliado": "https://meli.la/1S8o6Kt",
    "ml": "https://www.mercadolivre.com.br/p/MLB62061940",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_650258-MLA110387251743_042026-F.jpg",
-   "busca": "fechadura digital de embutir biometrica intelbras fr 221v"
+   "busca": "fechadura digital de embutir biometrica intelbras fr 221v",
+   "atalho": "fr221",
+   "videos": [
+    "casa-fechadura"
+   ]
   },
   "fechadura-digital-de-sobrepor-intelbras-fd1000": {
    "nome": "Fechadura Digital De Sobrepor Intelbras FD1000",
@@ -7955,7 +7980,7 @@
     ],
     "contras": [
      "Bateria de 5.000 mAh: dura o dia, mas concorrentes já têm mais",
-     "Pode vir sem carregador: separe um de 45 W compatível",
+     "Vem com carregador de só 15 W: pra carregar rápido, separe um de 45 W",
      "Para jogo pesado no máximo, o Poco X8 Pro é mais forte"
     ]
    },
@@ -8232,7 +8257,31 @@
   },
   "acessorios-levar": {
    "titulo": "Os Melhores Acessórios de Celular pra Levar com Você (Kit de Bolso)",
-   "url": ""
+   "url": "https://www.youtube.com/watch?v=1OOJhReEJDM"
+  },
+  "casa-robo-sem-saber": {
+   "titulo": "NÃO Compre Robô Aspirador Sem Saber Disso em 2026",
+   "url": "",
+   "lado": "casa",
+   "aba": "Robô aspirador"
+  },
+  "casa-ar-comprar-fugir": {
+   "titulo": "5 Ar-Condicionados pra COMPRAR e 5 pra FUGIR em 2026",
+   "url": "",
+   "lado": "casa",
+   "aba": "Ar: comprar ou fugir"
+  },
+  "casa-fechadura": {
+   "titulo": "Fechadura Digital Vale a Pena? Qual Comprar (e o que Ninguém Te Conta)",
+   "url": "",
+   "lado": "casa",
+   "aba": "Fechadura digital"
+  },
+  "casa-1212": {
+   "titulo": "12.12: Ar-Condicionado, Robô Aspirador e Câmera no MENOR PREÇO (Só o que Vale)",
+   "url": "",
+   "lado": "casa",
+   "aba": "Ofertas 12.12"
   }
  }
 }
