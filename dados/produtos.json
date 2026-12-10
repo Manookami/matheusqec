@@ -1208,8 +1208,7 @@
    "videos": [],
    "busca": "iphone 17 pro max 512gb azul profundo distribuidor autorizado",
    "vendidos": 1000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "iphone-17-512-gb-preto-distribuidor": {
    "nome": "iPhone 17 512 GB - Preto - Distribuidor Autorizado",
@@ -1584,8 +1583,7 @@
    "videos": [],
    "busca": "smart tv profissional 4k 43 lg uhd 43au801 processador 7 ai ger8",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smart-tv-lg-uhd-ai-ua75": {
    "nome": "Smart TV LG UHD AI UA75 43 polegadas HDR10 Pro Processador α7 AI Ger8 webOS 25",
@@ -1965,8 +1963,7 @@
    "videos": [],
    "busca": "smart tv 55 55s62 4k uhd led google tv semp tcl",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smart-tv-u8100f-crystal-uhd-4k": {
    "nome": "Smart Tv U8100f Crystal Uhd 4k 2025 65 Preto Samsung Bivolt",
@@ -2359,7 +2356,8 @@
    "videos": [],
    "busca": "notebook lenovo ideapad slim 3 15irh10 intel core i5 13420h 16gb 512gb",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-lenovo-ideapad-1-15iru7-intel": {
    "nome": "Notebook Lenovo Ideapad 1 15iru7 Intel Core i3-1315u 8gb 256gb Ssd Windows 11 15.6 -",
@@ -2540,8 +2538,7 @@
    "videos": [],
    "busca": "notebook asus vivobook 15 intel core i5 1334u 16gb ram 1tb ssd",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-15-6-acer-aspire-go-2": {
    "nome": "Notebook 15.6\" Acer Aspire Go com Tela Full HD Processador Intel Core i5 de 13ª Geração",
@@ -2596,7 +2593,8 @@
    "videos": [],
    "busca": "notebook inspiron i15 i1300 a80p i7 16gb 1tb w11 preto dell",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-samsung-galaxy-book-go-snapdragon": {
    "nome": "Notebook Samsung Galaxy Book Go Snapdragon 7c Kryo 468 Octa-core 4GB RAM 128GB SSD 14\"",
@@ -2664,7 +2662,8 @@
    "videos": [],
    "busca": "notebook gamer asus tuf gaming a16 amd ryzen 7 rtx 4050 16gb",
    "vendidos": 1000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-acer-nitro-v15-anv15-52": {
    "nome": "Notebook Acer Nitro V15 ANV15‑52‑51E4 – Intel Core i5-13420H 13ª Geração 16GB DDR5 NVIDIA",
@@ -4354,7 +4353,8 @@
    "busca": "controlador sem fio gamesir t4 nova lite 2 preto",
    "vendidos": 100,
    "nota": 4.8,
-   "fixado": true
+   "fixado": true,
+   "afiliado_errado": true
   },
   "controlador-de-pc-sem-fio-gamesir": {
    "nome": "Controlador De Pc Sem Fio Gamesir Nova 2 Lite",
@@ -4974,8 +4974,7 @@
    "videos": [],
    "busca": "nintendo switch lite 32gb standard azul",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "controle-sem-fio-dualsense-edge-midnight": {
    "nome": "Controle Sem Fio Dualsense Edge Midnight Black Ps5",
@@ -5041,7 +5040,8 @@
    "videos": [],
    "busca": "nintendo switch sports fisico",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "pokemon-pokopia-ns2": {
    "nome": "Pokémon Pokopia - Ns2",
@@ -5679,7 +5679,8 @@
    "videos": [],
    "busca": "mochila notebook masculina executiva impermeavel reforcada antifurto usb trabalho faculdade",
    "vendidos": 50000,
-   "nota": 5
+   "nota": 5,
+   "afiliado_errado": true
   },
   "fritadeira-air-fryer-forno-oven-12l": {
    "nome": "Fritadeira Air Fryer Forno Oven 12L, Mondial, 2000W - AFON-12L-BI",
@@ -6123,7 +6124,8 @@
    "videos": [],
    "busca": "carregador portatil power bank turbo i2go 20000mah 20w com display digital",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "carregador-portatil-power-bank-basike-20000mah": {
    "nome": "Carregador Portátil Power Bank Basike 20000mAh 22.5W Rápido Cabos Embutidos Tipo C iPhone",
