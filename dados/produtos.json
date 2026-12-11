@@ -280,7 +280,8 @@
    "videos": [],
    "busca": "celular samsung galaxy a26 5g 256gb 8gb ram camera de 50mp ip67",
    "vendidos": 50000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "redmi-note-13-4g-dual-sim": {
    "nome": "Redmi Note 13 4G Dual SIM 256GB Preto 8 GB RAM",
@@ -714,7 +715,8 @@
    "videos": [],
    "busca": "smartphone moto g75 5g 256gb vegan leather cor azul motorola",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "motorola-edge-40-neo-5g-dual": {
    "nome": "Motorola Edge 40 Neo 5G Dual SIM 256 GB Black beauty 8 GB RAM",
@@ -725,7 +727,8 @@
    "videos": [],
    "busca": "motorola edge 40 neo 5g dual sim 256 gb black beauty 8",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "celular-motorola-moto-g56-256gb-12gb": {
    "nome": "Celular Motorola Moto G56 256gb + 12gb Ram 5g Dual Sim Green",
@@ -841,7 +844,8 @@
    "videos": [],
    "busca": "realme c55 dual sim 256 gb sunshower 8 gb ram",
    "vendidos": 10000,
-   "nota": 4.7
+   "nota": 4.7,
+   "afiliado_errado": true
   },
   "realme-c53-dual-sim-128-gb": {
    "nome": "Realme C53 Dual SIM 128 GB Champion gold 6 GB RAM",
@@ -1053,7 +1057,8 @@
    "videos": [],
    "busca": "smartphone xiaomi redmi note 14 256gb 8gb ram preto lacrado original",
    "vendidos": 5000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "xiaomi-redmi-note-13-4g-esim": {
    "nome": "Xiaomi Redmi Note 13 4G (esim) Dual SIM 256 GB azul 8 GB RAM",
@@ -1208,7 +1213,8 @@
    "videos": [],
    "busca": "iphone 17 pro max 512gb azul profundo distribuidor autorizado",
    "vendidos": 1000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "iphone-17-512-gb-preto-distribuidor": {
    "nome": "iPhone 17 512 GB - Preto - Distribuidor Autorizado",
@@ -2297,8 +2303,7 @@
    "videos": [],
    "busca": "notebook gamer acer nitro v anv15 51 57ws intel core i5 13420h",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-gamer-lenovo-loq-e-15iax9e": {
    "nome": "Notebook Gamer Lenovo LOQ-e 15iax9e Intel Core i5-12450hx 16gb 512gb Ssd Rtx 3050 Windows",
@@ -2356,8 +2361,7 @@
    "videos": [],
    "busca": "notebook lenovo ideapad slim 3 15irh10 intel core i5 13420h 16gb 512gb",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-lenovo-ideapad-1-15iru7-intel": {
    "nome": "Notebook Lenovo Ideapad 1 15iru7 Intel Core i3-1315u 8gb 256gb Ssd Windows 11 15.6 -",
@@ -2504,8 +2508,7 @@
    ],
    "busca": "notebook ideapad slim 3 ryzen 7 7735hs 8gb 512gb ssd amd radeon",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-gamer-15-6-acer-nitro": {
    "nome": "Notebook Gamer 15.6\" Acer Nitro V 15 Processador AMD Ryzen 7 7735HS Placa de vídeo NVIDIA",
@@ -2708,7 +2711,8 @@
    "videos": [],
    "busca": "notebook lenovo ideapad slim 3i intel core 3 100u 8gb 256gb ssd",
    "vendidos": 1000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-lenovo-ideapad-slim-3-i5": {
    "nome": "Notebook Lenovo Ideapad Slim 3 I5-13420h 8gb 512gb W11 15,6'",
@@ -3003,8 +3007,7 @@
    "videos": [],
    "busca": "notebook acer aspire 5 15 6 fhd i7 12650h 1tb nvme 32gb",
    "vendidos": 100,
-   "nota": 4.4,
-   "afiliado_errado": true
+   "nota": 4.4
   },
   "macbook-air-13-polegadas-m5-10cpu": {
    "nome": "Macbook Air 13 Polegadas M5 10cpu 8gpu 16gb 512gb Midnight",
@@ -6124,8 +6127,7 @@
    "videos": [],
    "busca": "carregador portatil power bank turbo i2go 20000mah 20w com display digital",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "carregador-portatil-power-bank-basike-20000mah": {
    "nome": "Carregador Portátil Power Bank Basike 20000mAh 22.5W Rápido Cabos Embutidos Tipo C iPhone",
@@ -7458,7 +7460,8 @@
    "afiliado": "https://meli.la/25WuUJj",
    "ml": "https://www.mercadolivre.com.br/p/MLB75041717",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_975474-MLA114224278473_072026-F.jpg",
-   "busca": "micro ondas philco 33l 1400w limpa facil pmo39e"
+   "busca": "micro ondas philco 33l 1400w limpa facil pmo39e",
+   "afiliado_errado": true
   },
   "batedeira-planetaria-mondial-700w-bp-03-p": {
    "nome": "Batedeira Planetária Mondial 700W BP-03-P",
