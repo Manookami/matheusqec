@@ -159,7 +159,8 @@
     "celulares5"
    ],
    "busca": "motorola edge 70",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_620287-MLA106660644779_022026-O.webp"
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_620287-MLA106660644779_022026-O.webp",
+   "afiliado_errado": true
   },
   "galaxy-s25-fe": {
    "nome": "Samsung Galaxy S25 FE 128GB",
@@ -558,8 +559,7 @@
    "videos": [],
    "busca": "poco x6 pro 5g dual sim 512 gb preto 12 gb ram",
    "vendidos": 10000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "smartphone-xiaomi-redmi-14c-preto-128gb": {
    "nome": "Smartphone Xiaomi Redmi 14C Preto 128GB 4GB RAM",
@@ -715,8 +715,7 @@
    "videos": [],
    "busca": "smartphone moto g75 5g 256gb vegan leather cor azul motorola",
    "vendidos": 10000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "motorola-edge-40-neo-5g-dual": {
    "nome": "Motorola Edge 40 Neo 5G Dual SIM 256 GB Black beauty 8 GB RAM",
@@ -750,8 +749,7 @@
    "videos": [],
    "busca": "xiaomi poco x6 pro 5g dual sim 256 gb preto 8 gb",
    "vendidos": 10000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "celular-xiaomi-redmi-note-13-8gb": {
    "nome": "Celular Xiaomi Redmi Note 13 8gb/256gb Midnight Black",
@@ -1867,7 +1865,8 @@
    "videos": [],
    "busca": "smart tv 43 full hd aoc roku tv 43s5045 78g hdmi 1",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smart-tv-tcl-50-polegadas-qled": {
    "nome": "Smart TV TCL 50 Polegadas QLED 4K P7K WiFi Bluetooth Google TV HDR10+ Dolby Atmos Dolby",
@@ -2303,7 +2302,8 @@
    "videos": [],
    "busca": "notebook gamer acer nitro v anv15 51 57ws intel core i5 13420h",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-gamer-lenovo-loq-e-15iax9e": {
    "nome": "Notebook Gamer Lenovo LOQ-e 15iax9e Intel Core i5-12450hx 16gb 512gb Ssd Rtx 3050 Windows",
@@ -2508,7 +2508,8 @@
    ],
    "busca": "notebook ideapad slim 3 ryzen 7 7735hs 8gb 512gb ssd amd radeon",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-gamer-15-6-acer-nitro": {
    "nome": "Notebook Gamer 15.6\" Acer Nitro V 15 Processador AMD Ryzen 7 7735HS Placa de vídeo NVIDIA",
@@ -2541,7 +2542,8 @@
    "videos": [],
    "busca": "notebook asus vivobook 15 intel core i5 1334u 16gb ram 1tb ssd",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-15-6-acer-aspire-go-2": {
    "nome": "Notebook 15.6\" Acer Aspire Go com Tela Full HD Processador Intel Core i5 de 13ª Geração",
@@ -2779,7 +2781,8 @@
    "videos": [],
    "busca": "notebook asus vivobook 16 intel core i7 1355u 16gb ram 1tb ssd",
    "vendidos": 1000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "notebook-lenovo-ideapad-1-amd-ryzen": {
    "nome": "Notebook Lenovo Ideapad 1 AMD Ryzen 3 7320U 4gb 256gb SSD Linux 15.6 HD 82x5s00600",
@@ -3640,8 +3643,7 @@
    "videos": [],
    "busca": "fone qcy t17 bluetooth 5 1 modo game e cancelamento de ruido",
    "vendidos": 50000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "fone-headphone-jbl-tune-520bt-bluetooth": {
    "nome": "Fone Headphone JBL Tune 520BT Bluetooth Branco",
@@ -3911,7 +3913,8 @@
    ],
    "busca": "fone de ouvido galaxy buds fe grafite",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "samsung-galaxy-buds-3-pro-cinza": {
    "nome": "Samsung Galaxy Buds 3 Pro cinza",
@@ -4735,7 +4738,8 @@
    "videos": [],
    "busca": "the legend of zelda breath of the wild edicao padrao fisico",
    "vendidos": 10000,
-   "nota": 5
+   "nota": 5,
+   "afiliado_errado": true
   },
   "console-playstation-5-midia-fisica-slim": {
    "nome": "Console PlayStation 5 Midia Fisica Slim Branco 1TB Returnal e Ratchet e Clank Controle",
@@ -4988,7 +4992,8 @@
    "videos": [],
    "busca": "controle sem fio dualsense edge midnight black ps5",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "jogo-marvel-s-spider-man-miles": {
    "nome": "Jogo Marvel's Spider-man: Miles Morales - Ps5",
@@ -6843,7 +6848,8 @@
    "videos": [
     "notebooks-faixas",
     "notebooks4500"
-   ]
+   ],
+   "afiliado_errado": true
   },
   "poco-m8-pro": {
    "nome": "Xiaomi Poco M8 Pro 5G 8GB 256GB",
@@ -6906,7 +6912,8 @@
    "videos": [
     "cel-ate-1000"
    ],
-   "busca": "poco m7 pro"
+   "busca": "poco m7 pro",
+   "afiliado_errado": true
   },
   "edge-70-pro": {
    "nome": "Motorola Edge 70 Pro 5G 12GB 256GB",
