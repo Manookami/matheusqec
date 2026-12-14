@@ -7216,7 +7216,8 @@
    "videos": [
     "casa-cameras",
     "casa-1212",
-    "casa-camera-3-lentes"
+    "casa-camera-3-lentes",
+    "casa-campainha"
    ]
   },
   "camera-intelbras-im5-sc": {
@@ -7795,7 +7796,11 @@
    "afiliado": "https://meli.la/1ESfJhG",
    "ml": "https://www.mercadolivre.com.br/p/MLB66527263",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_934789-MLA109240593302_042026-F.jpg",
-   "busca": "videoporteiro inteligente wi fi intelbras mvw 2000"
+   "busca": "videoporteiro inteligente wi fi intelbras mvw 2000",
+   "atalho": "mvw2000",
+   "videos": [
+    "casa-campainha"
+   ]
   },
   "porteiro-eletronico-intelbras-allo-wt7-lite-preto": {
    "nome": "Porteiro Eletrônico Intelbras Allo WT7 Lite Preto",
@@ -8009,6 +8014,18 @@
    "atalho": "3lentes",
    "videos": [
     "casa-camera-3-lentes"
+   ]
+  },
+  "campainha-tp-link-tapo-d210": {
+   "nome": "Campainha com Câmera TP-Link Tapo D210 2K (bateria, IP65, cartão até 512 GB)",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/1J5bN5X",
+   "ml": "https://www.mercadolivre.com.br/p/MLB49490702",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_705778-MLA84265381674_052025-F.jpg",
+   "busca": "tapo d210 campainha",
+   "atalho": "d210",
+   "videos": [
+    "casa-campainha"
    ]
   }
  },
@@ -8341,6 +8358,12 @@
    "url": "https://youtu.be/InUioTGwCjo",
    "lado": "casa",
    "aba": "Câmera 3 lentes"
+  },
+  "casa-campainha": {
+   "titulo": "Campainha com Câmera Vale a Pena? NÃO Compre Antes de Ver Isso",
+   "url": "",
+   "lado": "casa",
+   "aba": "Campainha com câmera"
   }
  }
 }
