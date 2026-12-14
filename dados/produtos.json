@@ -5440,7 +5440,8 @@
    "ml": "https://www.mercadolivre.com.br/fritadeira-sem-oleo-air-fryer-4l-mondial-1500w-afn-40-bft/p/MLB22530387",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_775407-MLA99776749612_122025-O.webp",
    "videos": [
-    "casa-airfryer"
+    "casa-airfryer",
+    "casa-presentes-natal"
    ],
    "busca": "fritadeira sem oleo air fryer 4l mondial 1500w afn 40 bft",
    "vendidos": 250000,
@@ -5641,11 +5642,13 @@
    "ml": "https://www.mercadolivre.com.br/amazon-echo-dot-5-geracao-com-alexa-e-som-inteligente/p/MLB19795010",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_971291-MLA118333554665_092026-O.webp",
    "videos": [
-    "presentes-natal"
+    "presentes-natal",
+    "casa-presentes-natal"
    ],
    "busca": "amazon echo dot 5 geracao com alexa e som inteligente",
    "vendidos": 100000,
-   "nota": 4.8
+   "nota": 4.8,
+   "atalho": "echodot"
   },
   "garrafa-termica-termolar-lumina-bomba-de": {
    "nome": "Garrafa térmica Termolar Lúmina Bomba de Pressão 1L",
@@ -6506,7 +6509,8 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_748103-MLA99906601653_112025-F.jpg",
    "videos": [
     "casa-robo",
-    "casa-robo-sem-saber"
+    "casa-robo-sem-saber",
+    "casa-presentes-natal"
    ],
    "busca": "robo aspirador de po wap robot w90 perola automatico 3 em 1",
    "vendidos": 10000,
@@ -6533,7 +6537,8 @@
    "videos": [
     "casa-robo",
     "casa-robo-sem-saber",
-    "casa-1212"
+    "casa-1212",
+    "casa-presentes-natal"
    ],
    "busca": "robo aspirador mi robot vacuum s40c branco 127 220v",
    "vendidos": 10000,
@@ -7103,7 +7108,8 @@
    "atalho": "bcl05a",
    "videos": [
     "casa-climatizadores",
-    "casa-clima-ou-ar"
+    "casa-clima-ou-ar",
+    "casa-presentes-natal"
    ]
   },
   "climatizador-philco-pcl10qf": {
@@ -7195,7 +7201,8 @@
    "atalho": "c200",
    "videos": [
     "casa-cameras",
-    "casa-1212"
+    "casa-1212",
+    "casa-presentes-natal"
    ]
   },
   "camera-intelbras-mibo-imx": {
@@ -7287,7 +7294,10 @@
    "ml": "https://www.mercadolivre.com.br/p/MLB37042297",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_924364-MLA99454374196_112025-F.jpg",
    "busca": "tomada inteligente smart plug alexa",
-   "atalho": "p110"
+   "atalho": "p110",
+   "videos": [
+    "casa-presentes-natal"
+   ]
   },
   "tomada-inteligente-positivo-10a": {
    "nome": "Smart Plug Wi-Fi Positivo Casa Inteligente 10A",
@@ -7306,7 +7316,10 @@
    "ml": "https://www.mercadolivre.com.br/p/MLB65246849",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_903852-MLA106512197183_022026-F.jpg",
    "busca": "lampada inteligente smart alexa rgb",
-   "atalho": "l530e"
+   "atalho": "l530e",
+   "videos": [
+    "casa-presentes-natal"
+   ]
   },
   "lampada-inteligente-positivo-rgb": {
    "nome": "Smart Lâmpada Wi-Fi Positivo Casa Inteligente Colorida",
@@ -8369,6 +8382,12 @@
    "url": "https://youtu.be/P7f_dmHi6Mw",
    "lado": "casa",
    "aba": "Campainha com câmera"
+  },
+  "casa-presentes-natal": {
+   "titulo": "Os Melhores Presentes de Natal pra Casa em 2026 (Chegam a Tempo!)",
+   "url": "",
+   "lado": "casa",
+   "aba": "Presentes de Natal"
   }
  }
 }
