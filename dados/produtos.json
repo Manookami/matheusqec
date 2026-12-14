@@ -3092,7 +3092,8 @@
    "ml": "https://www.mercadolivre.com.br/tablet-samsung-galaxy-tab-a11-128gb-6gb-ram-tela-de-11-camera-traseira-8mp-wifi-android-16/p/MLB64090053",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_940271-MLA114610203683_072026-O.webp",
    "videos": [
-    "presentes-natal"
+    "presentes-natal",
+    "tablet-barato"
    ],
    "busca": "tablet samsung galaxy tab a11 128gb 6gb ram tela de 11 camera",
    "vendidos": 50000,
@@ -3104,7 +3105,9 @@
    "afiliado": "https://meli.la/15FFiBo",
    "ml": "https://www.mercadolivre.com.br/samsung-galaxy-tab-s10-lite-109-128-gb-6-gb-ram-wi-fi-com-s-pen-cinza/p/MLB55467027",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_840023-MLA115978083965_082026-O.webp",
-   "videos": [],
+   "videos": [
+    "tablet-barato"
+   ],
    "busca": "samsung galaxy tab s10 lite 10 9 128 gb 6 gb ram",
    "vendidos": 50000,
    "nota": 4.9
@@ -3171,7 +3174,9 @@
    "afiliado": "https://meli.la/1GrKTgJ",
    "ml": "https://www.mercadolivre.com.br/tablet-lenovo-idea-tab-8gb-ram-128gb-11-25k-90hz-android-15-wi-fi-com-caneta-e-capa-zafr0856br/p/MLB56554577",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_786165-MLA104009600019_012026-O.webp",
-   "videos": [],
+   "videos": [
+    "tablet-barato"
+   ],
    "busca": "tablet lenovo idea tab 8gb ram 128gb 11 2 5k 90hz android",
    "vendidos": 10000,
    "nota": 4.9
@@ -3472,7 +3477,9 @@
    "afiliado": "https://meli.la/2T9Mvca",
    "ml": "https://www.mercadolivre.com.br/tablet-xiaomi-redmi-pad-2-256gb-8gb-ram-global-grafite/p/MLB70305244",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_819077-MLA112268678415_052026-O.webp",
-   "videos": [],
+   "videos": [
+    "tablet-barato"
+   ],
    "busca": "tablet xiaomi redmi pad 2 256gb 8gb ram global grafite",
    "vendidos": 500,
    "nota": 4.9
@@ -8385,7 +8392,7 @@
   },
   "casa-presentes-natal": {
    "titulo": "Os Melhores Presentes de Natal pra Casa em 2026 (Chegam a Tempo!)",
-   "url": "",
+   "url": "https://youtu.be/MfyIQblq78U",
    "lado": "casa",
    "aba": "Presentes de Natal"
   }
