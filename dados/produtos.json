@@ -63,7 +63,8 @@
     "a57-vs-edge70-fusion",
     "nao-compre-samsung",
     "ate-2000-comprar-fugir",
-    "presentes-natal"
+    "presentes-natal",
+    "celular-pais-avos"
    ],
    "busca": "samsung galaxy a57 5g 128gb",
    "historico_inicial": [
@@ -131,7 +132,8 @@
    "videos": [
     "celularhoje",
     "celulares5",
-    "motorola-comprar-fugir"
+    "motorola-comprar-fugir",
+    "celular-pais-avos"
    ],
    "busca": "moto g86"
   },
@@ -197,7 +199,9 @@
    "afiliado": "https://meli.la/1MRibdx",
    "ml": "https://www.mercadolivre.com.br/smartphone-samsung-galaxy-a17-8gb-256gb-50mp-67/p/MLB55254425",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_781103-MLA99983064831_112025-O.webp",
-   "videos": [],
+   "videos": [
+    "celular-pais-avos"
+   ],
    "busca": "smartphone samsung galaxy a17 8gb 256gb 50mp 6 7",
    "vendidos": 100000,
    "nota": 4.9
@@ -394,7 +398,8 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_748002-MLA104773303805_012026-O.webp",
    "videos": [
     "motorola-comprar-fugir",
-    "ate-2000-comprar-fugir"
+    "ate-2000-comprar-fugir",
+    "celular-pais-avos"
    ],
    "busca": "smartphone motorola moto g56 5g 256gb 8gb ram 8gb ram boost camera",
    "vendidos": 10000,
@@ -526,7 +531,8 @@
    "videos": [],
    "busca": "apple iphone 15 256 gb azul distribuidor autorizado",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "celular-smartphone-realme-c73-256gb-8gb": {
    "nome": "Celular Smartphone Realme C73 256gb 8gb Ram Dual Sim 120hz 6000mAh Verde",
@@ -750,7 +756,8 @@
    "videos": [],
    "busca": "xiaomi poco x6 pro 5g dual sim 256 gb preto 8 gb",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "celular-xiaomi-redmi-note-13-8gb": {
    "nome": "Celular Xiaomi Redmi Note 13 8gb/256gb Midnight Black",
@@ -1031,8 +1038,7 @@
    "videos": [],
    "busca": "smartphone samsung galaxy a16 5g ram 4gb octa core 128gb",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "poco-x6-5g-dual-sim-256": {
    "nome": "Poco X6 5G Dual SIM 256 GB Azul 8 GB RAM",
@@ -1334,7 +1340,8 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_944288-MLA116511342948_092026-O.webp",
    "videos": [
     "nao-compre-samsung",
-    "ate-2000-comprar-fugir"
+    "ate-2000-comprar-fugir",
+    "celular-pais-avos"
    ],
    "busca": "samsung galaxy a36"
   },
@@ -1358,7 +1365,8 @@
    "videos": [
     "tvs50"
    ],
-   "busca": "smart tv aoc 50u7045"
+   "busca": "smart tv aoc 50u7045",
+   "afiliado_errado": true
   },
   "tv-hisense-50a6nv": {
    "nome": "Smart TV Hisense 50\" 4K 50A6NV",
@@ -2302,8 +2310,7 @@
    "videos": [],
    "busca": "notebook gamer acer nitro v anv15 51 57ws intel core i5 13420h",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-gamer-lenovo-loq-e-15iax9e": {
    "nome": "Notebook Gamer Lenovo LOQ-e 15iax9e Intel Core i5-12450hx 16gb 512gb Ssd Rtx 3050 Windows",
@@ -2599,8 +2606,7 @@
    "videos": [],
    "busca": "notebook inspiron i15 i1300 a80p i7 16gb 1tb w11 preto dell",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-samsung-galaxy-book-go-snapdragon": {
    "nome": "Notebook Samsung Galaxy Book Go Snapdragon 7c Kryo 468 Octa-core 4GB RAM 128GB SSD 14\"",
@@ -2714,8 +2720,7 @@
    "videos": [],
    "busca": "notebook lenovo ideapad slim 3i intel core 3 100u 8gb 256gb ssd",
    "vendidos": 1000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-lenovo-ideapad-slim-3-i5": {
    "nome": "Notebook Lenovo Ideapad Slim 3 I5-13420h 8gb 512gb W11 15,6'",
@@ -2908,8 +2913,7 @@
    "videos": [],
    "busca": "notebook lenovo ideapad 1 amd ryzen 5 7520u 8gb 512gb ssd linux",
    "vendidos": 100,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-samsung-galaxy-book6-16-copilot": {
    "nome": "Notebook Samsung Galaxy Book6 16\" Copilot+ PC, Windows 11 Home, Ultra 7, 32GB, 1TB SSD,",
@@ -3342,7 +3346,8 @@
    "videos": [],
    "busca": "tablet samsung galaxy tab s10 fe wifi 128gb 8gb 13 1 cor",
    "vendidos": 1000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "tablet-samsung-galaxy-tab-s9-fe-2": {
    "nome": "Tablet Samsung Galaxy Tab S9 FE 5G, 128GB, 6GB RAM, Tela Imersiva de 10.9\" 90Hz, Camera",
@@ -3917,8 +3922,7 @@
    ],
    "busca": "fone de ouvido galaxy buds fe grafite",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "samsung-galaxy-buds-3-pro-cinza": {
    "nome": "Samsung Galaxy Buds 3 Pro cinza",
@@ -4993,8 +4997,7 @@
    ],
    "busca": "nintendo switch lite 32gb standard azul",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "controle-sem-fio-dualsense-edge-midnight": {
    "nome": "Controle Sem Fio Dualsense Edge Midnight Black Ps5",
@@ -5005,7 +5008,8 @@
    "videos": [],
    "busca": "controle sem fio dualsense edge midnight black ps5",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "jogo-marvel-s-spider-man-miles": {
    "nome": "Jogo Marvel's Spider-man: Miles Morales - Ps5",
@@ -6741,7 +6745,8 @@
    "videos": [],
    "busca": "teclado gamer redragon mitra k551 qwerty outemu blue portugues brasil cor preto",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "teclado-redragon-gamer-fizz-rainbow-switch": {
    "nome": "Teclado Redragon Gamer Fizz Rainbow Switch Brown Mecanico Cor de teclado Preto Idioma",
@@ -6865,8 +6870,7 @@
    "videos": [
     "notebooks-faixas",
     "notebooks4500"
-   ],
-   "afiliado_errado": true
+   ]
   },
   "poco-m8-pro": {
    "nome": "Xiaomi Poco M8 Pro 5G 8GB 256GB",
@@ -7133,7 +7137,8 @@
    "videos": [
     "casa-climatizadores",
     "casa-clima-ou-ar"
-   ]
+   ],
+   "afiliado_errado": true
   },
   "climatizador-ventisol-cli45-pro": {
    "nome": "Climatizador Industrial Ventisol CLI45 Pro 45 L 210 W",
