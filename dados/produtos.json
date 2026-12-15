@@ -6547,7 +6547,8 @@
    "videos": [
     "casa-robo",
     "casa-robo-sem-saber",
-    "casa-presentes-natal"
+    "casa-presentes-natal",
+    "casa-robo-comprar-fugir"
    ],
    "busca": "robo aspirador de po wap robot w90 perola automatico 3 em 1",
    "vendidos": 10000,
@@ -6575,7 +6576,8 @@
     "casa-robo",
     "casa-robo-sem-saber",
     "casa-1212",
-    "casa-presentes-natal"
+    "casa-presentes-natal",
+    "casa-robo-comprar-fugir"
    ],
    "busca": "robo aspirador mi robot vacuum s40c branco 127 220v",
    "vendidos": 10000,
@@ -6847,7 +6849,8 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_968455-MLA114824513814_082026-O.webp",
    "videos": [
     "casa-robo",
-    "casa-robo-sem-saber"
+    "casa-robo-sem-saber",
+    "casa-robo-comprar-fugir"
    ],
    "busca": "robo aspirador xiaomi vacuum h50 branco 220v original",
    "vendidos": 5000,
@@ -7213,7 +7216,8 @@
    "videos": [
     "casa-robo",
     "casa-robo-sem-saber",
-    "casa-1212"
+    "casa-1212",
+    "casa-robo-comprar-fugir"
    ]
   },
   "robo-aspirador-xiaomi-h50-pro": {
@@ -7227,7 +7231,8 @@
    "videos": [
     "casa-robo",
     "casa-robo-sem-saber",
-    "casa-1212"
+    "casa-1212",
+    "casa-robo-comprar-fugir"
    ]
   },
   "camera-tp-link-tapo-c200": {
@@ -8525,6 +8530,12 @@
    "url": "https://youtu.be/-XZ6i3h2L3E",
    "lado": "casa",
    "aba": "Ventiladores"
+  },
+  "casa-robo-comprar-fugir": {
+   "titulo": "5 Robôs Aspiradores pra COMPRAR e 5 pra FUGIR em 2026",
+   "url": "",
+   "lado": "casa",
+   "aba": "Robô aspirador"
   }
  }
 }
