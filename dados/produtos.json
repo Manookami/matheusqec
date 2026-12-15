@@ -5526,10 +5526,13 @@
    "afiliado": "https://meli.la/2QyLHeD",
    "ml": "https://www.mercadolivre.com.br/ventilador-bvt400-maxx-force-2-em-1-150w-preto-britania/p/MLB27291667",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_957387-MLA95501959460_102025-O.webp",
-   "videos": [],
+   "videos": [
+    "casa-ventiladores"
+   ],
    "busca": "ventilador bvt400 maxx force 2 em 1 150w preto britania",
    "vendidos": 100000,
-   "nota": 4.8
+   "nota": 4.8,
+   "atalho": "maxxforce"
   },
   "ventilador-de-mesa-30cm-super-power": {
    "nome": "Ventilador de Mesa 30cm Super Power, Mondial, 60W - VSP-30-AP",
@@ -5548,10 +5551,13 @@
    "afiliado": "https://meli.la/16dtHmp",
    "ml": "https://www.mercadolivre.com.br/ventilador-de-mesa-mondial-super-power-40cm-6-pas-vsp-40-b-127v-pretocinza/p/MLB18623660",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_843498-MLA113779468044_072026-O.webp",
-   "videos": [],
+   "videos": [
+    "casa-ventiladores"
+   ],
    "busca": "ventilador de mesa mondial super power 40cm 6 pas vsp 40 b",
    "vendidos": 100000,
-   "nota": 4.8
+   "nota": 4.8,
+   "atalho": "superpower40"
   },
   "liquidificador-philco-1200w-3l-12-velocidades": {
    "nome": "Liquidificador Philco 1200W 3L 12 Velocidades Preto PH900",
@@ -5960,10 +5966,13 @@
    "afiliado": "https://meli.la/19JH7ih",
    "ml": "https://www.mercadolivre.com.br/ventilador-oscilante-de-coluna-ventisol-turbo-6-pas-50cm-preto/p/MLB14434776",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_943360-MLA100001035423_112025-O.webp",
-   "videos": [],
+   "videos": [
+    "casa-ventiladores"
+   ],
    "busca": "ventilador oscilante de coluna ventisol turbo 6 pas 50cm preto",
    "vendidos": 50000,
-   "nota": 4.7
+   "nota": 4.7,
+   "atalho": "ventisolturbo"
   },
   "ventilador-oscilante-de-coluna-ventisol-30cm": {
    "nome": "Ventilador Oscilante De Coluna Ventisol 30cm Turbo 6 Pás Preto",
@@ -7742,7 +7751,11 @@
    "afiliado": "https://meli.la/1fToyc1",
    "ml": "https://www.mercadolivre.com.br/p/MLB15749217",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_615401-MLA100053866073_122025-F.jpg",
-   "busca": "ventilador de coluna 40cm super turbo tech mondial 140w vtx"
+   "busca": "ventilador de coluna 40cm super turbo tech mondial 140w vtx",
+   "atalho": "turbotech",
+   "videos": [
+    "casa-ventiladores"
+   ]
   },
   "ventilador-de-coluna-oscilante-60cm-ventisol-new": {
    "nome": "Ventilador De Coluna Oscilante 60cm Ventisol New",
@@ -8125,6 +8138,18 @@
    "videos": [
     "casa-chuveiro"
    ]
+  },
+  "ventilador-wap-flow-turbo-50cm": {
+   "nome": "Ventilador de Mesa e Parede WAP Flow Turbo 50 cm 180 W",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/1qy9RaY",
+   "ml": "https://www.mercadolivre.com.br/p/MLB23370534",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_849279-MLA114543888838_082026-F.jpg",
+   "busca": "ventilador wap flow turbo 50cm",
+   "atalho": "wapflow",
+   "videos": [
+    "casa-ventiladores"
+   ]
   }
  },
  "paginas": [
@@ -8482,6 +8507,12 @@
    "url": "https://youtu.be/m4yOM625Ag0",
    "lado": "casa",
    "aba": "Chuveiro elétrico"
+  },
+  "casa-ventiladores": {
+   "titulo": "Os 5 Ventiladores que MAIS Gelam em 2026 (Custo-Benefício)",
+   "url": "",
+   "lado": "casa",
+   "aba": "Ventiladores"
   }
  }
 }
