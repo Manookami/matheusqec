@@ -288,8 +288,7 @@
    "videos": [],
    "busca": "celular samsung galaxy a26 5g 256gb 8gb ram camera de 50mp ip67",
    "vendidos": 50000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "redmi-note-13-4g-dual-sim": {
    "nome": "Redmi Note 13 4G Dual SIM 256GB Preto 8 GB RAM",
@@ -451,7 +450,8 @@
    "videos": [],
    "busca": "smartphone motorola edge 60 5g 512gb 12gb ram 12gb ram boost tela",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smartphone-motorola-moto-g05-256gb-4gb": {
    "nome": "Smartphone Motorola Moto G05 256gb 4gb Ram e Camera 50mp Grafite",
@@ -690,7 +690,8 @@
    "videos": [],
    "busca": "samsung galaxy a55 5g dual sim 256 gb azul escuro 8 gb",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "samsung-galaxy-a34-5g-256-gb": {
    "nome": "Samsung Galaxy A34 5G 256 GB preto 8 GB RAM",
@@ -713,8 +714,7 @@
    "videos": [],
    "busca": "smartphone motorola edge 50 fusion 5g 256gb 8gb ram 8gb ram boost",
    "vendidos": 10000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "smartphone-moto-g75-5g-256gb-vegan": {
    "nome": "Smartphone Moto G75 5g 256gb Vegan Leather Cor Azul Motorola",
@@ -736,8 +736,7 @@
    "videos": [],
    "busca": "motorola edge 40 neo 5g dual sim 256 gb black beauty 8",
    "vendidos": 10000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "celular-motorola-moto-g56-256gb-12gb": {
    "nome": "Celular Motorola Moto G56 256gb + 12gb Ram 5g Dual Sim Green",
@@ -818,7 +817,8 @@
    "videos": [],
    "busca": "motorola edge 30 neo 5g 256gb very peri 8gb ram",
    "vendidos": 10000,
-   "nota": 4.7
+   "nota": 4.7,
+   "afiliado_errado": true
   },
   "xiaomi-redmi-note-13-pro-5g": {
    "nome": "Xiaomi Redmi Note 13 Pro 5G Dual SIM 512 GB Preto 12 GB RAM",
@@ -1186,7 +1186,8 @@
    "busca": "iphone 17e 256gb preto distribuidor autorizado",
    "vendidos": 1000,
    "nota": 4.9,
-   "atalho": "iphone17e"
+   "atalho": "iphone17e",
+   "afiliado_errado": true
   },
   "iphone-17-pro-256gb-azul-profundo": {
    "nome": "iPhone 17 Pro 256GB - Azul-profundo - Distribuidor Autorizado",
@@ -1221,7 +1222,8 @@
    "videos": [],
    "busca": "iphone 17 pro max 512gb azul profundo distribuidor autorizado",
    "vendidos": 1000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "iphone-17-512-gb-preto-distribuidor": {
    "nome": "iPhone 17 512 GB - Preto - Distribuidor Autorizado",
@@ -1369,8 +1371,7 @@
    "videos": [
     "tvs50"
    ],
-   "busca": "smart tv aoc 50u7045",
-   "afiliado_errado": true
+   "busca": "smart tv aoc 50u7045"
   },
   "tv-hisense-50a6nv": {
    "nome": "Smart TV Hisense 50\" 4K 50A6NV",
@@ -1721,7 +1722,8 @@
    "videos": [],
    "busca": "smart tv profissional 4k 55 lg uhd 55au801 processador 7 ai ger8",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smart-tv-tcl-55-polegadas-qled": {
    "nome": "Smart TV TCL 55 Polegadas QLED 4K P7K WiFi Bluetooth Google TV HDR10+ Dolby Atmos Dolby",
@@ -1877,8 +1879,7 @@
    "videos": [],
    "busca": "smart tv 43 full hd aoc roku tv 43s5045 78g hdmi 1",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smart-tv-tcl-50-polegadas-qled": {
    "nome": "Smart TV TCL 50 Polegadas QLED 4K P7K WiFi Bluetooth Google TV HDR10+ Dolby Atmos Dolby",
@@ -2217,7 +2218,8 @@
    "ml": "https://www.mercadolivre.com.br/samsung-smart-tv-55-crystal-uhd-4k-u8600f-2025-xbox-cloud-gaming-canais-gratuitos-alexa/p/MLB49744512",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_889084-MLA96651935695_102025-O.webp",
    "videos": [],
-   "busca": "smart tv samsung 55"
+   "busca": "smart tv samsung 55",
+   "afiliado_errado": true
   },
   "tv-tcl-55-p7l": {
    "nome": "Smart TV TCL 55\" QLED 4K P7L",
@@ -2314,7 +2316,8 @@
    "videos": [],
    "busca": "notebook gamer acer nitro v anv15 51 57ws intel core i5 13420h",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-gamer-lenovo-loq-e-15iax9e": {
    "nome": "Notebook Gamer Lenovo LOQ-e 15iax9e Intel Core i5-12450hx 16gb 512gb Ssd Rtx 3050 Windows",
@@ -2610,7 +2613,8 @@
    "videos": [],
    "busca": "notebook inspiron i15 i1300 a80p i7 16gb 1tb w11 preto dell",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-samsung-galaxy-book-go-snapdragon": {
    "nome": "Notebook Samsung Galaxy Book Go Snapdragon 7c Kryo 468 Octa-core 4GB RAM 128GB SSD 14\"",
@@ -2917,7 +2921,8 @@
    "videos": [],
    "busca": "notebook lenovo ideapad 1 amd ryzen 5 7520u 8gb 512gb ssd linux",
    "vendidos": 100,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-samsung-galaxy-book6-16-copilot": {
    "nome": "Notebook Samsung Galaxy Book6 16\" Copilot+ PC, Windows 11 Home, Ultra 7, 32GB, 1TB SSD,",
@@ -3019,7 +3024,8 @@
    "videos": [],
    "busca": "notebook acer aspire 5 15 6 fhd i7 12650h 1tb nvme 32gb",
    "vendidos": 100,
-   "nota": 4.4
+   "nota": 4.4,
+   "afiliado_errado": true
   },
   "macbook-air-13-polegadas-m5-10cpu": {
    "nome": "Macbook Air 13 Polegadas M5 10cpu 8gpu 16gb 512gb Midnight",
@@ -3234,7 +3240,8 @@
    "videos": [],
    "busca": "tablet samsung galaxy tab s9 fe wifi 128gb 6gb ram tela imersiva",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "tablet-xiaomi-redmi-pad-2-11": {
    "nome": "Tablet Xiaomi Redmi Pad 2 11'' 256gb 8 Ram Cinza Grafite",
@@ -3546,7 +3553,8 @@
    "ml": "https://www.mercadolivre.com.br/tablet-samsung-galaxy-tab-a9-wi-fi-64gb-4gb-ram-tela-11-grafite-sm-x210nzaazto/p/MLB29687357",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_669379-MLA95704100626_102025-O.webp",
    "videos": [],
-   "busca": "samsung galaxy tab a9 plus tablet"
+   "busca": "samsung galaxy tab a9 plus tablet",
+   "afiliado_errado": true
   },
   "redmi-pad-2": {
    "nome": "Xiaomi Redmi Pad 2 256GB",
@@ -4763,8 +4771,7 @@
    "videos": [],
    "busca": "the legend of zelda breath of the wild edicao padrao fisico",
    "vendidos": 10000,
-   "nota": 5,
-   "afiliado_errado": true
+   "nota": 5
   },
   "console-playstation-5-midia-fisica-slim": {
    "nome": "Console PlayStation 5 Midia Fisica Slim Branco 1TB Returnal e Ratchet e Clank Controle",
@@ -5008,7 +5015,8 @@
    ],
    "busca": "nintendo switch lite 32gb standard azul",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "controle-sem-fio-dualsense-edge-midnight": {
    "nome": "Controle Sem Fio Dualsense Edge Midnight Black Ps5",
@@ -5019,8 +5027,7 @@
    "videos": [],
    "busca": "controle sem fio dualsense edge midnight black ps5",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "jogo-marvel-s-spider-man-miles": {
    "nome": "Jogo Marvel's Spider-man: Miles Morales - Ps5",
@@ -5087,8 +5094,7 @@
    "videos": [],
    "busca": "pokemon pokopia ns2",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "nintendo-switch-oled-64gb-controle-azul": {
    "nome": "Nintendo Switch OLED 64GB - Controle Azul e vermelho neon",
@@ -5339,7 +5345,8 @@
    "videos": [],
    "busca": "flydigi vader 5 pro controle hall effect baixa latencia",
    "vendidos": 100,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "controle-flydigi-apex-4-elite-bluetooth": {
    "nome": "Controle Flydigi Apex 4 Elite Bluetooth Branco Android Switch Windows PC",
@@ -6886,7 +6893,8 @@
    "videos": [
     "notebooks-faixas",
     "notebooks4500"
-   ]
+   ],
+   "afiliado_errado": true
   },
   "poco-m8-pro": {
    "nome": "Xiaomi Poco M8 Pro 5G 8GB 256GB",
@@ -7040,7 +7048,8 @@
     "casa-ar-luz",
     "casa-ar-comprar-fugir",
     "casa-1212"
-   ]
+   ],
+   "afiliado_errado": true
   },
   "ar-condicionado-gree-g-side-12000": {
    "nome": "Ar-condicionado Gree G-Side Auto Inverter 12.000 BTUs Frio 220V",
@@ -7055,7 +7064,8 @@
     "casa-clima-ou-ar",
     "casa-ar-comprar-fugir",
     "casa-1212"
-   ]
+   ],
+   "afiliado_errado": true
   },
   "ar-condicionado-lg-dual-inverter-voice-12000": {
    "nome": "Ar-condicionado LG Dual Inverter Voice +AI 12.000 BTUs Frio 220V",
@@ -7155,8 +7165,7 @@
    "videos": [
     "casa-climatizadores",
     "casa-clima-ou-ar"
-   ],
-   "afiliado_errado": true
+   ]
   },
   "climatizador-ventisol-cli45-pro": {
    "nome": "Climatizador Industrial Ventisol CLI45 Pro 45 L 210 W",
@@ -7452,7 +7461,8 @@
    "afiliado": "https://meli.la/26GZe36",
    "ml": "https://www.mercadolivre.com.br/p/MLB69328684",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_650927-MLA120371414079_102026-F.jpg",
-   "busca": "lavadora de alta pressao aqua power mondial preto 1400w lap"
+   "busca": "lavadora de alta pressao aqua power mondial preto 1400w lap",
+   "afiliado_errado": true
   },
   "lavadora-de-alta-pressao-karcher-k5-2100-psi-380l-h-1900w-mo": {
    "nome": "Lavadora de Alta Pressão Kärcher K5 2100 PSI 380L/h 1900W Motor Indução",
