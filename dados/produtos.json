@@ -8052,6 +8052,66 @@
    "videos": [
     "casa-campainha"
    ]
+  },
+  "chuveiro-lorenzetti-maxi-ducha-ultra": {
+   "nome": "Chuveiro Lorenzetti Maxi Ducha Ultra 3 Temperaturas 5.500 W",
+   "categoria": "banheiro",
+   "afiliado": "https://meli.la/2k4SGYd",
+   "ml": "https://www.mercadolivre.com.br/p/MLB29986236",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_662486-MLA115286377813_072026-F.jpg",
+   "busca": "chuveiro lorenzetti maxi ducha ultra 3 temperaturas 5.500 w",
+   "atalho": "maxiducha",
+   "videos": [
+    "casa-chuveiro"
+   ]
+  },
+  "chuveiro-lorenzetti-acqua-storm-ultra": {
+   "nome": "Chuveiro Eletrônico Lorenzetti Acqua Storm Ultra",
+   "categoria": "banheiro",
+   "afiliado": "https://meli.la/2GxxaFY",
+   "ml": "https://www.mercadolivre.com.br/p/MLB15480272",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_724951-MLA100050489129_122025-F.jpg",
+   "busca": "chuveiro eletrônico lorenzetti acqua storm ultra",
+   "atalho": "acquastorm",
+   "videos": [
+    "casa-chuveiro"
+   ]
+  },
+  "chuveiro-lorenzetti-acqua-duo-ultra": {
+   "nome": "Chuveiro Eletrônico Lorenzetti Acqua Duo Ultra 7.800 W",
+   "categoria": "banheiro",
+   "afiliado": "https://meli.la/2rcafsZ",
+   "ml": "https://www.mercadolivre.com.br/p/MLB51077541",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_603841-MLA108250729910_032026-F.jpg",
+   "busca": "chuveiro eletrônico lorenzetti acqua duo ultra 7.800 w",
+   "atalho": "acquaduo",
+   "videos": [
+    "casa-chuveiro"
+   ]
+  },
+  "chuveiro-zagonel-moment": {
+   "nome": "Chuveiro Eletrônico Zagonel Moment 7.500 W",
+   "categoria": "banheiro",
+   "afiliado": "https://meli.la/2TMJh1Q",
+   "ml": "https://www.mercadolivre.com.br/p/MLB26242473",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_759545-MLA115253164788_082026-F.jpg",
+   "busca": "chuveiro eletrônico zagonel moment 7.500 w",
+   "atalho": "moment",
+   "videos": [
+    "casa-chuveiro"
+   ]
+  },
+  "chuveiro-lorenzetti-loren-shower-eletronico": {
+   "nome": "Chuveiro Lorenzetti Loren Shower Ultra Eletrônico 6.800 W",
+   "categoria": "banheiro",
+   "afiliado": "https://meli.la/2VMJMvq",
+   "ml": "https://www.mercadolivre.com.br/p/MLB19765518",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_707733-MLA118631439884_102026-F.jpg",
+   "busca": "chuveiro lorenzetti loren shower ultra eletrônico 6.800 w",
+   "atalho": "lorenshower",
+   "videos": [
+    "casa-chuveiro"
+   ]
   }
  },
  "paginas": [
@@ -8233,6 +8293,14 @@
    "banner_sub": "Robôs aspiradores do básico ao que lava e seca o pano sozinho."
   },
   {
+   "id": "banheiro",
+   "nome": "Banheiro",
+   "icone": "🚿",
+   "lado": "casa",
+   "banner": "Banho quente sem susto",
+   "banner_sub": "Chuveiros elétricos e eletrônicos com o preço conferido todo dia."
+  },
+  {
    "id": "cozinha",
    "nome": "Cozinha",
    "icone": "🍳",
@@ -8395,6 +8463,12 @@
    "url": "https://youtu.be/MfyIQblq78U",
    "lado": "casa",
    "aba": "Presentes de Natal"
+  },
+  "casa-chuveiro": {
+   "titulo": "O Melhor Chuveiro Elétrico de 2026 NÃO é o Mais Caro!",
+   "url": "",
+   "lado": "casa",
+   "aba": "Chuveiro elétrico"
   }
  }
 }
