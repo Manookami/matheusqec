@@ -64,7 +64,8 @@
     "nao-compre-samsung",
     "ate-2000-comprar-fugir",
     "presentes-natal",
-    "celular-pais-avos"
+    "celular-pais-avos",
+    "a57-vs-a37"
    ],
    "busca": "samsung galaxy a57 5g 128gb",
    "historico_inicial": [
@@ -896,7 +897,9 @@
    "afiliado": "https://meli.la/1Q99Qxb",
    "ml": "https://www.mercadolivre.com.br/celular-samsung-galaxy-a37-5g-256gb-8gb-ram-camera-50mp-verde-escuro/p/MLB68213245",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_850898-MLA109668444666_042026-O.webp",
-   "videos": [],
+   "videos": [
+    "a57-vs-a37"
+   ],
    "busca": "celular samsung galaxy a37 5g 256gb 8gb ram camera 50mp verde escuro",
    "vendidos": 5000,
    "nota": 4.9
@@ -8476,7 +8479,7 @@
   },
   "casa-chuveiro": {
    "titulo": "O Melhor Chuveiro Elétrico de 2026 NÃO é o Mais Caro!",
-   "url": "",
+   "url": "https://youtu.be/m4yOM625Ag0",
    "lado": "casa",
    "aba": "Chuveiro elétrico"
   }
