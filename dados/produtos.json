@@ -7068,7 +7068,8 @@
     "casa-clima-ou-ar",
     "casa-ar-luz",
     "casa-ar-comprar-fugir",
-    "casa-1212"
+    "casa-1212",
+    "casa-marcas-ar"
    ]
   },
   "ar-condicionado-gree-g-side-12000": {
@@ -7083,7 +7084,8 @@
     "casa-ar",
     "casa-clima-ou-ar",
     "casa-ar-comprar-fugir",
-    "casa-1212"
+    "casa-1212",
+    "casa-marcas-ar"
    ],
    "afiliado_errado": true
   },
@@ -7133,7 +7135,10 @@
    "ml": "https://www.mercadolivre.com.br/p/MLB38166205",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_772957-MLU77420983496_072024-F.jpg",
    "busca": "ar condicionado split inverter 9000 btus quarto",
-   "atalho": "philco9"
+   "atalho": "philco9",
+   "videos": [
+    "casa-marcas-ar"
+   ]
   },
   "climatizador-britania-bcl05a": {
    "nome": "Climatizador Britânia BCL05A 5 L 4 em 1",
@@ -7975,7 +7980,8 @@
    "busca": "ar condicionado daikin full inverter 9000 frio",
    "atalho": "daikin9",
    "videos": [
-    "casa-ar-luz"
+    "casa-ar-luz",
+    "casa-marcas-ar"
    ]
   },
   "camera-lampada-hw-360-full-hd": {
@@ -8529,6 +8535,12 @@
    "url": "https://youtu.be/TSt2-qqpDU0",
    "lado": "casa",
    "aba": "Robô aspirador"
+  },
+  "casa-marcas-ar": {
+   "titulo": "NÃO Compre Ar-Condicionado Dessas Marcas em 2026 (Só 4 Valem a Pena)",
+   "url": "",
+   "lado": "casa",
+   "aba": "Ar: comprar ou fugir"
   }
  }
 }
