@@ -316,8 +316,8 @@
  },
  "xiaomi-redmi-note-13-pro-5g": {
   "url": "https://meli.la/2CRP6Mp",
-  "titulo": "Xiaomi Redmi Note 13 Pro 5G Dual SIM 512 GB Preto 12 GB RAM - R$ 2.895",
-  "parecido": 1.0
+  "titulo": "",
+  "parecido": 0.0
  },
  "xiaomi-redmi-12c-dual-sim-128": {
   "url": "https://meli.la/1v3CYh3",
@@ -596,8 +596,8 @@
  },
  "smart-tv-profissional-lg-43-full": {
   "url": "https://meli.la/1teHeQc",
-  "titulo": "Smart TV Profissional LG 43&quot; Full HD Processador a5 Ger6 AI Alexa Integrada webOS 23 – 43LR671C-B - R$ 2.595",
-  "parecido": 1.0
+  "titulo": "",
+  "parecido": 0.0
  },
  "smart-tv-aiwa-43-android-full": {
   "url": "https://meli.la/2cPrWzZ",
@@ -1056,8 +1056,8 @@
  },
  "notebook-ideapad-slim-3-ryzen-7": {
   "url": "https://meli.la/32yHNEw",
-  "titulo": "Notebook Ideapad Slim 3 Ryzen 7 7735hs 8gb 512gb Ssd Amd Radeon Graphics 15.3 (1920x1200) Linux 83mms00100 - R$ 3.999",
-  "parecido": 1.0
+  "titulo": "",
+  "parecido": 0.0
  },
  "notebook-gamer-15-6-acer-nitro": {
   "url": "https://meli.la/2QC7edj",
@@ -1321,8 +1321,8 @@
  },
  "tablet-samsung-galaxy-tab-a11-64gb": {
   "url": "https://meli.la/32iNMeP",
-  "titulo": "Tablet Samsung Galaxy Tab A11 64gb Prata + E-books Digitais Prata - R$ 1.199",
-  "parecido": 1.0
+  "titulo": "",
+  "parecido": 0.0
  },
  "tablet-vaio-tl10-8gb-128gb-octa": {
   "url": "https://meli.la/15rDuFD",
@@ -1511,8 +1511,8 @@
  },
  "galaxy-tab-a9-plus": {
   "url": "https://meli.la/2dSCppn",
-  "titulo": "Tablet Samsung Galaxy Tab A9+ de 11&quot; Wi-Fi 64 GB Grafite - R$ 1.199",
-  "parecido": 0.8
+  "titulo": "",
+  "parecido": 0.0
  },
  "redmi-pad-2": {
   "url": "https://meli.la/2Ayv3iR",
@@ -3471,7 +3471,7 @@
  },
  "fechadura-digital-de-sobrepor-intelbras-fd1000": {
   "url": "https://meli.la/2sopfH8",
-  "titulo": "Intelbras Fechadura Digital De Sobrepor FD1000 - R$ 290,71",
+  "titulo": "Intelbras Fechadura Digital De Sobrepor FD1000 - R$ 315,99",
   "parecido": 1.0
  },
  "amazon-echo-show-5-3a-geracao-com-alexa-preto": {
@@ -3496,8 +3496,8 @@
  },
  "smart-fita-led-wi-fi-rgb-positivo-casa-inteligente": {
   "url": "https://meli.la/1KbmUuD",
-  "titulo": "Smart Fita LED Wi-Fi RGB, Positivo Casa Inteligente, Controle pelo celular, Compatível com Alexa RGB 3 metros - R$ 91",
-  "parecido": 1.0
+  "titulo": "",
+  "parecido": 0.0
  },
  "lampada-led-10w-rgb-inteligente-wi-fi-smart-color-elgin": {
   "url": "https://meli.la/2wyYnmc",
@@ -3561,8 +3561,8 @@
  },
  "camera-duoseg-3-lentes": {
   "url": "https://meli.la/1vKtDoc",
-  "titulo": "Câmera Wifi Ip66 Full Hd 3lens Icsee Com Áudio E Detecção Preto - R$ 203,60",
-  "parecido": 0.5
+  "titulo": "",
+  "parecido": 0.0
  },
  "campainha-tp-link-tapo-d210": {
   "url": "https://meli.la/1J5bN5X",
@@ -3598,5 +3598,35 @@
   "url": "https://meli.la/1qy9RaY",
   "titulo": "Ventilador de Mesa e Parede Wap Flow Turbo 50 cm 180W com 3 Velocidades - R$ 198,90",
   "parecido": 0.89
+ },
+ "smartwatch-huawei-watch-fit-5-pro": {
+  "url": "https://meli.la/32PeMDy",
+  "titulo": "Smartwatch Huawei Watch Fit 5 Pro 1.92&quot; Titânio - R$ 1.299",
+  "parecido": 1.0
+ },
+ "estacao-energia-ecoflow-river-3": {
+  "url": "https://meli.la/1EC7vzh",
+  "titulo": "Ecoflow River 3 Estação De Energia Portátil Gerador Solar 300w 245wh Modo X-boost Até 600w Tomada Br 127v - R$ 1.782",
+  "parecido": 0.56
+ },
+ "estacao-energia-ecoflow-river-3-plus": {
+  "url": "https://meli.la/13pXVj8",
+  "titulo": "River 3 Plus 220v - Br Gerador De Energia Portátil Ecoflow - R$ 2.095",
+  "parecido": 0.5
+ },
+ "estacao-energia-bluetti-premium-30-v2": {
+  "url": "https://meli.la/2TuPNEh",
+  "titulo": "Estação Energia Premium 30 V2 Bluetti Gerador Solar Portátil 320wh 600w 127v - R$ 2.286",
+  "parecido": 0.64
+ },
+ "estacao-energia-bluetti-ac70p": {
+  "url": "https://meli.la/1wHFWbS",
+  "titulo": "Estação Energia Gerador Portátil Bluetti Ac70p 1000w 864wh - R$ 4.397",
+  "parecido": 0.62
+ },
+ "estacao-energia-bluetti-ac180p": {
+  "url": "https://meli.la/1Njhz7p",
+  "titulo": "Bluetti Ac180p estação de energia portátil gerador solar 1800w 2700w pico 1440wh tomada BR 120v monofásico - R$ 5.740",
+  "parecido": 0.56
  }
 }

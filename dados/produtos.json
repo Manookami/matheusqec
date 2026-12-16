@@ -290,7 +290,8 @@
    "videos": [],
    "busca": "celular samsung galaxy a26 5g 256gb 8gb ram camera de 50mp ip67",
    "vendidos": 50000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "redmi-note-13-4g-dual-sim": {
    "nome": "Redmi Note 13 4G Dual SIM 256GB Preto 8 GB RAM",
@@ -453,8 +454,7 @@
    "videos": [],
    "busca": "smartphone motorola edge 60 5g 512gb 12gb ram 12gb ram boost tela",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smartphone-motorola-moto-g05-256gb-4gb": {
    "nome": "Smartphone Motorola Moto G05 256gb 4gb Ram e Camera 50mp Grafite",
@@ -830,7 +830,8 @@
    "videos": [],
    "busca": "xiaomi redmi note 13 pro 5g dual sim 512 gb preto 12",
    "vendidos": 10000,
-   "nota": 4.7
+   "nota": 4.7,
+   "afiliado_errado": true
   },
   "xiaomi-redmi-12c-dual-sim-128": {
    "nome": "Xiaomi Redmi 12C Dual SIM 128 GB Graphite gray 4 GB RAM",
@@ -1489,7 +1490,8 @@
    "videos": [],
    "busca": "smart tv profissional lg 43 full hd processador a5 ger6 ai alexa",
    "vendidos": 50000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smart-tv-aiwa-43-android-full": {
    "nome": "Smart TV AIWA 43” Android Full HD Borda Ultrafina HDR10 Dolby Áudio AWS-TV-43-BL-02-A",
@@ -2532,7 +2534,8 @@
    ],
    "busca": "notebook ideapad slim 3 ryzen 7 7735hs 8gb 512gb ssd amd radeon",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-gamer-15-6-acer-nitro": {
    "nome": "Notebook Gamer 15.6\" Acer Nitro V 15 Processador AMD Ryzen 7 7735HS Placa de vídeo NVIDIA",
@@ -3136,7 +3139,8 @@
    "videos": [],
    "busca": "tablet samsung galaxy tab a11 64gb prata e books digitais prata",
    "vendidos": 50000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "tablet-vaio-tl10-8gb-128gb-octa": {
    "nome": "Tablet VAIO TL10 8GB 128GB Octa-Core, Tela 10.4” 2K, 4G WiFi, Câmera 8MP + Selfie 5MP,",
@@ -3562,7 +3566,8 @@
    "ml": "https://www.mercadolivre.com.br/tablet-samsung-galaxy-tab-a9-wi-fi-64gb-4gb-ram-tela-11-grafite-sm-x210nzaazto/p/MLB29687357",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_669379-MLA95704100626_102025-O.webp",
    "videos": [],
-   "busca": "samsung galaxy tab a9 plus tablet"
+   "busca": "samsung galaxy tab a9 plus tablet",
+   "afiliado_errado": true
   },
   "redmi-pad-2": {
    "nome": "Xiaomi Redmi Pad 2 256GB",
@@ -4228,8 +4233,7 @@
    "videos": [],
    "busca": "apple watch se 3 gps caixa estelar de aluminio 40 mm pulseira",
    "vendidos": 1000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "apple-watch-se-3-gps-caixa-2": {
    "nome": "Apple Watch SE 3 GPS • Caixa meia-noite de alumínio – 40 mm • Pulseira esportiva meia-noit",
@@ -5100,8 +5104,7 @@
    "videos": [],
    "busca": "nintendo switch sports fisico",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "pokemon-pokopia-ns2": {
    "nome": "Pokémon Pokopia - Ns2",
@@ -6227,7 +6230,9 @@
    "afiliado": "https://meli.la/2ceZrXr",
    "ml": "https://www.mercadolivre.com.br/power-bank-baseus-bipow2-pro-fc51-20000mah-225w-carregamento-rapido-cabo-usb-c-integrado-display-digital-carrega-3-dispositivos-protecao-inteligente-preto/p/MLB58097097",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_812206-MLA93073248860_092025-O.webp",
-   "videos": [],
+   "videos": [
+    "casa-estacao-energia"
+   ],
    "busca": "power bank baseus bipow2 pro fc51 20000mah 22 5w carregamento rapido cabo",
    "vendidos": 10000,
    "nota": 4.9
@@ -7950,7 +7955,8 @@
    "afiliado": "https://meli.la/1KbmUuD",
    "ml": "https://www.mercadolivre.com.br/p/MLB22636671",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_661869-MLA95974857684_102025-F.jpg",
-   "busca": "smart fita led wi fi rgb positivo casa inteligente"
+   "busca": "smart fita led wi fi rgb positivo casa inteligente",
+   "afiliado_errado": true
   },
   "lampada-led-10w-rgb-inteligente-wi-fi-smart-color-elgin": {
    "nome": "Lâmpada Led 10W RGB Inteligente Wi-Fi Smart Color Elgin",
@@ -8097,7 +8103,8 @@
    "atalho": "3lentes",
    "videos": [
     "casa-camera-3-lentes"
-   ]
+   ],
+   "afiliado_errado": true
   },
   "campainha-tp-link-tapo-d210": {
    "nome": "Campainha com Câmera TP-Link Tapo D210 2K (bateria, IP65, cartão até 512 GB)",
@@ -8195,6 +8202,66 @@
    "busca": "smartwatch huawei watch fit 5 pro 1 92 titanio",
    "vendidos": 100,
    "nota": 4.9
+  },
+  "estacao-energia-ecoflow-river-3": {
+   "nome": "EcoFlow River 3 Estação de Energia Portátil 245 Wh 300 W 127 V",
+   "categoria": "energia",
+   "afiliado": "https://meli.la/1EC7vzh",
+   "ml": "https://www.mercadolivre.com.br/p/MLB45231994",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_613617-MLA99987928343_112025-O.webp",
+   "busca": "ecoflow river 3 estacao de energia",
+   "atalho": "river3",
+   "videos": [
+    "casa-estacao-energia"
+   ]
+  },
+  "estacao-energia-ecoflow-river-3-plus": {
+   "nome": "EcoFlow River 3 Plus Estação de Energia Portátil 286 Wh 600 W 220 V",
+   "categoria": "energia",
+   "afiliado": "https://meli.la/13pXVj8",
+   "ml": "https://www.mercadolivre.com.br/p/MLB53807173",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_623858-MLA89974013735_082025-O.webp",
+   "busca": "ecoflow river 3 plus 220v",
+   "atalho": "river3plus",
+   "videos": [
+    "casa-estacao-energia"
+   ]
+  },
+  "estacao-energia-bluetti-premium-30-v2": {
+   "nome": "Bluetti Premium 30 V2 Estação de Energia Portátil 320 Wh 600 W 127 V",
+   "categoria": "energia",
+   "afiliado": "https://meli.la/2TuPNEh",
+   "ml": "https://www.mercadolivre.com.br/p/MLB69969065",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_912891-MLA116833360833_082026-O.webp",
+   "busca": "bluetti premium 30 v2",
+   "atalho": "premium30",
+   "videos": [
+    "casa-estacao-energia"
+   ]
+  },
+  "estacao-energia-bluetti-ac70p": {
+   "nome": "Bluetti AC70P Estação de Energia Portátil 864 Wh 1.000 W",
+   "categoria": "energia",
+   "afiliado": "https://meli.la/1wHFWbS",
+   "ml": "https://produto.mercadolivre.com.br/MLB-3861041433",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_659394-MLB118054379081_092026-O.webp",
+   "busca": "bluetti ac70p",
+   "atalho": "ac70p",
+   "videos": [
+    "casa-estacao-energia"
+   ]
+  },
+  "estacao-energia-bluetti-ac180p": {
+   "nome": "Bluetti AC180P Estação de Energia Portátil 1.440 Wh 1.800 W 127 V",
+   "categoria": "energia",
+   "afiliado": "https://meli.la/1Njhz7p",
+   "ml": "https://www.mercadolivre.com.br/p/MLB41023225",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_903473-MLA99451974000_112025-O.webp",
+   "busca": "bluetti ac180p",
+   "atalho": "ac180p",
+   "videos": [
+    "casa-estacao-energia"
+   ]
   }
  },
  "paginas": [
@@ -8406,6 +8473,14 @@
    "lado": "casa",
    "banner": "Casa inteligente gastando pouco",
    "banner_sub": "Alexa, tomada, lâmpada e controle universal para começar."
+  },
+  {
+   "id": "energia",
+   "nome": "Energia",
+   "icone": "🔋",
+   "lado": "casa",
+   "banner": "Acabou a luz? Sua casa continua ligada",
+   "banner_sub": "Estações de energia portátil com o preço conferido todo dia."
   }
  ],
  "videos": {
@@ -8580,6 +8655,12 @@
   "smartwatches": {
    "titulo": "Os 5 Melhores Smartwatches Custo-Benefício de 2026",
    "url": "https://www.youtube.com/watch?v=ArlzYvP9J74"
+  },
+  "casa-estacao-energia": {
+   "titulo": "Acabou a Luz? As 5 Melhores Estações de Energia Portátil de 2026",
+   "url": "",
+   "lado": "casa",
+   "aba": "Estação de energia"
   },
   "tvs-para-fugir": {
    "titulo": "NÃO COMPRE! As Smart TVs pra Passar Longe em 2026 (e as Pegadinhas da Loja)",
