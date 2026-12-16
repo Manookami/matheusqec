@@ -1979,7 +1979,9 @@
    "afiliado": "https://meli.la/327MDRR",
    "ml": "https://www.mercadolivre.com.br/smart-tv-55-55s62-4k-uhd-led-google-tv-semp-tcl/p/MLB61709107",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_690510-MLA112810253038_072026-O.webp",
-   "videos": [],
+   "videos": [
+    "tvs-para-fugir"
+   ],
    "busca": "smart tv 55 55s62 4k uhd led google tv semp tcl",
    "vendidos": 5000,
    "nota": 4.9
@@ -2116,7 +2118,9 @@
    "afiliado": "https://meli.la/1hiQdu8",
    "ml": "https://www.mercadolivre.com.br/samsung-smart-tv-55-mini-led-4k-m75h-262027/p/MLB76002662",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_615876-MLA116061870194_092026-O.webp",
-   "videos": [],
+   "videos": [
+    "tvs-para-fugir"
+   ],
    "busca": "samsung smart tv 55 mini led 4k m75h 26 2027",
    "vendidos": 1000,
    "nota": 4.9
@@ -2206,7 +2210,9 @@
    "afiliado": "https://meli.la/1zWXxon",
    "ml": "https://www.mercadolivre.com.br/smart-tv-4k-55-lg-qned-mini-led-ai-qned70-2026-processador-7-ger9-hdr10-xbox-bluetooth-wi-fi-ai-search-google-gemini-webos-26-55qned70bsa/p/MLB74143355",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_648434-MLA115300888751_072026-O.webp",
-   "videos": [],
+   "videos": [
+    "tvs-para-fugir"
+   ],
    "busca": "smart tv 4k 55 lg qned mini led ai qned70 2026 processador",
    "vendidos": 1000,
    "nota": 4.8
@@ -2229,7 +2235,9 @@
    "afiliado": "https://meli.la/1g2cBGc",
    "ml": "https://www.mercadolivre.com.br/smart-tv-tcl-55-polegadas-qled-4k-p7l-wifi-bluetooth-google-tv-hdr10-120-hz-vrr-aipq-55p7l/p/MLB70577035",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_720285-MLA115957186523_082026-O.webp",
-   "videos": [],
+   "videos": [
+    "tvs-para-fugir"
+   ],
    "busca": "smart tv tcl 55 qled"
   },
   "tv-lg-55-qned73": {
@@ -8572,6 +8580,10 @@
   "smartwatches": {
    "titulo": "Os 5 Melhores Smartwatches Custo-Benefício de 2026",
    "url": "https://www.youtube.com/watch?v=ArlzYvP9J74"
+  },
+  "tvs-para-fugir": {
+   "titulo": "NÃO COMPRE! As Smart TVs pra Passar Longe em 2026 (e as Pegadinhas da Loja)",
+   "url": "https://www.youtube.com/watch?v=_9R-yneHVsE"
   }
  }
 }
