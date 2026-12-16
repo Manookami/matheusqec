@@ -1177,19 +1177,18 @@
    "atalho": "a37"
   },
   "iphone-17e-256gb-preto-distribuidor-autorizado": {
-   "nome": "iPhone 17e 256GB Preto - Distribuidor Autorizado",
+   "nome": "iPhone 17e 256GB Preto",
    "categoria": "celulares",
-   "afiliado": "https://meli.la/2tCTqeB",
-   "ml": "https://www.mercadolivre.com.br/iphone-17e-256gb-preto-distribuidor-autorizado/p/MLB1066130044",
+   "afiliado": "https://meli.la/2qcwBWe",
+   "ml": "https://www.mercadolivre.com.br/iphone-17e-256gb-preto/p/MLB66130044",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_717704-MLA107971005255_032026-O.webp",
    "videos": [
     "iphone-17e"
    ],
-   "busca": "iphone 17e 256gb preto distribuidor autorizado",
+   "busca": "iphone 17e 256gb preto",
    "vendidos": 1000,
    "nota": 4.9,
-   "atalho": "iphone17e",
-   "afiliado_errado": true
+   "atalho": "iphone17e"
   },
   "iphone-17-pro-256gb-azul-profundo": {
    "nome": "iPhone 17 Pro 256GB - Azul-profundo - Distribuidor Autorizado",
@@ -3555,8 +3554,7 @@
    "ml": "https://www.mercadolivre.com.br/tablet-samsung-galaxy-tab-a9-wi-fi-64gb-4gb-ram-tela-11-grafite-sm-x210nzaazto/p/MLB29687357",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_669379-MLA95704100626_102025-O.webp",
    "videos": [],
-   "busca": "samsung galaxy tab a9 plus tablet",
-   "afiliado_errado": true
+   "busca": "samsung galaxy tab a9 plus tablet"
   },
   "redmi-pad-2": {
    "nome": "Xiaomi Redmi Pad 2 256GB",
@@ -7075,8 +7073,8 @@
   "ar-condicionado-gree-g-side-12000": {
    "nome": "Ar-condicionado Gree G-Side Auto Inverter 12.000 BTUs Frio 220V",
    "categoria": "ar-e-clima",
-   "afiliado": "https://meli.la/1VWFRCn",
-   "ml": "https://www.mercadolivre.com.br/up/MLBU5175218097",
+   "afiliado": "https://meli.la/2pW1iXa",
+   "ml": "https://www.mercadolivre.com.br/ar-condicionado-split-hi-wall-gree-g-side-auto-inverter-12000-btus-frio-220v-r-32/p/MLB74326849",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_911741-MLB120498379526_112026-P.webp",
    "busca": "ar condicionado split inverter 12000 btus",
    "atalho": "gree12",
@@ -7086,8 +7084,7 @@
     "casa-ar-comprar-fugir",
     "casa-1212",
     "casa-marcas-ar"
-   ],
-   "afiliado_errado": true
+   ]
   },
   "ar-condicionado-lg-dual-inverter-voice-12000": {
    "nome": "Ar-condicionado LG Dual Inverter Voice +AI 12.000 BTUs Frio 220V",
@@ -8050,14 +8047,13 @@
    "nome": "Carregador de Parede Ugreen 45W GaN USB-C",
    "categoria": "gerais",
    "atalho": "ugreen45",
-   "afiliado": "https://meli.la/2aPrGxp",
-   "ml": "https://www.mercadolivre.com.br/p/MLB73061145",
+   "afiliado": "https://meli.la/1djUjW5",
+   "ml": "https://www.mercadolivre.com.br/carregador-ugreen-gan-45w-rapido-usb-c-turbo-tipo-c-preto/p/MLB60735239",
    "busca": "carregador ugreen 45w gan",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_774376-MLA111880959458_062026-O.webp",
    "videos": [
     "acessorios-levar"
-   ],
-   "afiliado_errado": true
+   ]
   },
   "jbl-go-essential-2": {
    "nome": "Caixa de Som JBL Go Essential 2 Preta",
