@@ -3759,7 +3759,8 @@
    "ml": "https://www.mercadolivre.com.br/smartwatch-samsung-galaxy-fit3-display-16-rose/p/MLB34506161",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_674204-MLA99446580250_112025-O.webp",
    "videos": [
-    "acessorios-galaxy"
+    "acessorios-galaxy",
+    "smartwatches"
    ],
    "busca": "smartwatch samsung galaxy fit3 display 1 6 rose",
    "vendidos": 10000,
@@ -3782,7 +3783,9 @@
    "afiliado": "https://meli.la/3496Nmx",
    "ml": "https://www.mercadolivre.com.br/xiaomi-smart-band-10-silver-amoled-172-1500-nits-bateria-de-21-dias-mais-de-150-esportes-natacao-de-5-atm/p/MLB52027870",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_706032-MLA100013265379_122025-O.webp",
-   "videos": [],
+   "videos": [
+    "smartwatches"
+   ],
    "busca": "xiaomi smart band 10 silver amoled 1 72 1500 nits bateria de",
    "vendidos": 10000,
    "nota": 4.9
@@ -3793,7 +3796,9 @@
    "afiliado": "https://meli.la/2JibSps",
    "ml": "https://www.mercadolivre.com.br/smartwatch-amazfit-bip-6-global-com-gps-alexa-e-tela-amoled-197/p/MLB57802650",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_964586-MLA99491874316_112025-O.webp",
-   "videos": [],
+   "videos": [
+    "smartwatches"
+   ],
    "busca": "smartwatch amazfit bip 6 global com gps alexa e tela amoled 1",
    "vendidos": 10000,
    "nota": 4.9
@@ -4129,7 +4134,8 @@
    "ml": "https://www.mercadolivre.com.br/relogio-inteligente-amazfit-bip-max-amoled-smartwatch-207-gps-bluetooth-calls-5-atm-sports-running-fitness/p/MLB71833947",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_838589-MLA111608387824_062026-O.webp",
    "videos": [
-    "presentes-natal"
+    "presentes-natal",
+    "smartwatches"
    ],
    "busca": "relogio inteligente amazfit bip max amoled smartwatch 2 07 gps bluetooth calls",
    "vendidos": 1000,
@@ -4154,7 +4160,8 @@
    "ml": "https://www.mercadolivre.com.br/smartwatch-samsung-galaxy-watch-8-40mm-prateado-com-bluetooth-e-wi-fi/p/MLB52053574",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_948561-MLA99497292352_112025-O.webp",
    "videos": [
-    "acessorios-galaxy"
+    "acessorios-galaxy",
+    "smartwatches"
    ],
    "busca": "smartwatch samsung galaxy watch 8 40mm prateado com bluetooth e wi fi",
    "vendidos": 1000,
@@ -8162,6 +8169,19 @@
    "videos": [
     "casa-ventiladores"
    ]
+  },
+  "smartwatch-huawei-watch-fit-5-pro": {
+   "nome": "Smartwatch Huawei Watch Fit 5 Pro 1.92\" Titânio",
+   "categoria": "vestiveis",
+   "afiliado": "https://meli.la/32PeMDy",
+   "ml": "https://www.mercadolivre.com.br/smartwatch-huawei-watch-fit-5-pro-192-titanio/p/MLB67714558",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_749882-MLA120955728913_112026-O.webp",
+   "videos": [
+    "smartwatches"
+   ],
+   "busca": "smartwatch huawei watch fit 5 pro 1 92 titanio",
+   "vendidos": 100,
+   "nota": 4.9
   }
  },
  "paginas": [
@@ -8537,6 +8557,10 @@
    "url": "https://youtu.be/DDt56IVUv00",
    "lado": "casa",
    "aba": "Ar: comprar ou fugir"
+  },
+  "smartwatches": {
+   "titulo": "Os 5 Melhores Smartwatches Custo-Benefício de 2026",
+   "url": "https://www.youtube.com/watch?v=ArlzYvP9J74"
   }
  }
 }
