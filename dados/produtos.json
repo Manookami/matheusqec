@@ -5842,7 +5842,9 @@
    "afiliado": "https://meli.la/13KxnQx",
    "ml": "https://www.mercadolivre.com.br/tp-link-ex1500-roteador-wi-fi-6-ax1500-dual-band-4-portas-gigabit-cobertura-ate-140-m2-60-dispositivos-configuracao-em-3-etapas-easymesh-baixa-latencia/p/MLB27818723",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_628878-MLA114426044122_082026-O.webp",
-   "videos": [],
+   "videos": [
+    "casa-repetidor-wifi"
+   ],
    "busca": "tp link ex1500 roteador wi fi 6 ax1500 dual band 4 portas",
    "vendidos": 50000,
    "nota": 4.9
@@ -8262,6 +8264,66 @@
    "videos": [
     "casa-estacao-energia"
    ]
+  },
+  "repetidor-mercusys-me10": {
+   "nome": "Repetidor de Sinal Mercusys ME10 Wi-Fi 300 Mbps",
+   "categoria": "internet",
+   "afiliado": "https://meli.la/1Hn9Sb7",
+   "ml": "https://www.mercadolivre.com.br/p/MLB51010001",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_723896-MLA91617743480_092025-O.webp",
+   "busca": "repetidor mercusys me10",
+   "atalho": "me10",
+   "videos": [
+    "casa-repetidor-wifi"
+   ]
+  },
+  "repetidor-mercusys-me30": {
+   "nome": "Repetidor Wi-Fi Mercusys ME30 AC1200 Dual Band",
+   "categoria": "internet",
+   "afiliado": "https://meli.la/2F8q6r9",
+   "ml": "https://www.mercadolivre.com.br/p/MLB21003931",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_869011-MLA99508046294_112025-O.webp",
+   "busca": "repetidor mercusys me30",
+   "atalho": "me30",
+   "videos": [
+    "casa-repetidor-wifi"
+   ]
+  },
+  "repetidor-tp-link-re305": {
+   "nome": "Repetidor Wi-Fi TP-Link RE305 AC1200 Mesh Dual Band",
+   "categoria": "internet",
+   "afiliado": "https://meli.la/2FmqD3s",
+   "ml": "https://www.mercadolivre.com.br/p/MLB62252847",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_902352-MLA98163662124_112025-O.webp",
+   "busca": "repetidor tp-link re305",
+   "atalho": "re305",
+   "videos": [
+    "casa-repetidor-wifi"
+   ]
+  },
+  "repetidor-mercusys-me60x": {
+   "nome": "Repetidor Mercusys ME60X Wi-Fi 6 Dual Band AX1500",
+   "categoria": "internet",
+   "afiliado": "https://meli.la/27KrvzB",
+   "ml": "https://www.mercadolivre.com.br/p/MLB51174246",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_926793-MLA99991308295_112025-O.webp",
+   "busca": "repetidor mercusys me60x",
+   "atalho": "me60x",
+   "videos": [
+    "casa-repetidor-wifi"
+   ]
+  },
+  "mesh-tp-link-deco-m5-kit-2": {
+   "nome": "Sistema Mesh TP-Link Deco M5 AC1300 Kit com 2",
+   "categoria": "internet",
+   "afiliado": "https://meli.la/1BVuFAT",
+   "ml": "https://www.mercadolivre.com.br/p/MLB17331206",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_778192-MLA99574274714_122025-O.webp",
+   "busca": "tp-link deco m5 kit 2",
+   "atalho": "decom5",
+   "videos": [
+    "casa-repetidor-wifi"
+   ]
   }
  },
  "paginas": [
@@ -8481,6 +8543,14 @@
    "lado": "casa",
    "banner": "Acabou a luz? Sua casa continua ligada",
    "banner_sub": "Estações de energia portátil com o preço conferido todo dia."
+  },
+  {
+   "id": "internet",
+   "nome": "Internet e Wi-Fi",
+   "icone": "📶",
+   "lado": "casa",
+   "banner": "O Wi-Fi não chega no quarto? Resolve aqui",
+   "banner_sub": "Repetidores, mesh e roteadores com o preço conferido todo dia."
   }
  ],
  "videos": {
@@ -8665,6 +8735,12 @@
   "tvs-para-fugir": {
    "titulo": "NÃO COMPRE! As Smart TVs pra Passar Longe em 2026 (e as Pegadinhas da Loja)",
    "url": "https://www.youtube.com/watch?v=_9R-yneHVsE"
+  },
+  "casa-repetidor-wifi": {
+   "titulo": "O Wi-Fi Não Chega no Quarto? Os 5 Repetidores que Resolvem em 2026",
+   "url": "https://youtu.be/J0oyJEUTqJc",
+   "lado": "casa",
+   "aba": "Repetidor Wi-Fi"
   }
  }
 }
