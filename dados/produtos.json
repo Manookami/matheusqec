@@ -7155,7 +7155,8 @@
    "videos": [
     "casa-climatizadores",
     "casa-clima-ou-ar",
-    "casa-presentes-natal"
+    "casa-presentes-natal",
+    "casa-climatizador-sem-saber"
    ]
   },
   "climatizador-philco-pcl10qf": {
@@ -7167,7 +7168,8 @@
    "busca": "climatizador de ar aquecedor",
    "atalho": "pcl10",
    "videos": [
-    "casa-climatizadores"
+    "casa-climatizadores",
+    "casa-climatizador-sem-saber"
    ]
   },
   "climatizador-ventisol-clin16": {
@@ -7180,7 +7182,8 @@
    "atalho": "clin16",
    "videos": [
     "casa-climatizadores",
-    "casa-1212"
+    "casa-1212",
+    "casa-climatizador-sem-saber"
    ]
   },
   "climatizador-ventisol-clin35-pro": {
@@ -7193,7 +7196,8 @@
    "atalho": "clin35",
    "videos": [
     "casa-climatizadores",
-    "casa-clima-ou-ar"
+    "casa-clima-ou-ar",
+    "casa-climatizador-sem-saber"
    ]
   },
   "climatizador-ventisol-cli45-pro": {
@@ -7205,7 +7209,8 @@
    "busca": "climatizador de ar industrial varanda",
    "atalho": "cli45",
    "videos": [
-    "casa-climatizadores"
+    "casa-climatizadores",
+    "casa-climatizador-sem-saber"
    ]
   },
   "robo-aspirador-xiaomi-h40": {
@@ -8557,6 +8562,12 @@
    "url": "https://youtu.be/DDt56IVUv00",
    "lado": "casa",
    "aba": "Ar: comprar ou fugir"
+  },
+  "casa-climatizador-sem-saber": {
+   "titulo": "NÃO Compre Climatizador Sem Saber Disso em 2026",
+   "url": "https://youtu.be/cncmWrcy10s",
+   "lado": "casa",
+   "aba": "Climatizador: o que saber"
   },
   "smartwatches": {
    "titulo": "Os 5 Melhores Smartwatches Custo-Benefício de 2026",
