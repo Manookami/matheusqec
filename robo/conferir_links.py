@@ -42,8 +42,16 @@ def destaque(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "pt-BR"})
     with urllib.request.urlopen(req, timeout=30) as r:
         html = r.read().decode("utf-8", "ignore")
+        final = r.geturl()
     m = re.search(r'og:title" content="([^"]*)"', html)
-    return m.group(1) if m else ""
+    if m:
+        return m.group(1)
+    if "perfil ainda est" in html or final.rstrip("/").endswith("/lists"):
+        return ""  # página de afiliado vazia de verdade: o anúncio ficou sem vendedor principal
+    # Nem produto nem "perfil vazio": o ML devolveu outra página (bloqueio por excesso de acessos, verificação,
+    # erro). Antes isso contava como "link quebrado" e o botão de links bons ia para a página do produto sem o
+    # `ref` do afiliado (16/12/2026: 97 marcados, vários funcionando). Agora é erro: mantém o estado anterior.
+    raise RuntimeError("página do ML não reconhecida (bloqueio ou erro)")
 
 
 def parecido(nome, titulo):

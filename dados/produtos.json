@@ -166,8 +166,7 @@
     "celulares5"
    ],
    "busca": "motorola edge 70",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_620287-MLA106660644779_022026-O.webp",
-   "afiliado_errado": true
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_620287-MLA106660644779_022026-O.webp"
   },
   "galaxy-s25-fe": {
    "nome": "Samsung Galaxy S25 FE 128GB",
@@ -572,8 +571,7 @@
    "videos": [],
    "busca": "poco x6 pro 5g dual sim 512 gb preto 12 gb ram",
    "vendidos": 10000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "smartphone-xiaomi-redmi-14c-preto-128gb": {
    "nome": "Smartphone Xiaomi Redmi 14C Preto 128GB 4GB RAM",
@@ -762,8 +760,7 @@
    "videos": [],
    "busca": "xiaomi poco x6 pro 5g dual sim 256 gb preto 8 gb",
    "vendidos": 10000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "celular-xiaomi-redmi-note-13-8gb": {
    "nome": "Celular Xiaomi Redmi Note 13 8gb/256gb Midnight Black",
@@ -880,8 +877,7 @@
    "videos": [],
    "busca": "apple iphone 11 128 gb branco",
    "vendidos": 10000,
-   "nota": 4.6,
-   "afiliado_errado": true
+   "nota": 4.6
   },
   "celular-samsung-galaxy-s25-fe-jetblack": {
    "nome": "Celular Samsung Galaxy S25 Fe Jetblack 256gb",
@@ -1216,8 +1212,7 @@
    "videos": [],
    "busca": "iphone 17 pro max 256gb prateado distribuidor autorizado",
    "vendidos": 1000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "iphone-17-pro-max-512gb-azul": {
    "nome": "iPhone 17 Pro Max 512GB - Azul-profundo - Distribuidor Autorizado",
@@ -1495,8 +1490,7 @@
    "videos": [],
    "busca": "smart tv profissional lg 43 full hd processador a5 ger6 ai alexa",
    "vendidos": 50000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smart-tv-aiwa-43-android-full": {
    "nome": "Smart TV AIWA 43” Android Full HD Borda Ultrafina HDR10 Dolby Áudio AWS-TV-43-BL-02-A",
@@ -2529,8 +2523,7 @@
    ],
    "busca": "notebook ideapad slim 3 ryzen 7 7735hs 8gb 512gb ssd amd radeon",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-gamer-15-6-acer-nitro": {
    "nome": "Notebook Gamer 15.6\" Acer Nitro V 15 Processador AMD Ryzen 7 7735HS Placa de vídeo NVIDIA",
@@ -3814,8 +3807,7 @@
    "videos": [],
    "busca": "smartwatch amazfit gts 4 mini 1 65 a2176 black",
    "vendidos": 10000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "xiaomi-smart-band-mi-band-9": {
    "nome": "Xiaomi Smart Band Mi Band 9 Active Relógio Preto Lisa",
@@ -6919,8 +6911,7 @@
    "videos": [
     "notebooks-faixas",
     "notebooks4500"
-   ],
-   "afiliado_errado": true
+   ]
   },
   "poco-m8-pro": {
    "nome": "Xiaomi Poco M8 Pro 5G 8GB 256GB",
@@ -7074,8 +7065,7 @@
     "casa-ar-luz",
     "casa-ar-comprar-fugir",
     "casa-1212"
-   ],
-   "afiliado_errado": true
+   ]
   },
   "ar-condicionado-gree-g-side-12000": {
    "nome": "Ar-condicionado Gree G-Side Auto Inverter 12.000 BTUs Frio 220V",
@@ -7489,8 +7479,7 @@
    "afiliado": "https://meli.la/26GZe36",
    "ml": "https://www.mercadolivre.com.br/p/MLB69328684",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_650927-MLA120371414079_102026-F.jpg",
-   "busca": "lavadora de alta pressao aqua power mondial preto 1400w lap",
-   "afiliado_errado": true
+   "busca": "lavadora de alta pressao aqua power mondial preto 1400w lap"
   },
   "lavadora-de-alta-pressao-karcher-k5-2100-psi-380l-h-1900w-mo": {
    "nome": "Lavadora de Alta Pressão Kärcher K5 2100 PSI 380L/h 1900W Motor Indução",
