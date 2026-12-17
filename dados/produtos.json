@@ -5585,7 +5585,8 @@
    "ml": "https://www.mercadolivre.com.br/ventilador-de-mesa-mondial-super-power-40cm-6-pas-vsp-40-b-127v-pretocinza/p/MLB18623660",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_843498-MLA113779468044_072026-O.webp",
    "videos": [
-    "casa-ventiladores"
+    "casa-ventiladores",
+    "casa-compraria-de-novo"
    ],
    "busca": "ventilador de mesa mondial super power 40cm 6 pas vsp 40 b",
    "vendidos": 100000,
@@ -5700,7 +5701,8 @@
    "videos": [
     "presentes-natal",
     "casa-presentes-natal",
-    "o-que-comprar-13"
+    "o-que-comprar-13",
+    "casa-compraria-de-novo"
    ],
    "busca": "amazon echo dot 5 geracao com alexa e som inteligente",
    "vendidos": 100000,
@@ -6611,7 +6613,8 @@
     "casa-1212",
     "casa-presentes-natal",
     "casa-robo-comprar-fugir",
-    "casa-ganhou-robo"
+    "casa-ganhou-robo",
+    "casa-compraria-de-novo"
    ],
    "busca": "robo aspirador mi robot vacuum s40c branco 127 220v",
    "vendidos": 10000,
@@ -7113,7 +7116,8 @@
     "casa-ar-luz",
     "casa-ar-comprar-fugir",
     "casa-1212",
-    "casa-marcas-ar"
+    "casa-marcas-ar",
+    "casa-compraria-de-novo"
    ]
   },
   "ar-condicionado-gree-g-side-12000": {
@@ -7222,7 +7226,8 @@
    "videos": [
     "casa-climatizadores",
     "casa-1212",
-    "casa-climatizador-sem-saber"
+    "casa-climatizador-sem-saber",
+    "casa-compraria-de-novo"
    ]
   },
   "climatizador-ventisol-clin35-pro": {
@@ -7321,7 +7326,8 @@
     "casa-1212",
     "casa-camera-3-lentes",
     "casa-campainha",
-    "casa-camera-solar-4g"
+    "casa-camera-solar-4g",
+    "casa-compraria-de-novo"
    ]
   },
   "camera-intelbras-im5-sc": {
@@ -7358,7 +7364,8 @@
    "busca": "fechadura digital eletronica senha",
    "atalho": "fr101",
    "videos": [
-    "casa-fechadura"
+    "casa-fechadura",
+    "casa-compraria-de-novo"
    ]
   },
   "fechadura-digital-intelbras-fr-201": {
@@ -7388,7 +7395,8 @@
    "busca": "tomada inteligente smart plug alexa",
    "atalho": "p110",
    "videos": [
-    "casa-presentes-natal"
+    "casa-presentes-natal",
+    "casa-compraria-de-novo"
    ]
   },
   "tomada-inteligente-positivo-10a": {
@@ -7410,7 +7418,8 @@
    "busca": "lampada inteligente smart alexa rgb",
    "atalho": "l530e",
    "videos": [
-    "casa-presentes-natal"
+    "casa-presentes-natal",
+    "casa-compraria-de-novo"
    ]
   },
   "lampada-inteligente-positivo-rgb": {
@@ -8501,6 +8510,54 @@
    "videos": [
     "casa-limpadora-piso"
    ]
+  },
+  "antena-digital-interna-cabo-longo-base-magnetica": {
+   "nome": "Antena Digital Interna UHF com Cabo Longo de 5 m e Base Magnética",
+   "categoria": "tv-e-antena",
+   "afiliado": "https://meli.la/2qrcp32",
+   "ml": "https://www.mercadolivre.com.br/antena-digital-4k-hd-interna-externa-para-tv-samsung-lg-smart-led-lcd-3d-uhf-cabo-longo-com-base-magnetica/p/MLB48594449",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_871216-MLA120306690651_102026-O.webp",
+   "busca": "antena digital interna cabo longo base magnetica",
+   "atalho": "antena29",
+   "videos": [
+    "casa-antena-digital"
+   ]
+  },
+  "antena-digital-interna-intelbras-ai-2031": {
+   "nome": "Antena Digital Interna Intelbras AI 2031 com Cabo de 5 m",
+   "categoria": "tv-e-antena",
+   "afiliado": "https://meli.la/2KxfNX6",
+   "ml": "https://www.mercadolivre.com.br/up/MLBU1150014669",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_896784-MLB75950378093_042024-O.webp",
+   "busca": "antena intelbras ai 2031",
+   "atalho": "ai2031",
+   "videos": [
+    "casa-antena-digital"
+   ]
+  },
+  "kit-antena-externa-aquario-dtv-1500": {
+   "nome": "Kit Antena Externa Digital Aquário DTV-1500 com Acessórios",
+   "categoria": "tv-e-antena",
+   "afiliado": "https://meli.la/1xJn9jM",
+   "ml": "https://www.mercadolivre.com.br/p/MLB27524842",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_938160-MLA99567098028_122025-O.webp",
+   "busca": "kit antena externa aquario dtv-1500",
+   "atalho": "dtv1500",
+   "videos": [
+    "casa-antena-digital"
+   ]
+  },
+  "antena-externa-yagi-digital-amplificada-uhf": {
+   "nome": "Antena Externa Yagi Digital Amplificada UHF",
+   "categoria": "tv-e-antena",
+   "afiliado": "https://meli.la/2HGGzFw",
+   "ml": "https://produto.mercadolivre.com.br/MLB-4173450594-antena-externa-yagi-digital-amplicada-canais-abertos-uhf-_JM",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_980233-MLB72550611778_112023-O.webp",
+   "busca": "antena externa yagi digital amplificada uhf",
+   "atalho": "yagi",
+   "videos": [
+    "casa-antena-digital"
+   ]
   }
  },
  "paginas": [
@@ -8736,6 +8793,14 @@
    "lado": "casa",
    "banner": "Roupa limpa sem dor de cabeça",
    "banner_sub": "Máquinas de lavar e lava e seca de marcas com boa assistência."
+  },
+  {
+   "id": "tv-e-antena",
+   "nome": "TV e antena",
+   "icone": "📺",
+   "lado": "casa",
+   "banner": "Canal aberto de graça, sem mensalidade",
+   "banner_sub": "Antenas internas e externas que pegam mais canais."
   }
  ],
  "videos": {
@@ -8958,6 +9023,18 @@
    "url": "https://youtu.be/kVZAwD9dsBc",
    "lado": "casa",
    "aba": "Limpadora de piso"
+  },
+  "casa-compraria-de-novo": {
+   "titulo": "Os Produtos pra Casa que Eu Compraria DE NOVO (e os que NÃO) em 2026",
+   "url": "",
+   "lado": "casa",
+   "aba": "Compraria de novo"
+  },
+  "casa-antena-digital": {
+   "titulo": "A Melhor Antena Digital de 2027 NÃO é a Mais Cara!",
+   "url": "https://youtu.be/17TBS048qMk",
+   "lado": "casa",
+   "aba": "Antena digital"
   }
  }
 }
