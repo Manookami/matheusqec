@@ -6573,7 +6573,8 @@
     "casa-robo",
     "casa-robo-sem-saber",
     "casa-presentes-natal",
-    "casa-robo-comprar-fugir"
+    "casa-robo-comprar-fugir",
+    "casa-ganhou-robo"
    ],
    "busca": "robo aspirador de po wap robot w90 perola automatico 3 em 1",
    "vendidos": 10000,
@@ -6602,7 +6603,8 @@
     "casa-robo-sem-saber",
     "casa-1212",
     "casa-presentes-natal",
-    "casa-robo-comprar-fugir"
+    "casa-robo-comprar-fugir",
+    "casa-ganhou-robo"
    ],
    "busca": "robo aspirador mi robot vacuum s40c branco 127 220v",
    "vendidos": 10000,
@@ -8759,6 +8761,12 @@
   "ganhou-um-motorola-10-truques-que": {
    "titulo": "Ganhou um Motorola? 10 Truques que Pouca Gente Conhece",
    "url": "https://www.youtube.com/watch?v=JVAlhQRgJFM"
+  },
+  "casa-ganhou-robo": {
+   "titulo": "Ganhou um Robô Aspirador? Faça Isso ANTES de Ligar (7 Dicas)",
+   "url": "https://youtu.be/vRztt-yp-zQ",
+   "lado": "casa",
+   "aba": "Robô aspirador"
   }
  }
 }
