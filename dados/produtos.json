@@ -7481,7 +7481,10 @@
    "afiliado": "https://meli.la/31JmMXh",
    "ml": "https://www.mercadolivre.com.br/p/MLB42517422",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_841227-MLA95658198506_102025-F.jpg",
-   "busca": "aspirador de po sem fio arno x pert 7 60 rh6a"
+   "busca": "aspirador de po sem fio arno x pert 7 60 rh6a",
+   "videos": [
+    "casa-limpadora-piso"
+   ]
   },
   "aspirador-de-po-vertical-sem-fio-electrolux-ergorapido-2-em": {
    "nome": "Aspirador de Pó Vertical Sem Fio Electrolux Ergorapido 2 em 1 Cyclone até 21 min",
@@ -7562,7 +7565,10 @@
    "afiliado": "https://meli.la/1UbmAS1",
    "ml": "https://www.mercadolivre.com.br/p/MLB22914977",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_789483-MLA99405663630_112025-F.jpg",
-   "busca": "mop giratorio fit flash limp com balde centrifuga"
+   "busca": "mop giratorio fit flash limp com balde centrifuga",
+   "videos": [
+    "casa-limpadora-piso"
+   ]
   },
   "aspirador-de-po-portatil-wap-handson-50w-com-filtro-hepa-e-a": {
    "nome": "Aspirador de Pó Portátil WAP Handson 50W com Filtro HEPA e Acessórios",
@@ -8387,6 +8393,114 @@
    "videos": [
     "casa-camera-solar-4g"
    ]
+  },
+  "maquina-lavar-consul-10kg-cwb10bb": {
+   "nome": "Máquina de Lavar Consul 10 kg Dosagem Econômica CWB10BB",
+   "categoria": "lavanderia",
+   "afiliado": "https://meli.la/2v1rXB6",
+   "ml": "https://www.mercadolivre.com.br/maquina-de-lavar-consul-10-kg-dosagem-economica-cwb10bb-branca/p/MLB67841910",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_825901-MLA110283929053_042026-O.webp",
+   "busca": "maquina de lavar consul 10kg cwb10bb",
+   "atalho": "cwb10",
+   "videos": [
+    "casa-maquina-de-lavar"
+   ]
+  },
+  "maquina-lavar-consul-13kg-cwh13ab": {
+   "nome": "Máquina de Lavar Consul 13 kg Ciclo Edredom CWH13AB",
+   "categoria": "lavanderia",
+   "afiliado": "https://meli.la/17qR9TS",
+   "ml": "https://www.mercadolivre.com.br/p/MLB66786930",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_916806-MLA108160771968_032026-O.webp",
+   "busca": "maquina de lavar consul 13kg cwh13ab",
+   "atalho": "cwh13",
+   "videos": [
+    "casa-maquina-de-lavar"
+   ]
+  },
+  "maquina-lavar-electrolux-led13-essential-care": {
+   "nome": "Máquina de Lavar Electrolux 13 kg Essential Care LED13 Cesto Inox",
+   "categoria": "lavanderia",
+   "afiliado": "https://meli.la/2uFt1Er",
+   "ml": "https://www.mercadolivre.com.br/p/MLB22265730",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_809744-MLA84561517212_052025-O.webp",
+   "busca": "maquina de lavar electrolux led13 essential care",
+   "atalho": "led13",
+   "videos": [
+    "casa-maquina-de-lavar"
+   ]
+  },
+  "lavadora-brastemp-smart-14kg-bwf14": {
+   "nome": "Lavadora Brastemp Smart Top Load 14 kg BWF14",
+   "categoria": "lavanderia",
+   "afiliado": "https://meli.la/2uKPURv",
+   "ml": "https://www.mercadolivre.com.br/p/MLB61522379",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_689270-MLA99993124957_112025-O.webp",
+   "busca": "lavadora brastemp smart top load 14kg bwf14",
+   "atalho": "bwf14",
+   "videos": [
+    "casa-maquina-de-lavar"
+   ]
+  },
+  "lava-e-seca-tcl-11kg-c311wdw-220v": {
+   "nome": "Lava e Seca TCL 11 kg / 7 kg Inverter C311WDW 220 V",
+   "categoria": "lavanderia",
+   "afiliado": "https://meli.la/2UK2szy",
+   "ml": "https://www.mercadolivre.com.br/lava-e-seca-tcl-11kg-7kg-branca-inverter-com-lavagem-a-seco-220v-c311wdw/p/MLB47148585",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_672647-MLA118743133064_102026-O.webp",
+   "busca": "lava e seca tcl 11kg c311wdw",
+   "atalho": "tclc311",
+   "videos": [
+    "casa-maquina-de-lavar"
+   ]
+  },
+  "limpadora-piso-karcher-fc2-bateria": {
+   "nome": "Kärcher FC 2 Bateria Limpadora de Piso 4 em 1",
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/1wzzsWJ",
+   "ml": "https://www.mercadolivre.com.br/p/MLB42810324",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_754793-MLA99966485429_112025-O.webp",
+   "busca": "karcher fc2 bateria limpadora",
+   "atalho": "fc2",
+   "videos": [
+    "casa-limpadora-piso"
+   ]
+  },
+  "limpadora-piso-arno-x-clean-4": {
+   "nome": "Arno X-Clean 4 LXC4 Limpadora de Pisos Sem Fio",
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/1KhV6EH",
+   "ml": "https://www.mercadolivre.com.br/p/MLB64353349",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_918965-MLA104434373274_012026-O.webp",
+   "busca": "arno x-clean 4 lxc4",
+   "atalho": "xclean4",
+   "videos": [
+    "casa-limpadora-piso"
+   ]
+  },
+  "limpadora-piso-karcher-fc7-bateria": {
+   "nome": "Kärcher FC 7 Bateria Limpadora de Piso 4 em 1 Bivolt",
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/2t4M2Q7",
+   "ml": "https://www.mercadolivre.com.br/p/MLB26530165",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_826470-MLU74478611017_022024-O.webp",
+   "busca": "karcher fc7 bateria limpadora",
+   "atalho": "fc7",
+   "videos": [
+    "casa-limpadora-piso"
+   ]
+  },
+  "mop-spray-360-800ml": {
+   "nome": "Mop Spray 360 Reservatório 800 ml com 3 Panos de Microfibra",
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/1UHFaxn",
+   "ml": "https://www.mercadolivre.com.br/p/MLB69627716",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_820155-MLA121164708634_122026-O.webp",
+   "busca": "mop spray 360 800ml",
+   "atalho": "mopspray",
+   "videos": [
+    "casa-limpadora-piso"
+   ]
   }
  },
  "paginas": [
@@ -8614,6 +8728,14 @@
    "lado": "casa",
    "banner": "O Wi-Fi não chega no quarto? Resolve aqui",
    "banner_sub": "Repetidores, mesh e roteadores com o preço conferido todo dia."
+  },
+  {
+   "id": "lavanderia",
+   "nome": "Lavanderia",
+   "icone": "🧺",
+   "lado": "casa",
+   "banner": "Roupa limpa sem dor de cabeça",
+   "banner_sub": "Máquinas de lavar e lava e seca de marcas com boa assistência."
   }
  ],
  "videos": {
@@ -8824,6 +8946,18 @@
    "url": "https://youtu.be/CNF32ll7BPs",
    "lado": "casa",
    "aba": "Câmera solar 4G"
+  },
+  "casa-maquina-de-lavar": {
+   "titulo": "NÃO Compre Máquina de Lavar Sem Saber Disso em 2026",
+   "url": "",
+   "lado": "casa",
+   "aba": "Máquina de lavar"
+  },
+  "casa-limpadora-piso": {
+   "titulo": "Limpadora de Piso Vale a Pena? As 3 que Aposentam o Rodo e o Pano",
+   "url": "",
+   "lado": "casa",
+   "aba": "Limpadora de piso"
   }
  }
 }
