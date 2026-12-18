@@ -7815,7 +7815,11 @@
    "afiliado": "https://meli.la/21HTV8x",
    "ml": "https://www.mercadolivre.com.br/p/MLB20963980",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_802445-MLA95698063166_102025-F.jpg",
-   "busca": "ventilador de teto ventisol aires inverter branco com contro"
+   "busca": "ventilador de teto ventisol aires inverter branco com contro",
+   "videos": [
+    "casa-ventilador-de-teto"
+   ],
+   "atalho": "airesinv"
   },
   "ventilador-de-teto-ventisol-mistral-inverter-led-3-pas-com-c": {
    "nome": "Ventilador De Teto Ventisol Mistral Inverter Led 3 Pás Com Controle Remoto",
@@ -8558,6 +8562,54 @@
    "videos": [
     "casa-antena-digital"
    ]
+  },
+  "ventilador-teto-ventisol-fenix-e27": {
+   "nome": "Ventilador de Teto Ventisol Fênix E-27, 130 W, 3 Pás, 96 cm",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/2sj2fjN",
+   "ml": "https://www.mercadolivre.com.br/p/MLB6080711",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_955140-MLA96134764725_102025-O.webp",
+   "busca": "ventilador de teto ventisol fenix e27",
+   "atalho": "fenixe27",
+   "videos": [
+    "casa-ventilador-de-teto"
+   ]
+  },
+  "ventilador-teto-spirit-202-globo": {
+   "nome": "Ventilador de Teto Spirit 202 Branco com Lustre Globo 127 V",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/2NL3FYj",
+   "ml": "https://www.mercadolivre.com.br/p/MLB28116466",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_897554-MLA117758447304_102026-O.webp",
+   "busca": "ventilador de teto spirit 202 lustre globo",
+   "atalho": "spirit202",
+   "videos": [
+    "casa-ventilador-de-teto"
+   ]
+  },
+  "ventilador-teto-arno-ultimate-vx13": {
+   "nome": "Ventilador de Teto Arno Ultimate VX13 com Controle, Bivolt, 105 cm",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/2wDYnk2",
+   "ml": "https://www.mercadolivre.com.br/p/MLB41349069",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_988669-MLA95637478534_102025-O.webp",
+   "busca": "ventilador de teto arno ultimate vx13",
+   "atalho": "arnovx13",
+   "videos": [
+    "casa-ventilador-de-teto"
+   ]
+  },
+  "ventilador-teto-ventisol-fenix-inverter": {
+   "nome": "Ventilador de Teto Ventisol Fênix Inverter com Controle, Bivolt, 96 cm",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/1gMtega",
+   "ml": "https://www.mercadolivre.com.br/p/MLB87437000",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_702627-MLA123490052623_122026-O.webp",
+   "busca": "ventilador de teto ventisol fenix inverter",
+   "atalho": "fenixinv",
+   "videos": [
+    "casa-ventilador-de-teto"
+   ]
   }
  },
  "paginas": [
@@ -9035,6 +9087,12 @@
    "url": "https://youtu.be/k9-FBOGDmj8",
    "lado": "casa",
    "aba": "Antena digital"
+  },
+  "casa-ventilador-de-teto": {
+   "titulo": "O Melhor Ventilador de Teto NÃO é o Mais Caro (TOP 5 de 2027)",
+   "url": "https://youtu.be/V3X96rGBfPU",
+   "lado": "casa",
+   "aba": "Ventilador de teto"
   }
  }
 }
