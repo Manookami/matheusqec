@@ -5860,7 +5860,8 @@
    "ml": "https://www.mercadolivre.com.br/tp-link-ex1500-roteador-wi-fi-6-ax1500-dual-band-4-portas-gigabit-cobertura-ate-140-m2-60-dispositivos-configuracao-em-3-etapas-easymesh-baixa-latencia/p/MLB27818723",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_628878-MLA114426044122_082026-O.webp",
    "videos": [
-    "casa-repetidor-wifi"
+    "casa-repetidor-wifi",
+    "casa-nao-vale-mais-2027"
    ],
    "busca": "tp link ex1500 roteador wi fi 6 ax1500 dual band 4 portas",
    "vendidos": 50000,
@@ -6614,7 +6615,8 @@
     "casa-presentes-natal",
     "casa-robo-comprar-fugir",
     "casa-ganhou-robo",
-    "casa-compraria-de-novo"
+    "casa-compraria-de-novo",
+    "casa-nao-vale-mais-2027"
    ],
    "busca": "robo aspirador mi robot vacuum s40c branco 127 220v",
    "vendidos": 10000,
@@ -7117,7 +7119,8 @@
     "casa-ar-comprar-fugir",
     "casa-1212",
     "casa-marcas-ar",
-    "casa-compraria-de-novo"
+    "casa-compraria-de-novo",
+    "casa-nao-vale-mais-2027"
    ]
   },
   "ar-condicionado-gree-g-side-12000": {
@@ -7327,7 +7330,8 @@
     "casa-camera-3-lentes",
     "casa-campainha",
     "casa-camera-solar-4g",
-    "casa-compraria-de-novo"
+    "casa-compraria-de-novo",
+    "casa-nao-vale-mais-2027"
    ]
   },
   "camera-intelbras-im5-sc": {
@@ -7396,7 +7400,8 @@
    "atalho": "p110",
    "videos": [
     "casa-presentes-natal",
-    "casa-compraria-de-novo"
+    "casa-compraria-de-novo",
+    "casa-nao-vale-mais-2027"
    ]
   },
   "tomada-inteligente-positivo-10a": {
@@ -8223,7 +8228,8 @@
    "busca": "chuveiro lorenzetti loren shower ultra eletrônico 6.800 w",
    "atalho": "lorenshower",
    "videos": [
-    "casa-chuveiro"
+    "casa-chuveiro",
+    "casa-nao-vale-mais-2027"
    ]
   },
   "ventilador-wap-flow-turbo-50cm": {
@@ -8524,7 +8530,8 @@
    "busca": "antena digital interna cabo longo base magnetica",
    "atalho": "antena29",
    "videos": [
-    "casa-antena-digital"
+    "casa-antena-digital",
+    "casa-nao-vale-mais-2027"
    ]
   },
   "antena-digital-interna-intelbras-ai-2031": {
@@ -8548,7 +8555,8 @@
    "busca": "kit antena externa aquario dtv-1500",
    "atalho": "dtv1500",
    "videos": [
-    "casa-antena-digital"
+    "casa-antena-digital",
+    "casa-nao-vale-mais-2027"
    ]
   },
   "antena-externa-yagi-digital-amplificada-uhf": {
@@ -8561,6 +8569,19 @@
    "atalho": "yagi",
    "videos": [
     "casa-antena-digital"
+   ]
+  },
+  "ventilador-teto-ventisol-fenix-inverter": {
+   "nome": "Ventilador de Teto Ventisol Fênix Inverter com Controle, Bivolt, 96 cm",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/1gMtega",
+   "ml": "https://www.mercadolivre.com.br/p/MLB87437000",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_702627-MLA123490052623_122026-O.webp",
+   "busca": "ventilador de teto ventisol fenix inverter",
+   "atalho": "fenixinv",
+   "videos": [
+    "casa-nao-vale-mais-2027",
+    "casa-ventilador-de-teto"
    ]
   },
   "ventilador-teto-ventisol-fenix-e27": {
@@ -8595,18 +8616,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_988669-MLA95637478534_102025-O.webp",
    "busca": "ventilador de teto arno ultimate vx13",
    "atalho": "arnovx13",
-   "videos": [
-    "casa-ventilador-de-teto"
-   ]
-  },
-  "ventilador-teto-ventisol-fenix-inverter": {
-   "nome": "Ventilador de Teto Ventisol Fênix Inverter com Controle, Bivolt, 96 cm",
-   "categoria": "ar-e-clima",
-   "afiliado": "https://meli.la/1gMtega",
-   "ml": "https://www.mercadolivre.com.br/p/MLB87437000",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_702627-MLA123490052623_122026-O.webp",
-   "busca": "ventilador de teto ventisol fenix inverter",
-   "atalho": "fenixinv",
    "videos": [
     "casa-ventilador-de-teto"
    ]
@@ -9087,6 +9096,12 @@
    "url": "https://youtu.be/k9-FBOGDmj8",
    "lado": "casa",
    "aba": "Antena digital"
+  },
+  "casa-nao-vale-mais-2027": {
+   "titulo": "8 Coisas pra Casa que NÃO Vale Mais a Pena Comprar em 2027",
+   "url": "https://youtu.be/B9b3OQSHv_w",
+   "lado": "casa",
+   "aba": "Não vale mais em 2027"
   },
   "casa-ventilador-de-teto": {
    "titulo": "O Melhor Ventilador de Teto NÃO é o Mais Caro (TOP 5 de 2027)",
