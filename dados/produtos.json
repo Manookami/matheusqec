@@ -295,7 +295,8 @@
    "videos": [],
    "busca": "celular samsung galaxy a26 5g 256gb 8gb ram camera de 50mp ip67",
    "vendidos": 50000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "redmi-note-13-4g-dual-sim": {
    "nome": "Redmi Note 13 4G Dual SIM 256GB Preto 8 GB RAM",
@@ -1282,8 +1283,7 @@
    "videos": [],
    "busca": "apple iphone 15 128 gb cor rosa",
    "vendidos": 1000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "smartphone-realme-c75-5g-256gb-8gb": {
    "nome": "Smartphone Realme C75 5g 256gb 8gb Ram Dual Sim",
@@ -3492,7 +3492,8 @@
    "videos": [],
    "busca": "tablet multilaser barbie infantil m8 nb434 wi fi 4 64gb cor rosa",
    "vendidos": 500,
-   "nota": 4.7
+   "nota": 4.7,
+   "afiliado_errado": true
   },
   "apple-ipad-11-geracao-a16-wi": {
    "nome": "Apple iPad 11 Geração A16 Wi-fi 128gb",
@@ -3840,7 +3841,8 @@
    "videos": [],
    "busca": "smartwatch amazfit gts 4 mini 1 65 a2176 black",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "xiaomi-smart-band-mi-band-9": {
    "nome": "Xiaomi Smart Band Mi Band 9 Active Relógio Preto Lisa",
@@ -3974,7 +3976,8 @@
    ],
    "busca": "fone de ouvido galaxy buds fe grafite",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "samsung-galaxy-buds-3-pro-cinza": {
    "nome": "Samsung Galaxy Buds 3 Pro cinza",
@@ -4318,7 +4321,8 @@
    "videos": [],
    "busca": "apple watch series 11 gps caixa preta brilhante de aluminio 42 mm",
    "vendidos": 100,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "controle-gamesir-g7-se-com-fio": {
    "nome": "Controle GameSir G7 SE com Fio para Xbox One Series S X PC Hall Effect Botões Mecânicos",
@@ -5131,7 +5135,8 @@
    "videos": [],
    "busca": "pokemon pokopia ns2",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "nintendo-switch-oled-64gb-controle-azul": {
    "nome": "Nintendo Switch OLED 64GB - Controle Azul e vermelho neon",
@@ -6504,8 +6509,7 @@
    ],
    "busca": "power bank 10000 mah turbo 22 5w carregador portatil display digital usb",
    "vendidos": 10000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "caixa-de-som-speaker-aiwa-aws": {
    "nome": "Caixa De Som Speaker Aiwa AWS-SP-01 Bluetooth Cor Preto",
@@ -6918,8 +6922,7 @@
    "videos": [
     "notebooks-faixas",
     "notebooks4500"
-   ],
-   "afiliado_errado": true
+   ]
   },
   "positivo-vision-r15m-r5-16gb": {
    "nome": "Notebook Positivo Vision R15M Ryzen 5 5625U 16GB 512GB SSD Linux",
@@ -6958,8 +6961,7 @@
    "videos": [
     "notebooks-faixas",
     "notebooks4500"
-   ],
-   "afiliado_errado": true
+   ]
   },
   "poco-m8-pro": {
    "nome": "Xiaomi Poco M8 Pro 5G 8GB 256GB",
@@ -7554,8 +7556,7 @@
    "afiliado": "https://meli.la/26GZe36",
    "ml": "https://www.mercadolivre.com.br/p/MLB69328684",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_650927-MLA120371414079_102026-F.jpg",
-   "busca": "lavadora de alta pressao aqua power mondial preto 1400w lap",
-   "afiliado_errado": true
+   "busca": "lavadora de alta pressao aqua power mondial preto 1400w lap"
   },
   "lavadora-de-alta-pressao-karcher-k5-2100-psi-380l-h-1900w-mo": {
    "nome": "Lavadora de Alta Pressão Kärcher K5 2100 PSI 380L/h 1900W Motor Indução",
@@ -7795,8 +7796,7 @@
    "afiliado": "https://meli.la/1BKCnym",
    "ml": "https://www.mercadolivre.com.br/p/MLB45575504",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_882593-MLA99986127131_112025-F.jpg",
-   "busca": "ar condicionado samsung windfree ai inverter 18 000 btus fri",
-   "afiliado_errado": true
+   "busca": "ar condicionado samsung windfree ai inverter 18 000 btus fri"
   },
   "ar-condicionado-lg-dual-inverter-voice-ai-18-000-btus-frio": {
    "nome": "Ar-condicionado LG Dual Inverter Voice AI 18.000 BTUs Frio",
