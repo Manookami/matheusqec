@@ -176,8 +176,8 @@
  },
  "apple-iphone-15-128-gb-azul": {
   "url": "https://meli.la/1CzNLVx",
-  "titulo": "Apple iPhone 15 (128 GB) - Azul - Distribuidor Autorizado - R$ 3.609",
-  "parecido": 1.0
+  "titulo": "",
+  "parecido": 0.0
  },
  "apple-iphone-16-128-gb-ultramarine": {
   "url": "https://meli.la/27zVpqm",
@@ -646,8 +646,8 @@
  },
  "smart-tv-profissional-4k-43-lg": {
   "url": "https://meli.la/2hZ311S",
-  "titulo": "Smart TV Profissional 4K 43&quot; LG UHD 43AU801 Processador α7 AI Ger8 Super Upscaling Google Cast Alexa Integrado Controle AI Smart Magic WebOS 25 - R$ 2.299",
-  "parecido": 1.0
+  "titulo": "",
+  "parecido": 0.0
  },
  "smart-tv-lg-uhd-ai-ua75": {
   "url": "https://meli.la/16DQQYC",
@@ -1041,8 +1041,8 @@
  },
  "notebook-dell-inspiron-i15-i1300-a30p": {
   "url": "https://meli.la/2bMLwfr",
-  "titulo": "Notebook Dell Inspiron I15-i1300-a30p 15.6 I5 8gb 512gb W11 Preto - R$ 4.999",
-  "parecido": 1.0
+  "titulo": "Notebook Dell preto - R$ 4.799",
+  "parecido": 0.1
  },
  "notebook-dell-dc15-i51334u-a50-15": {
   "url": "https://meli.la/1RMgZRi",
@@ -1311,7 +1311,7 @@
  },
  "tablet-samsung-galaxy-tab-a11-128gb": {
   "url": "https://meli.la/1FUKeXe",
-  "titulo": "Tablet Samsung Galaxy Tab A11+, 128gb, 6gb Ram, Tela De 11 , Câmera Traseira 8mp, Wifi, Android 16 - R$ 1.799",
+  "titulo": "Tablet Samsung Galaxy Tab A11+, 128gb, 6gb Ram, Tela De 11 , Câmera Traseira 8mp, Wifi, Android 16 - R$ 1.662",
   "parecido": 1.0
  },
  "samsung-galaxy-tab-s10-lite-10": {
@@ -1856,8 +1856,8 @@
  },
  "grand-theft-auto-vi-playstation-5": {
   "url": "https://meli.la/2p9em9t",
-  "titulo": "Grand Theft Auto 6 Conteudo Digital - R$ 418,41",
-  "parecido": 0.6
+  "titulo": "Grand Theft Auto VI - PlayStation 5 - R$ 698",
+  "parecido": 1.0
  },
  "controle-gamesir-g7-pro-trimodo-para": {
   "url": "https://meli.la/2QQWFmf",
@@ -3041,13 +3041,13 @@
  },
  "poco-f8-pro-256": {
   "url": "https://meli.la/1TCfq4B",
-  "titulo": "Smartphone Poco F8 Pro 5g Nfc Br 12+12gb Ram Virtual + 256gb, Verde - R$ 4.799",
-  "parecido": 1.0
+  "titulo": "",
+  "parecido": 0.0
  },
  "ar-condicionado-elgin-eco-inverter-iii-12000": {
   "url": "https://meli.la/1SRnZSG",
-  "titulo": "Ar-condicionado Hw Eco Inverter Iii Wifi Elgin 12000 Fr 220v Branco 220v - R$ 2.199",
-  "parecido": 0.64
+  "titulo": "",
+  "parecido": 0.0
  },
  "ar-condicionado-gree-g-side-12000": {
   "url": "https://meli.la/2pW1iXa",
