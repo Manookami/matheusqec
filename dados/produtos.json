@@ -199,8 +199,7 @@
    "busca": "celular samsung galaxy a17 com ia 128gb 4gb ram cam de 50mp",
    "vendidos": 100000,
    "nota": 4.9,
-   "atalho": "a17128",
-   "afiliado_errado": true
+   "atalho": "a17128"
   },
   "smartphone-samsung-galaxy-a17-8gb-256gb": {
    "nome": "Smartphone Samsung Galaxy A17 8GB 256GB 50MP 6.7\"",
@@ -214,8 +213,7 @@
    ],
    "busca": "smartphone samsung galaxy a17 8gb 256gb 50mp 6 7",
    "vendidos": 100000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smartphone-motorola-moto-g06-128gb-azul": {
    "nome": "Smartphone Motorola Moto G06 128gb Azul-marinho",
@@ -297,8 +295,7 @@
    "videos": [],
    "busca": "celular samsung galaxy a26 5g 256gb 8gb ram camera de 50mp ip67",
    "vendidos": 50000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "redmi-note-13-4g-dual-sim": {
    "nome": "Redmi Note 13 4G Dual SIM 256GB Preto 8 GB RAM",
@@ -464,8 +461,7 @@
    "videos": [],
    "busca": "smartphone motorola edge 60 5g 512gb 12gb ram 12gb ram boost tela",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smartphone-motorola-moto-g05-256gb-4gb": {
    "nome": "Smartphone Motorola Moto G05 256gb 4gb Ram e Camera 50mp Grafite",
@@ -784,8 +780,7 @@
    "videos": [],
    "busca": "celular xiaomi redmi note 13 8gb 256gb midnight black",
    "vendidos": 10000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "poco-c85-256gb-dual-sim-preto": {
    "nome": "Poco C85 256gb Dual Sim Preto",
@@ -843,8 +838,7 @@
    "videos": [],
    "busca": "xiaomi redmi note 13 pro 5g dual sim 512 gb preto 12",
    "vendidos": 10000,
-   "nota": 4.7,
-   "afiliado_errado": true
+   "nota": 4.7
   },
   "xiaomi-redmi-12c-dual-sim-128": {
    "nome": "Xiaomi Redmi 12C Dual SIM 128 GB Graphite gray 4 GB RAM",
@@ -855,8 +849,7 @@
    "videos": [],
    "busca": "xiaomi redmi 12c dual sim 128 gb graphite gray 4 gb ram",
    "vendidos": 10000,
-   "nota": 4.7,
-   "afiliado_errado": true
+   "nota": 4.7
   },
   "realme-c55-dual-sim-256-gb": {
    "nome": "Realme C55 Dual SIM 256 GB Sunshower 8 GB RAM",
@@ -867,8 +860,7 @@
    "videos": [],
    "busca": "realme c55 dual sim 256 gb sunshower 8 gb ram",
    "vendidos": 10000,
-   "nota": 4.7,
-   "afiliado_errado": true
+   "nota": 4.7
   },
   "realme-c53-dual-sim-128-gb": {
    "nome": "Realme C53 Dual SIM 128 GB Champion gold 6 GB RAM",
@@ -891,8 +883,7 @@
    "videos": [],
    "busca": "apple iphone 11 128 gb branco",
    "vendidos": 10000,
-   "nota": 4.6,
-   "afiliado_errado": true
+   "nota": 4.6
   },
   "celular-samsung-galaxy-s25-fe-jetblack": {
    "nome": "Celular Samsung Galaxy S25 Fe Jetblack 256gb",
@@ -947,8 +938,7 @@
    "busca": "smartphone motorola edge 70 fusion 5g fifa world cup collection 256gb 8gb",
    "vendidos": 5000,
    "nota": 4.9,
-   "atalho": "edge70fusion",
-   "afiliado_errado": true
+   "atalho": "edge70fusion"
   },
   "smartphone-motorola-moto-g67-5g-256gb": {
    "nome": "Smartphone Motorola Moto G67 5g - 256gb 4gb Ram + 8gb Ram Boost, Camera 50mp Sony Lytia",
@@ -1177,8 +1167,7 @@
    "videos": [],
    "busca": "apple iphone 12 128 gb preto",
    "vendidos": 5000,
-   "nota": 4.4,
-   "afiliado_errado": true
+   "nota": 4.4
   },
   "celular-samsung-galaxy-a37-5g-128gb": {
    "nome": "Celular Samsung Galaxy A37 5G 128GB, 6GB RAM, Câmera 50MP",
@@ -1241,8 +1230,7 @@
    "videos": [],
    "busca": "iphone 17 pro max 512gb azul profundo distribuidor autorizado",
    "vendidos": 1000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "iphone-17-512-gb-preto-distribuidor": {
    "nome": "iPhone 17 512 GB - Preto - Distribuidor Autorizado",
@@ -1286,8 +1274,7 @@
    "videos": [],
    "busca": "apple iphone 15 128 gb cor rosa",
    "vendidos": 1000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "smartphone-realme-c75-5g-256gb-8gb": {
    "nome": "Smartphone Realme C75 5g 256gb 8gb Ram Dual Sim",
@@ -1352,8 +1339,7 @@
    "ml": "https://www.mercadolivre.com.br/p/MLB47113930",
    "videos": [],
    "busca": "samsung galaxy a56",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_956669-MLA100187157363_122025-O.webp",
-   "afiliado_errado": true
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_956669-MLA100187157363_122025-O.webp"
   },
   "galaxy-a36": {
    "nome": "Samsung Galaxy A36 5G 128GB",
@@ -1633,8 +1619,7 @@
    "videos": [],
    "busca": "smart tv lg uhd ai ua75 43 polegadas hdr10 pro processador 7",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smart-tv-43-philco-p43vik-roku": {
    "nome": "Smart Tv 43 Philco P43vik Roku Led Dolby Audio Wi-fi Hdmi Hdr Full Hd 110/220v",
@@ -2405,8 +2390,7 @@
    "videos": [],
    "busca": "notebook lenovo ideapad slim 3 15irh10 intel core i5 13420h 16gb 512gb",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-lenovo-ideapad-1-15iru7-intel": {
    "nome": "Notebook Lenovo Ideapad 1 15iru7 Intel Core i3-1315u 8gb 256gb Ssd Windows 11 15.6 -",
@@ -2589,8 +2573,7 @@
    "videos": [],
    "busca": "notebook asus vivobook 15 intel core i5 1334u 16gb ram 1tb ssd",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-15-6-acer-aspire-go-2": {
    "nome": "Notebook 15.6\" Acer Aspire Go com Tela Full HD Processador Intel Core i5 de 13ª Geração",
@@ -3043,7 +3026,8 @@
    "videos": [],
    "busca": "notebook dell inspiron 3520 15 i7 16gb 512gb preto",
    "vendidos": 100,
-   "nota": 4.6
+   "nota": 4.6,
+   "afiliado_errado": true
   },
   "notebook-acer-aspire-5-15-6": {
    "nome": "Notebook Acer Aspire 5 15.6 Fhd I7-12650h 1tb Nvme 32gb Cor Cinza-escuro",
@@ -3156,8 +3140,7 @@
    "videos": [],
    "busca": "tablet samsung galaxy tab a11 64gb prata e books digitais prata",
    "vendidos": 50000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "tablet-vaio-tl10-8gb-128gb-octa": {
    "nome": "Tablet VAIO TL10 8GB 128GB Octa-Core, Tela 10.4” 2K, 4G WiFi, Câmera 8MP + Selfie 5MP,",
@@ -4711,8 +4694,7 @@
    "videos": [],
    "busca": "super mario odyssey switch midia fisica",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "super-mario-bros-wonder-nintendo-switch": {
    "nome": "Super Mario Bros. Wonder Nintendo Switch (físico)",
@@ -4910,8 +4892,7 @@
    "videos": [],
    "busca": "mario kart 8 deluxe switch midia fisica",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "headset-gamer-havit-h2002d-fone-de": {
    "nome": "Headset Gamer Havit H2002d Fone de ouvido over-ear gamer Vermelho Compatível com",
@@ -5608,8 +5589,7 @@
    "videos": [],
    "busca": "liquidificador philco 1200w 3l 12 velocidades preto ph900",
    "vendidos": 100000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "liquidificador-easy-power-mondial-550w-l": {
    "nome": "Liquidificador Easy Power Mondial 550w L-550-b Preto 127V",
@@ -6497,7 +6477,8 @@
    "busca": "carregador power bank sem fio samsung de 25w 10 000 mah cor",
    "vendidos": 10000,
    "nota": 4.8,
-   "atalho": "pbsamsung"
+   "atalho": "pbsamsung",
+   "afiliado_errado": true
   },
   "power-bank-10000-mah-turbo-22": {
    "nome": "Power Bank 10000 mah Turbo 22.5w Carregador Portátil Display Digital Usb C Universal",
@@ -7027,8 +7008,7 @@
    "videos": [
     "cel-ate-1000"
    ],
-   "busca": "poco m7 pro",
-   "afiliado_errado": true
+   "busca": "poco m7 pro"
   },
   "edge-70-pro": {
    "nome": "Motorola Edge 70 Pro 5G 12GB 256GB",
@@ -7535,7 +7515,8 @@
    "afiliado": "https://meli.la/2MDLFmb",
    "ml": "https://www.mercadolivre.com.br/p/MLB46014457",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_601803-MLA99525724096_122025-F.jpg",
-   "busca": "aspirador de po turbo cycle hepa ap 41 bli 1550w mondial"
+   "busca": "aspirador de po turbo cycle hepa ap 41 bli 1550w mondial",
+   "afiliado_errado": true
   },
   "aspirador-de-agua-e-po-wap-gtw-10-compacto-1400w-10-litros-a": {
    "nome": "Aspirador De Água e Pó Wap Gtw 10 Compacto 1400w 10 Litros Amarelo",
@@ -8524,7 +8505,8 @@
    "atalho": "mopspray",
    "videos": [
     "casa-limpadora-piso"
-   ]
+   ],
+   "afiliado_errado": true
   },
   "antena-digital-interna-cabo-longo-base-magnetica": {
    "nome": "Antena Digital Interna UHF com Cabo Longo de 5 m e Base Magnética",
