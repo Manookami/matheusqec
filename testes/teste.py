@@ -225,21 +225,20 @@ if "casa" in lado_cat.values():
             "início Tech só mostra produto de tecnologia (nada de casa)")
     confere(cats_card(casa_home) and all(lado_cat.get(c) == "casa" for c in cats_card(casa_home)),
             "início Casa só mostra produto de casa (nada de celular)")
-    confere('href="/casa/" aria-current="page"' in casa_home and 'href="/" aria-current="page"' in home,
-            "chave Tech | Casa marca o lado certo")
+    confere("lado-chave" not in casa_home + home and 'data-secao="videos"' not in casa_home,
+            "sem botão de trocar de lado no topo e sem 'Dos vídeos do canal' na Casa")
     # quem está na Casa não cai no Tech sem querer: todo link interno de página da Casa fica na Casa
-    # (exceções de propósito: a chave "Tech" e a ponte "ofertas de tecnologia")
+    # (exceção de propósito: a ponte "ofertas de tecnologia")
     vazam = []
     for html in (dist / "casa").rglob("*.html"):
-        txt = re.sub(r'<nav class="lado-chave".*?</nav>', "", html.read_text(encoding="utf-8"), flags=re.S)
-        txt = re.sub(r'<p class="ponte">.*?</p>', "", txt, flags=re.S)
+        txt = re.sub(r'<p class="ponte">.*?</p>', "", html.read_text(encoding="utf-8"), flags=re.S)
         for href in re.findall(r'href="(/[^"#?]*)"', txt):
             if not href.startswith(("/casa/", "/static/")):
                 vazam.append(f"{html.relative_to(dist)} -> {href}")
     confere(not vazam, "páginas da Casa só levam para a Casa" + (": " + ", ".join(vazam[:5]) if vazam else ""))
-    tech_vazam = [h for h in re.findall(r'href="(/[^"#?]*)"', re.sub(r'<nav class="lado-chave".*?</nav>', "", home, flags=re.S))
+    tech_vazam = [h for h in re.findall(r'href="(/[^"#?]*)"', home)
                   if h.startswith("/casa")]
-    confere(not tech_vazam, "início Tech não manda para a Casa (só pela chave)")
+    confere(not tech_vazam, "início Tech não manda para a Casa")
 
 # todo link interno aponta para algo que existe
 quebrados = []

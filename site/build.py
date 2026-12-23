@@ -53,8 +53,8 @@ def preco_html(valor):
 
 # ---------- os dois lados do site ----------
 # Tech = matheusqec.com.br (canal principal) e Casa = matheusqec.com.br/casa (canal Casa). Cada lado tem início, ofertas,
-# busca e abas próprios, e todo link interno de uma página aponta para o mesmo lado: quem entra pela Casa só sai dela
-# pela chave Tech | Casa do topo.
+# busca e abas próprios, e todo link interno de uma página aponta para o mesmo lado. Não há botão para
+# trocar de lado (pedido do Matheus em 23/12/2026): cada canal divulga o endereço do seu lado.
 
 def raiz(lado):
     return "/casa/" if lado == "casa" else "/"
@@ -128,9 +128,6 @@ def pagina(titulo, corpo, dados, descricao="", caminho="/", ativo="", lado="tech
     cats = "".join(
         f'<a href="{url_cat(c)}" class="{"ativo" if c["id"] == ativo else ""}">{c["icone"]} {e(c["nome"])}</a>'
         for c in cats_do_lado(dados, lado))
-    aqui = ' aria-current="page"'
-    chave = ('<nav class="lado-chave" aria-label="Escolher a vitrine">'
-             f'<a href="/"{"" if casa else aqui}>📱 Tech</a><a href="/casa/"{aqui if casa else ""}>🏠 Casa</a></nav>')
     dica = "Buscar ar-condicionado, air fryer, robô…" if casa else "Buscar celular, TV, notebook…"
     precos = ler_json(ARQ_PRECOS)
     datas = sorted(p.get("atualizado", "") for p in precos.values() if p.get("atualizado"))
@@ -159,7 +156,6 @@ try {{ var t = localStorage.getItem('tema'); if (t === 'claro' || t === 'escuro'
 <header class="topo">
   <div class="envolve topo-linha">
     <a class="marca" href="{r}"><img src="/static/avatar.webp" alt="" width="44" height="44"><b>Qual Eu <span>Compro?</span></b></a>
-    {chave}
     <form class="busca" action="{r}busca/" role="search"><input name="q" type="search" placeholder="{dica}" aria-label="Buscar">
     <button aria-label="Buscar">{ICONE_BUSCA}</button></form>
     <div class="temas" role="group" aria-label="Tema">
@@ -247,24 +243,6 @@ def secao(titulo, pids, dados, precos, link=None, sid="", extra=""):
             f'{grade(pids, dados, precos)}</section>')
 
 
-def secao_videos(pids, dados, precos):
-    """Lado Casa: os produtos de cada vídeo do canal, com uma abinha por vídeo (o mais novo primeiro).
-    Vídeo novo = o último cadastrado em dados["videos"] com "lado": "casa"."""
-    vids = [(k, v) for k, v in dados.get("videos", {}).items() if v.get("lado") == "casa"][::-1]
-    usados = [(k, v) for k, v in vids if any(k in lista_videos(dados["produtos"][p]) for p in pids)]
-    if not usados:
-        return ""
-    dentro = [p for p in pids if any(k in lista_videos(dados["produtos"][p]) for k, _ in usados)]
-    abas = ('<div class="abas" data-abas="videos">' + "".join(
-        f'<button class="{"ativo" if i == 0 else ""}" data-video="{e(k)}" data-titulo="{e(v["titulo"])}" data-url="{e(v.get("url"))}">'
-        f'{e(v.get("aba") or v["titulo"])}</button>' for i, (k, v) in enumerate(usados)) + "</div>")
-    k0, v0 = usados[0]
-    info = (f'<p class="video-atual" data-video-atual="videos"><b>{e(v0["titulo"])}</b>'
-            f'<a href="{e(v0.get("url") or "#")}" target="_blank" rel="noopener"{"" if v0.get("url") else " hidden"}>Ver o vídeo →</a></p>')
-    return (f'<section class="secao" data-secao="videos"><div class="secao-topo"><h2>🎬 Dos vídeos do canal</h2>{abas}</div>'
-            f'{info}{grade(dentro, dados, precos)}</section>')
-
-
 def gerar_home(dados, precos, lado="tech"):
     todos = do_lado(list(dados["produtos"]), dados, lado)
     cats = cats_do_lado(dados, lado)
@@ -279,8 +257,6 @@ def gerar_home(dados, precos, lado="tech"):
             + "</div>")
     canal = [p for p in escolhidos(todos, dados, precos, len(todos)) if dados["produtos"][p].get("videos")]
     corpo = carrossel(dados, precos, lado)
-    if lado == "casa":  # quem vem de um vídeo do Casa acha logo o produto que acabou de ver
-        corpo += secao_videos(canal, dados, precos)
     corpo += secao("🔥 Destaques", destaques, dados, precos, sid="destaques", extra=abas)
     if lado != "casa":
         corpo += secao("⭐ Recomendados no canal", canal, dados, precos, sid="canal")
