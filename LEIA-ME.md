@@ -41,17 +41,16 @@ Produtos entram no catálogo só se o anúncio tiver **50+ vendas** (ou for loja
 O Claude adiciona em `dados/produtos.json` os produtos do vídeo (`afiliado` = link meli.la, `videos` = id do vídeo)
 e o vídeo em `videos`. Produtos com vídeo ganham a ⭐ "Recomendação do canal".
 
-## Dois lados: Tech e Casa
-
-- **Tech** = `matheusqec.com.br` (canal principal: celular, TV, notebook…). **Casa** = `matheusqec.com.br/casa`
-  (canal Matheus Qual Eu Compro? Casa: ar, climatizador, robô, air fryer, câmera, casa inteligente).
-- O lado de cada produto vem da categoria: em `categorias`, `"lado": "casa"` (Ar e clima, Limpeza, Cozinha, Segurança,
-  Casa inteligente). As páginas da Casa ficam em `/casa/<categoria>/`, `/casa/ofertas/` e `/casa/busca/`.
-- Todo link interno de uma página aponta para o mesmo lado; só a chave **Tech | Casa** do topo troca de lado. O site
-  não "lembra" o lado: quem clica no link do canal principal sempre cai no Tech, e quem clica no do Casa cai na Casa.
-- Vídeo do Casa: em `videos`, `"lado": "casa"` + `"aba"` (nome curto da abinha). A seção "🎬 Dos vídeos do canal" da
-  Casa abre no último vídeo cadastrado. Na descrição dos vídeos do Casa o link do site é `https://matheusqec.com.br/casa`.
-- Atalhos (`matheusqec.com.br/elgin12`) funcionam igual nos dois lados e vão direto pro Mercado Livre.
+## Três lados: Tech, Casa e Apple
+- **Tech** = `matheusqec.com.br`. **Casa** = `matheusqec.com.br/casa`. **Apple** = `matheusqec.com.br/apple`. Cada canal
+  divulga o seu endereço; não existe botão para trocar de lado.
+- O lado do produto vem da categoria (`"lado"` em `categorias`). Produto do Tech que também aparece na Apple leva
+  `"apple": "<id da categoria Apple>"` e `"nome_apple"`.
+- Só na Apple: `preco_apple` = preço oficial na loja da Apple (**digitado à mão, o robô não atualiza**; conferir quando a
+  Apple mudar a tabela) e `ordem_apple` = ordem na lista. A categoria do iPad é `ipads` porque `/ipad` é link curto.
+- **Banners**: `site/banners.json`. Todo dia o site mostra os 4 primeiros em queda. Produto novo na lista: rodar
+  `python site/recortes.py` (tira o fundo da foto). Ícones das categorias: `site/icones.py`.
+- Vídeo do Casa: em `videos`, `"lado": "casa"` + `"aba"`. Na descrição dos vídeos do Casa o link é `https://matheusqec.com.br/casa`.
 
 ## Configuração (uma vez só)
 
