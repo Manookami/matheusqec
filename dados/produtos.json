@@ -6586,7 +6586,8 @@
    "videos": [],
    "busca": "robo aspirador de po s40 inteligente xiaomi vacuum s40",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "atalho": "s40"
   },
   "robo-aspirador-mi-robot-vacuum-s40c": {
    "nome": "Robô Aspirador Xiaomi S40C Inteligente Branco Bivolt",
@@ -7905,7 +7906,8 @@
    "afiliado": "https://meli.la/2aEe2XM",
    "ml": "https://www.mercadolivre.com.br/p/MLB19693785",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_764008-MLA99513800470_112025-F.jpg",
-   "busca": "camera de seguranca wi fi tapo c320ws tp link 2k externa ip6"
+   "busca": "camera de seguranca wi fi tapo c320ws tp link 2k externa ip6",
+   "atalho": "c320"
   },
   "camera-de-seguranca-wi-fi-externa-tp-link-tapo-c510w": {
    "nome": "Câmera de Segurança Wi-Fi Externa TP-Link Tapo C510W",
@@ -8606,6 +8608,182 @@
    "videos": [
     "casa-ventilador-de-teto"
    ]
+  },
+  "climatizador-britania-bcl08a": {
+   "nome": "Climatizador Britânia BCL08A 8 L 4 em 1",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/2FuT6b2",
+   "ml": "https://www.mercadolivre.com.br/p/MLB66124518",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_937108-MLA107254892204_032026-F.jpg",
+   "busca": "climatizador britania bcl08a",
+   "vendidos": 1000,
+   "nota": 4.6,
+   "atalho": "bcl08"
+  },
+  "climatizador-wap-clima-control-digital": {
+   "nome": "Climatizador WAP Clima Control Digital 8,5 L 100 W",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/2bfa2X7",
+   "ml": "https://www.mercadolivre.com.br/p/MLB43402012",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_727030-MLA99925692399_112025-F.jpg",
+   "busca": "climatizador wap clima control digital",
+   "vendidos": 5000,
+   "nota": 4.6,
+   "atalho": "wapclima"
+  },
+  "climatizador-ventisol-clin60-pro": {
+   "nome": "Climatizador Ventisol CLIN 60 PRO 60 L",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/2kdxucA",
+   "ml": "https://www.mercadolivre.com.br/p/MLB20676110",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_667544-MLA95956584704_102025-F.jpg",
+   "busca": "climatizador ventisol clin 60 pro",
+   "vendidos": 5000,
+   "nota": 4.6,
+   "atalho": "clin60"
+  },
+  "climatizador-britania-bcl70": {
+   "nome": "Climatizador Britânia BCL70 70 L 4 em 1",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/2mA4H8P",
+   "ml": "https://www.mercadolivre.com.br/p/MLB41268469",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_997965-MLA99985120117_112025-F.jpg",
+   "busca": "climatizador britania bcl70",
+   "vendidos": 5000,
+   "nota": 4.8,
+   "atalho": "bcl70"
+  },
+  "camera-mercusys-mc510": {
+   "nome": "Câmera Mercusys MC510 Externa Wi-Fi 2K 3MP",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/2pRxiXs",
+   "ml": "https://www.mercadolivre.com.br/p/MLB64083531",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_840426-MLA104261970721_012026-F.jpg",
+   "busca": "camera mercusys mc510",
+   "vendidos": 10000,
+   "nota": 4.8,
+   "atalho": "mc510"
+  },
+  "robo-aspirador-xiaomi-s40-pro": {
+   "nome": "Robô Aspirador Xiaomi S40 Pro Branco Bivolt",
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/133kooY",
+   "ml": "https://www.mercadolivre.com.br/p/MLB75682229",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_875963-MLA120004681061_102026-F.jpg",
+   "busca": "robo aspirador xiaomi s40 pro",
+   "vendidos": 1000,
+   "nota": 4.8,
+   "atalho": "s40pro"
+  },
+  "ar-condicionado-hisense-hi-efficiency-9000": {
+   "nome": "Ar-Condicionado Hisense Hi-Efficiency 9.000 BTUs Frio 220 V",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/1aE75Wa",
+   "ml": "https://www.mercadolivre.com.br/p/MLB75981059",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_921271-MLA115322050675_072026-F.jpg",
+   "busca": "ar condicionado hisense hi-efficiency 9000",
+   "vendidos": 1000,
+   "nota": 4.8,
+   "atalho": "hisense9"
+  },
+  "ar-condicionado-tcl-breezein-ai-9000": {
+   "nome": "Ar-Condicionado TCL BreezeIN AI Inverter 9.000 BTUs Frio 220 V",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/2CG62Rf",
+   "ml": "https://www.mercadolivre.com.br/p/MLB75342806",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_951526-MLA114374608155_072026-F.jpg",
+   "busca": "ar condicionado tcl breezein 9000",
+   "vendidos": 5000,
+   "nota": 4.9,
+   "atalho": "tcl9"
+  },
+  "ar-condicionado-portatil-haier-10000": {
+   "nome": "Ar-Condicionado Portátil Haier 10.000 BTUs Frio R32",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/1N5h3Ni",
+   "ml": "https://www.mercadolivre.com.br/p/MLB77830356",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_617452-MLA115096300220_082026-F.jpg",
+   "busca": "ar condicionado portatil haier 10000",
+   "vendidos": 100,
+   "nota": 4.9,
+   "atalho": "haier10"
+  },
+  "ar-condicionado-portatil-kabum-smart-700-12000": {
+   "nome": "Ar-Condicionado Portátil KaBuM! Smart 700 12.000 BTUs Quente e Frio",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/1PhfS97",
+   "ml": "https://www.mercadolivre.com.br/p/MLB80139594",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_935417-MLA118567824939_102026-F.jpg",
+   "busca": "ar condicionado portatil kabum smart 700",
+   "vendidos": 1000,
+   "nota": 4.6,
+   "atalho": "kabum700"
+  },
+  "ar-condicionado-portatil-gree-aovia-12000": {
+   "nome": "Ar-Condicionado Portátil Gree Aovia 12.000 BTUs Frio R32",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/2T3sgUv",
+   "ml": "https://www.mercadolivre.com.br/p/MLB19972672",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_699509-MLA99502085762_112025-F.jpg",
+   "busca": "ar condicionado portatil gree aovia 12000",
+   "vendidos": 1000,
+   "nota": 4.7,
+   "atalho": "aovia"
+  },
+  "camera-mercusys-mc210": {
+   "nome": "Câmera Mercusys MC210 Wi-Fi 2K 3MP 360°",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/2rDsqcj",
+   "ml": "https://www.mercadolivre.com.br/p/MLB65352564",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_949687-MLA107423093255_022026-F.jpg",
+   "busca": "camera mercusys mc210",
+   "vendidos": 10000,
+   "nota": 4.9,
+   "atalho": "mc210"
+  },
+  "camera-intelbras-im4-c": {
+   "nome": "Câmera Intelbras iM4 C Wi-Fi Full HD 360°",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/2hPjj3u",
+   "ml": "https://www.mercadolivre.com.br/p/MLB22569962",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_990761-MLA99963806517_112025-F.jpg",
+   "busca": "camera intelbras im4 c",
+   "vendidos": 100000,
+   "nota": 4.9,
+   "atalho": "im4"
+  },
+  "camera-tp-link-tapo-c216": {
+   "nome": "Câmera TP-Link Tapo C216 Wi-Fi Interna e Externa",
+   "categoria": "seguranca",
+   "afiliado": "https://meli.la/1EPDaSf",
+   "ml": "https://www.mercadolivre.com.br/p/MLB56102173",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_640597-MLA92434312427_092025-F.jpg",
+   "busca": "camera tapo c216",
+   "vendidos": 1000,
+   "nota": 4.9,
+   "atalho": "c216"
+  },
+  "robo-aspirador-vonko-s6": {
+   "nome": "Robô Aspirador VONKO S6 Wi-Fi Varre, Aspira e Passa Pano",
+   "categoria": "limpeza",
+   "afiliado": "https://meli.la/2AGFoe7",
+   "ml": "https://www.mercadolivre.com.br/p/MLB80718703",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_811094-MLA118201915410_102026-F.jpg",
+   "busca": "robo aspirador vonko s6",
+   "vendidos": 500,
+   "nota": 4.8,
+   "atalho": "vonkos6"
+  },
+  "ar-condicionado-tcl-breezein-ai-12000": {
+   "nome": "Ar-Condicionado TCL BreezeIN AI Inverter 12.000 BTUs Quente e Frio 220 V",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/14Xq2XM",
+   "ml": "https://www.mercadolivre.com.br/p/MLB80270799",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_768100-MLA117261378710_102026-F.jpg",
+   "busca": "ar condicionado tcl breezein 12000",
+   "vendidos": 100,
+   "nota": 4.8,
+   "atalho": "tcl12"
   }
  },
  "paginas": [

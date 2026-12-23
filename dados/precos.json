@@ -118460,5 +118460,197 @@
   "preco_original": null,
   "fonte": "pagina",
   "atualizado": "2026-12-22T12:47:23"
+ },
+ "climatizador-britania-bcl08a": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 419.47
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-12-23T09:31:57"
+ },
+ "climatizador-wap-clima-control-digital": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 504
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-12-23T09:31:57"
+ },
+ "climatizador-ventisol-clin60-pro": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 864
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-12-23T09:31:57"
+ },
+ "climatizador-britania-bcl70": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 1301.91
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-12-23T09:31:57"
+ },
+ "camera-mercusys-mc510": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 143.92
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-12-23T09:31:57"
+ },
+ "robo-aspirador-xiaomi-s40-pro": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 1757.5
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-12-23T09:31:57"
+ },
+ "ar-condicionado-hisense-hi-efficiency-9000": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 1999
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-12-23T09:31:57"
+ },
+ "ar-condicionado-tcl-breezein-ai-9000": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 2099
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-12-23T09:31:57"
+ },
+ "ar-condicionado-portatil-haier-10000": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 2019
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-12-23T09:31:57"
+ },
+ "ar-condicionado-portatil-kabum-smart-700-12000": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 2309
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-12-23T09:31:57"
+ },
+ "ar-condicionado-portatil-gree-aovia-12000": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 3039.9
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-12-23T09:31:57"
+ },
+ "camera-mercusys-mc210": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 112.12
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-12-23T09:31:57"
+ },
+ "camera-intelbras-im4-c": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 220.91
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-12-23T09:31:57"
+ },
+ "camera-tp-link-tapo-c216": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 333
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-12-23T09:31:57"
+ },
+ "robo-aspirador-vonko-s6": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 489.3
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-12-23T09:31:57"
+ },
+ "ar-condicionado-tcl-breezein-ai-12000": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 2297.91
+   }
+  ],
+  "disponivel": true,
+  "preco_original": null,
+  "fonte": "pagina",
+  "atualizado": "2026-12-23T09:31:57"
  }
 }
