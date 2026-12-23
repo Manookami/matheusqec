@@ -1,15 +1,19 @@
 """Tira o fundo branco da foto dos produtos de site/banners.json, para o produto ficar solto no banner.
 
-Uso (só no PC do Matheus, precisa do Pillow): python site/recortes.py          -> faz só os que faltam
+Uso (só no PC do Matheus, precisa de Pillow e scipy): python site/recortes.py          -> faz só os que faltam
+     python site/recortes.py --todos  -> refaz todos
+Depois de recortar, olhe o resultado no fundo claro E no escuro; se ficou ruim, acrescente em AJUSTES.
 Os recortes ficam em site/static/recortes/ e vão para o GitHub; o site em si não precisa do Pillow."""
 import io
 import json
 import sys
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image
+from scipy import ndimage
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "robo"))
@@ -30,21 +34,44 @@ def baixa(url):
     raise SystemExit(f"não consegui baixar a foto {url}")
 
 
-def recorta(dados):
+# Ajuste por produto, quando o padrão não serve. limiar: a partir de que tom de branco é fundo (mais alto = produto
+# branco; mais baixo = tira a sombra embaixo de produto escuro). furos: quantos vãos brancos fechados abrir (pulseira, alça).
+AJUSTES = {
+    "apple-airpods-pro-3": {"limiar": 252, "alisa": 9},
+    "apple-ipad-a16-11-128-gb": {"limiar": 248},
+    "apple-watch-se-3-40-mm-gps": {"furos": 1, "limiar": 225},
+    "caixa-de-som-inteligente-amazon-echo-dot-max": {"limiar": 150},
+    "climatizador-philco-pcl10qf": {"furos": 1},
+}
+
+
+def recorta(dados, limiar=243, furos=0, alisa=5):
     im = Image.open(io.BytesIO(dados)).convert("RGB")
-    im.thumbnail((640, 640))
-    claro = Image.fromarray(((np.asarray(im).min(axis=2) >= 243) * 255).astype("uint8"))
-    tela = Image.new("L", (im.width + 2, im.height + 2), 255)  # moldura branca: o fundo é o branco ligado à borda
-    tela.paste(claro, (1, 1))
-    ImageDraw.floodfill(tela, (0, 0), 128)
-    fundo = np.asarray(tela)[1:-1, 1:-1] == 128
-    solido = Image.fromarray((~fundo * 255).astype("uint8")).copy()
-    if solido.getpixel((im.width // 2, im.height // 2)) == 255:
-        ImageDraw.floodfill(solido, (im.width // 2, im.height // 2), 200)  # só a peça do centro: tira selinhos soltos
-        solido = Image.fromarray(((np.asarray(solido) == 200) * 255).astype("uint8"))
-    alfa = solido.filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(.8))
-    im.putalpha(alfa)
-    im = im.crop(alfa.getbbox())
+    im.thumbnail((1200, 1200))
+    rgb = np.pad(np.asarray(im).astype(float), ((4, 4), (4, 4), (0, 0)), constant_values=255)
+    menor = rgb.min(axis=2)
+    partes, _ = ndimage.label(menor >= limiar)
+    fundo = partes == partes[0, 0]  # o fundo é o branco ligado à borda
+    if furos:  # vão fechado: os maiores pedaços bem brancos que não encostam na borda
+        vaos, n = ndimage.label(menor >= 250)
+        areas = ndimage.sum_labels(menor >= 250, vaos, range(1, n + 1))
+        areas[vaos[0, 0] - 1] = 0  # o de fora não conta
+        for k in np.argsort(areas)[-furos:] + 1:
+            fundo |= ndimage.binary_dilation(vaos == k, iterations=2) & (menor >= 225)
+    solido = ndimage.median_filter((~fundo).astype("uint8"), alisa) > 0  # tira o serrilhado da borda
+    pecas, n = ndimage.label(solido)
+    centro = pecas[pecas.shape[0] // 2, pecas.shape[1] // 2]
+    if centro:  # só a peça do centro: tira selinhos soltos
+        solido = pecas == centro
+    else:
+        areas = ndimage.sum_labels(solido, pecas, range(1, n + 1))
+        solido = np.isin(pecas, [k for k, a in enumerate(areas, 1) if a > areas.max() * .02])
+    alfa = ndimage.gaussian_filter(ndimage.binary_erosion(solido, iterations=2).astype(float), .9)
+    a = np.clip(alfa, .35, 1)[..., None]
+    borda = ((alfa > 0) & (alfa < .98))[..., None]  # tira o branco misturado na borda (aparecia no fundo escuro)
+    rgb = np.where(borda, np.clip((rgb - 255 * (1 - a)) / a, 0, 255), rgb)
+    im = Image.fromarray(np.dstack([rgb, alfa * 255]).round().astype("uint8"), "RGBA")
+    im = im.crop(im.getchannel("A").getbbox())
     im.thumbnail((720, ALTURA), Image.LANCZOS)
     return im
 
@@ -53,11 +80,14 @@ if __name__ == "__main__":
     PASTA.mkdir(exist_ok=True)
     produtos = ler_json(ARQ_PRODUTOS)["produtos"]
     lista = json.loads((AQUI / "banners.json").read_text(encoding="utf-8"))
-    for lado in ("tech", "casa", "apple"):
-        for pid, *_ in lista[lado]:
-            arq = PASTA / f"{pid}.webp"
-            if arq.exists():
-                continue
-            im = recorta(baixa(produtos[pid]["imagem"]))
-            im.save(arq, quality=86, method=6)
-            print(pid, im.size, arq.stat().st_size // 1024, "KB")
+    faltam = [pid for lado in ("tech", "casa", "apple") for pid, *_ in lista[lado]
+              if "--todos" in sys.argv or not (PASTA / f"{pid}.webp").exists()]
+
+    def faz(pid):
+        arq = PASTA / f"{pid}.webp"
+        im = recorta(baixa(produtos[pid]["imagem"]), **AJUSTES.get(pid, {}))
+        im.save(arq, quality=86, method=6)
+        print(pid, im.size, arq.stat().st_size // 1024, "KB", flush=True)
+
+    with ThreadPoolExecutor(4) as fila:
+        list(fila.map(faz, faltam))
