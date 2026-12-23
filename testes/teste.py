@@ -20,6 +20,7 @@ os.environ["PYTHONIOENCODING"] = "utf-8"
 (TMP / "dados").mkdir()
 sys.path.insert(0, str(RAIZ / "robo"))
 sys.path.insert(0, str(RAIZ / "bot_whatsapp"))
+sys.path.insert(0, str(RAIZ / "site"))
 
 import comum  # noqa: E402
 import bot  # noqa: E402
@@ -203,15 +204,15 @@ confere(desconto_de(confirmado) == 38, "caiu 38% e ficou assim 2 dias seguidos -
 comum.gravar_json(comum.ARQ_PRECOS, {"poco-x8-pro": caiu_mesmo, "galaxy-a57": dict(serie((30, 0, 1899)), preco_original=3799)})
 subprocess.run([sys.executable, str(RAIZ / "site" / "build.py")], capture_output=True)
 home = (dist / "index.html").read_text(encoding="utf-8")
-fitas = re.findall(r'<span class="fita">([^<]*)</span>', home)
-confere(fitas and set(fitas) == {"17% OFF"}, f"site: só o produto que caiu de verdade ganha fitinha ({fitas[:3]})")
-confere("50% OFF" not in home, "o '50% OFF' do anúncio do ML não aparece no site")
+fitas = re.findall(r'<em class="off">([^<]*)</em>', home)
+confere(fitas and set(fitas) == {"-17%"}, f"site: só o produto que caiu de verdade ganha a % de desconto ({fitas[:3]})")
+confere("-50%" not in home, "o '50% OFF' do anúncio do ML não aparece no site")
 busca = (dist / "busca" / "index.html").read_text(encoding="utf-8")
 confere(busca.count('class="card"') == len(produtos["produtos"]), f"página de busca tem todos os {len(produtos['produtos'])} produtos")
 confere(home.count('class="card"') < len(produtos["produtos"]), "página inicial mostra só uma vitrine de cada categoria")
-confere(all((dist / ("casa/" if c.get("lado") == "casa" else "") / c["id"] / "index.html").exists()
-             for c in produtos["categorias"]), "uma página por categoria (as do Casa em /casa/)")
-confere('class="carrossel"' in home and home.count('class="slide ') >= 2, "página inicial tem carrossel com vários banners")
+confere(all((dist / {"casa": "casa/", "apple": "apple/"}.get(c.get("lado"), "") / c["id"] / "index.html").exists()
+             for c in produtos["categorias"]), "uma página por categoria (as do Casa em /casa/ e as da Apple em /apple/)")
+confere('class="car"' in home and home.count('class="slide"') >= 2, "página inicial tem carrossel com vários banners")
 confere(produtos["site"]["descricao"] in home, "banner principal mostra a descrição do canal")
 cat = (dist / "celulares" / "index.html").read_text(encoding="utf-8")
 confere('name="faixa"' in cat and 'data-ordem="menor"' in cat, "categoria tem filtro de preço e ordenação")
@@ -225,8 +226,8 @@ if "casa" in lado_cat.values():
             "início Tech só mostra produto de tecnologia (nada de casa)")
     confere(cats_card(casa_home) and all(lado_cat.get(c) == "casa" for c in cats_card(casa_home)),
             "início Casa só mostra produto de casa (nada de celular)")
-    confere("lado-chave" not in casa_home + home and 'data-secao="videos"' not in casa_home,
-            "sem botão de trocar de lado no topo e sem 'Dos vídeos do canal' na Casa")
+    confere("lado-chave" not in casa_home + home and "Recomendados no canal" not in casa_home,
+            "sem botão de trocar de lado no topo e sem seção de vídeos na Casa")
     # quem está na Casa não cai no Tech sem querer: todo link interno de página da Casa fica na Casa
     # (exceção de propósito: a ponte "ofertas de tecnologia")
     vazam = []
@@ -237,8 +238,22 @@ if "casa" in lado_cat.values():
                 vazam.append(f"{html.relative_to(dist)} -> {href}")
     confere(not vazam, "páginas da Casa só levam para a Casa" + (": " + ", ".join(vazam[:5]) if vazam else ""))
     tech_vazam = [h for h in re.findall(r'href="(/[^"#?]*)"', home)
-                  if h.startswith("/casa")]
-    confere(not tech_vazam, "início Tech não manda para a Casa")
+                  if h.startswith(("/casa", "/apple"))]
+    confere(not tech_vazam, "início Tech não manda para a Casa nem para a Apple")
+
+# ---- visual novo: busca da lupa, banners e sem emoji ----
+itens = json.loads((dist / "static" / "busca.json").read_text(encoding="utf-8"))
+confere(len(itens) == len(produtos["produtos"]) and all(len(i) == 6 and i[3].startswith("https://") for i in itens),
+        "busca da lupa tem todos os produtos, cada um com link")
+confere("/static/busca.json?v=" in home and 'busca.json?v="' not in home, "página aponta para a lista da busca com versão")
+topo = home.split("<main")[0] + "".join(re.findall(r"<h[12][^>]*>.*?</h[12]>", home))
+confere(not re.search("[\U0001F300-\U0001FAFF\u2600-\u27BF\u2B50\u231A]", topo), "topo e títulos sem emoji (ícones em SVG)")
+import icones  # noqa: E402
+confere(all(c["id"] in icones.IC for c in produtos["categorias"]), "toda categoria tem o seu ícone")
+banners = json.loads((RAIZ / "site" / "banners.json").read_text(encoding="utf-8"))
+sem = [x[0] for l in ("tech", "casa", "apple") for x in banners[l]
+       if x[0] not in produtos["produtos"] or not (RAIZ / "site" / "static" / "recortes" / f"{x[0]}.webp").exists()]
+confere(not sem, "todo banner tem produto no catálogo e foto recortada" + (f": {sem}" if sem else ""))
 
 # todo link interno aponta para algo que existe
 quebrados = []

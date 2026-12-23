@@ -2,173 +2,191 @@
 (function () {
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var raiz = document.documentElement, escuroNoAparelho = matchMedia('(prefers-color-scheme: dark)');
+  var calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- tema: claro / sistema / escuro ---------- */
-  var raiz = document.documentElement;
+  /* ---------- tema: segue o aparelho, a não ser que a pessoa escolha ---------- */
   function lerTema() { try { return localStorage.getItem('tema') || 'sistema'; } catch (e) { return 'sistema'; } }
-  function aplicaTema(t) {
-    if (t === 'claro') raiz.dataset.theme = 'light';
-    else if (t === 'escuro') raiz.dataset.theme = 'dark';
-    else delete raiz.dataset.theme;
-    $$('.temas button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.tema === t); });
+  function aplicaTema() {
+    var t = lerTema(), claro = t === 'claro' || (t === 'sistema' && !escuroNoAparelho.matches);
+    raiz.classList.toggle('claro', claro);
+    $$('[data-tema]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.tema === t); });
+    $$('[data-vira-tema] svg').forEach(function (s, i) { s.toggleAttribute('hidden', (i === 0) !== claro); });
   }
-  $$('.temas button').forEach(function (b) {
-    b.addEventListener('click', function () {
-      try { localStorage.setItem('tema', b.dataset.tema); } catch (e) {}
-      aplicaTema(b.dataset.tema);
-    });
-  });
-  aplicaTema(lerTema());
+  function guardaTema(t) { try { localStorage.setItem('tema', t); } catch (e) {} aplicaTema(); }
+  $$('[data-tema]').forEach(function (b) { b.addEventListener('click', function () { guardaTema(b.dataset.tema); }); });
+  $$('[data-vira-tema]').forEach(function (b) { b.addEventListener('click', function () { guardaTema(raiz.classList.contains('claro') ? 'escuro' : 'claro'); }); });
+  escuroNoAparelho.addEventListener('change', aplicaTema);
+  aplicaTema();
 
-  /* ---------- abas do topo: setas quando não cabem, arrastar com o mouse, aba atual sempre visível ---------- */
-  var abas = $('.cats');
-  if (abas) {
-    var esq = $('.cats-seta.esq'), dir = $('.cats-seta.dir');
-    var confere = function () {
-      var max = abas.scrollWidth - abas.clientWidth;
-      esq.hidden = abas.scrollLeft <= 4;
-      dir.hidden = abas.scrollLeft >= max - 4;
-      abas.parentNode.classList.toggle('mais-esq', !esq.hidden);
-      abas.parentNode.classList.toggle('mais-dir', !dir.hidden);
-    };
-    esq.addEventListener('click', function () { abas.scrollBy({ left: -abas.clientWidth * 0.7, behavior: 'smooth' }); });
-    dir.addEventListener('click', function () { abas.scrollBy({ left: abas.clientWidth * 0.7, behavior: 'smooth' }); });
-    abas.addEventListener('scroll', confere, { passive: true });
-    window.addEventListener('resize', confere);
-    var ativa = $('a.ativo', abas);
-    if (ativa) abas.scrollLeft = ativa.offsetLeft - (abas.clientWidth - ativa.offsetWidth) / 2;
-    // arrastar com o mouse (no dedo o navegador já desliza sozinho)
-    var arrasto = null, moveu = false;
-    abas.addEventListener('mousedown', function (e) { arrasto = { x: e.pageX, s: abas.scrollLeft }; moveu = false; });
-    window.addEventListener('mousemove', function (e) {
-      if (!arrasto) return;
-      var d = e.pageX - arrasto.x;
-      if (Math.abs(d) > 5) { moveu = true; abas.scrollLeft = arrasto.s - d; }
+  function jaViu(k) { try { var v = sessionStorage.getItem(k); sessionStorage.setItem(k, 1); return v; } catch (e) { return false; } }
+
+  /* ---------- fileiras que andam para o lado (categorias e produtos): setas só quando tem mais ---------- */
+  $$('[data-anda]').forEach(function (caixa) {
+    var f = $('[data-fila]', caixa);
+    function confere() {
+      var max = f.scrollWidth - f.clientWidth;
+      caixa.classList.toggle('mais-esq', f.scrollLeft > 6);
+      caixa.classList.toggle('mais-dir', f.scrollLeft < max - 6);
+    }
+    $$('.vai', caixa).forEach(function (b) {
+      b.addEventListener('click', function () { f.scrollBy({ left: (b.classList.contains('dir') ? 1 : -1) * f.clientWidth * .8, behavior: calmo ? 'auto' : 'smooth' }); });
     });
-    window.addEventListener('mouseup', function () { arrasto = null; });
-    abas.addEventListener('click', function (e) { if (moveu) { e.preventDefault(); moveu = false; } }, true);
+    var ativa = f.classList.contains('cats') && $('.on', f);
+    if (ativa) f.scrollLeft = ativa.offsetLeft - (f.clientWidth - ativa.offsetWidth) / 2;
+    f.addEventListener('scroll', confere, { passive: true });
+    addEventListener('resize', confere);
     confere();
+    // só nas categorias: a fileira dá uma puxadinha ao abrir, mostrando que continua
+    if (f.classList.contains('cats') && caixa.classList.contains('mais-dir') && f.scrollLeft < 6 && !calmo && !jaViu('dica')) {
+      f.classList.add('dica');
+      ['touchstart', 'pointerdown', 'scroll'].forEach(function (ev) { f.addEventListener(ev, function () { f.classList.remove('dica'); }, { once: true, passive: true }); });
+    }
+    if (document.fonts) document.fonts.ready.then(confere);
+  });
+
+  /* ---------- ícones: cada um tem a sua animação ao passar o mouse ou tocar ---------- */
+  $$('[data-i]').forEach(function (a) {
+    function anda() { a.classList.remove('anda'); void a.offsetWidth; a.classList.add('anda'); }
+    a.addEventListener('pointerenter', anda);
+    a.addEventListener('pointerdown', anda);
+  });
+
+  /* ---------- banners ---------- */
+  var car = $('.car');
+  if (car) {
+    var slides = $$('.slide', car), pts = $$('.pts button', car), n = slides.length, atual = 0, relogio, TEMPO = 5000;
+    var mostra = function (i) {
+      atual = (i + n) % n;
+      slides.forEach(function (s, k) {
+        var d = (k - atual + n) % n; if (d > n / 2) d -= n;
+        s.style.setProperty('--d', d); s.dataset.d = d; s.inert = d !== 0 && innerWidth < 900;
+      });
+      pts.forEach(function (p, k) { p.classList.toggle('on', k === atual); });
+      agenda();
+    };
+    var agenda = function () { clearTimeout(relogio); if (!calmo && !car.classList.contains('pausa')) relogio = setTimeout(function () { document.hidden ? agenda() : mostra(atual + 1); }, TEMPO); };
+    car.style.setProperty('--tempo', TEMPO + 'ms');
+    pts.forEach(function (p, k) { p.addEventListener('click', function () { mostra(k); }); });
+    car.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') { car.classList.add('pausa'); clearTimeout(relogio); } });
+    car.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') { car.classList.remove('pausa'); mostra(atual); } });
+    var x0 = null, arrastou = false;
+    car.addEventListener('pointerdown', function (e) { x0 = e.clientX; arrastou = false; });
+    addEventListener('pointerup', function (e) {
+      if (x0 === null) return;
+      var dx = e.clientX - x0; x0 = null;
+      if (Math.abs(dx) > 40) { arrastou = true; mostra(atual + (dx < 0 ? 1 : -1)); }
+    });
+    addEventListener('pointercancel', function () { x0 = null; });
+    car.addEventListener('dragstart', function (e) { e.preventDefault(); });
+    car.addEventListener('click', function (e) {
+      var s = e.target.closest('.slide');
+      if (arrastou) { e.preventDefault(); arrastou = false; } else if (s && s.dataset.d !== '0') { e.preventDefault(); mostra(slides.indexOf(s)); }
+    });
+    mostra(0);
   }
 
-  /* ---------- no celular os filtros começam recolhidos, para os produtos aparecerem logo ---------- */
-  var caixaFiltros = $('details.filtros');
-  if (caixaFiltros && window.matchMedia && matchMedia('(max-width: 900px)').matches) caixaFiltros.open = false;
+  /* ---------- cartões entram conforme a página desce ---------- */
+  if ('IntersectionObserver' in window && !calmo) {
+    var olho = new IntersectionObserver(function (es) {
+      es.filter(function (e) { return e.isIntersecting; }).forEach(function (e, i) { e.target.style.setProperty('--n', i); e.target.classList.add('viu'); olho.unobserve(e.target); });
+    }, { rootMargin: '0px 0px -4% 0px' });
+    $$('.card').forEach(function (c) { c.classList.add('surge'); olho.observe(c); });
+  }
 
-  /* ---------- filtros dos cartões (busca + abas + faixa de preço + só desconto) ---------- */
-  var estado = { busca: '', abas: {}, faixa: '', soDesconto: false };
-  function passa(c, ignorarAba) {
-    if (estado.busca) {
-      // todas as palavras precisam aparecer (em qualquer ordem): "tv 55 samsung"
-      var palavras = estado.busca.split(/\s+/);
-      for (var i = 0; i < palavras.length; i++) if (c.dataset.busca.indexOf(palavras[i]) < 0) return false;
-    } else if ($('[data-busca-pagina]')) return false;  // página de busca vazia: nada até digitar
-    if (!ignorarAba) {
-      // abinhas de uma seção, por categoria (Destaques)
-      var sec = c.closest('[data-secao]'), sel = sec && estado.abas[sec.dataset.secao];
-      if (sel && c.dataset.cat !== sel) return false;
-    }
-    if (estado.faixa) {
-      var p = parseFloat(c.dataset.preco), f = estado.faixa.split('-');
-      if (!(p > +f[0] && p <= +f[1])) return false;
-    }
-    if (estado.soDesconto && !(+c.dataset.desc > 0)) return false;
-    return true;
+  /* ---------- filtros dos cartões: categoria (ofertas), busca, faixa de preço e só desconto ---------- */
+  var limpa = function (x) { return x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim(); };
+  var cartoes = $$('.card'), estado = { cat: '', busca: '', faixa: '', soDesconto: false }, paginaBusca = $('[data-busca-pagina]');
+  function passa(c) {
+    if (estado.cat && c.dataset.cat !== estado.cat) return false;
+    if (paginaBusca && !estado.busca) return false; // página de busca vazia: nada até digitar
+    // todas as palavras precisam aparecer, em qualquer ordem: "tv 55 samsung"
+    if (estado.busca && !estado.busca.split(/\s+/).every(function (w) { return c.dataset.busca.indexOf(w) >= 0; })) return false;
+    if (estado.faixa) { var p = parseFloat(c.dataset.preco), f = estado.faixa.split('-'); if (!(p > +f[0] && p <= +f[1])) return false; }
+    return !estado.soDesconto || +c.dataset.desc > 0;
   }
   function aplica() {
     var vis = 0;
-    $$('.card').forEach(function (c) { var ok = passa(c); c.hidden = !ok; if (ok) vis++; });
-    $$('[data-secao]').forEach(function (s) { s.hidden = !s.querySelector('.card:not([hidden])'); });
-    var v = $('#vazio'); if (v) v.hidden = vis > 0;
-    var n = $('[data-contagem]'); if (n) n.textContent = vis;
+    cartoes.forEach(function (c) { var ok = passa(c); c.hidden = !ok; if (ok) vis++; });
+    $$('[data-secao]').forEach(function (s) { s.hidden = !$('.card:not([hidden])', s); });
+    var v = $('#vazio'), n = $('[data-contagem]');
+    if (v) v.hidden = vis > 0 || (paginaBusca && !estado.busca);
+    if (n) n.textContent = vis;
   }
-
-  // busca: na página inicial o formulário leva para /busca/?q=...; na busca e nas categorias filtra na hora
-  var form = $('.busca'), campo = form && $('input', form);
-  var q = new URLSearchParams(location.search).get('q') || '';
-  var paginaBusca = $('[data-busca-pagina]');
-  var semAcento = function (t) { return t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim(); };
-  $$('.card').forEach(function (c) { c.dataset.busca = semAcento(c.dataset.busca); });
-  function buscaPor(t) {
-    estado.busca = semAcento(t);
-    if (paginaBusca) {
-      var termo = $('[data-termo]'); if (termo) termo.textContent = t ? '“' + t + '”' : 'Buscar';
-      if (history.replaceState) history.replaceState(null, '', t ? '?q=' + encodeURIComponent(t) : location.pathname);
-    }
-    aplica();
-  }
-  if (form && $('.cat-corpo')) {
-    form.addEventListener('submit', function (ev) { ev.preventDefault(); buscaPor(campo.value); });
-    campo.addEventListener('input', function () { buscaPor(campo.value); });
-    if (q) campo.value = q;
-    if (paginaBusca) { buscaPor(q); campo.focus(); }
-  }
-
-  function escolheAba(b) {
-    var caixa = b.parentNode;
-    $$('button', caixa).forEach(function (x) { x.classList.toggle('ativo', x === b); });
-    estado.abas[caixa.dataset.abas] = b.dataset.cat;
-  }
-  $$('.abas button').forEach(function (b) {
-    b.addEventListener('click', function () { escolheAba(b); aplica(); });
+  $$('.chips button').forEach(function (b) {
+    b.addEventListener('click', function () { $$('.chips button').forEach(function (x) { x.classList.toggle('on', x === b); }); estado.cat = b.dataset.cat; aplica(); });
   });
-
-  $$('input[name="faixa"]').forEach(function (r) {
-    r.addEventListener('change', function () { estado.faixa = r.value; aplica(); });
-  });
-  var so = $('[data-so-desconto]');
+  $$('input[name="faixa"]').forEach(function (r) { r.addEventListener('change', function () { estado.faixa = r.value; aplica(); }); });
+  var so = $('[data-so-desconto]'), limpar = $('[data-limpar]'), caixaFiltros = $('details.filtros');
+  if (caixaFiltros && innerWidth < 900) caixaFiltros.open = false; // no celular começam recolhidos
   if (so) so.addEventListener('change', function () { estado.soDesconto = so.checked; aplica(); });
-  var limpar = $('[data-limpar]');
   if (limpar) limpar.addEventListener('click', function () {
-    estado.faixa = ''; estado.soDesconto = false;
-    var r = $('input[name="faixa"][value=""]'); if (r) r.checked = true;
-    if (so) so.checked = false;
-    aplica();
+    estado.faixa = ''; estado.soDesconto = false; so.checked = false;
+    $('input[name="faixa"][value=""]').checked = true; aplica();
+  });
+  var formPg = $('.busca-pg');
+  if (formPg) {
+    var campoPg = $('input', formPg);
+    cartoes.forEach(function (c) { c.dataset.busca = limpa(c.dataset.busca); });
+    var buscaPg = function () {
+      var x = campoPg.value.trim(); estado.busca = limpa(x);
+      $('[data-termo]').textContent = x ? '“' + x + '”' : 'Buscar';
+      history.replaceState(null, '', x ? '?q=' + encodeURIComponent(x) : location.pathname); aplica();
+    };
+    campoPg.value = new URLSearchParams(location.search).get('q') || '';
+    campoPg.addEventListener('input', buscaPg);
+    formPg.addEventListener('submit', function (e) { e.preventDefault(); campoPg.blur(); });
+    buscaPg(); if (!campoPg.value) campoPg.focus();
+  }
+  $$('.ordem button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      $$('.ordem button').forEach(function (x) { x.classList.toggle('ativo', x === b); });
+      var o = b.dataset.ordem, l = cartoes.slice(), pr = function (c, semPreco) { return c.dataset.preco ? +c.dataset.preco : semPreco; };
+      if (o === 'menor') l.sort(function (a, z) { return pr(a, 1e9) - pr(z, 1e9); });
+      if (o === 'maior') l.sort(function (a, z) { return pr(z, 0) - pr(a, 0); });
+      if (o === 'desconto') l.sort(function (a, z) { return z.dataset.desc - a.dataset.desc; });
+      $('.cat-corpo .g').append.apply($('.cat-corpo .g'), l);
+    });
   });
 
-  /* ---------- ordenação (página de categoria) ---------- */
-  var grade = $('.cat-corpo .grade');
-  if (grade) {
-    var original = $$('.card', grade);
-    $$('.ordem button').forEach(function (b) {
-      b.addEventListener('click', function () {
-        $$('.ordem button').forEach(function (x) { x.classList.toggle('ativo', x === b); });
-        var lista = original.slice(), o = b.dataset.ordem;
-        var preco = function (c) { return c.dataset.preco ? +c.dataset.preco : Infinity; };
-        if (o === 'menor') lista.sort(function (a, z) { return preco(a) - preco(z); });
-        if (o === 'maior') lista.sort(function (a, z) { return (+z.dataset.preco || 0) - (+a.dataset.preco || 0); });
-        if (o === 'desconto') lista.sort(function (a, z) { return +z.dataset.desc - +a.dataset.desc; });
-        lista.forEach(function (c) { grade.appendChild(c); });
-      });
-    });
+  /* ---------- menu das 3 barrinhas ---------- */
+  var menu = $('.menu');
+  function fechaMenu() {
+    if (calmo) return menu.close();
+    menu.classList.add('sai');
+    setTimeout(function () { menu.classList.remove('sai'); menu.close(); }, 210);
   }
+  $('[data-menu]').addEventListener('click', function () { menu.showModal(); });
+  menu.addEventListener('click', function (e) { if (e.target === menu || e.target.closest('[data-fecha], nav a')) fechaMenu(); });
+  menu.addEventListener('cancel', function (e) { e.preventDefault(); fechaMenu(); });
 
-  /* ---------- carrossel: passa sozinho a cada 3 s, deslizando para o lado ---------- */
-  var car = $('.carrossel');
-  if (car) {
-    var trilho = $('.trilho', car), pontos = $$('.pontos button', car), slides = $$('.slide', trilho);
-    var atual = 0, timer = null, parado = false;
-    var reduz = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-    function vai(i) {
-      atual = (i + slides.length) % slides.length;
-      trilho.scrollTo({ left: slides[atual].offsetLeft - trilho.offsetLeft, behavior: reduz ? 'auto' : 'smooth' });
-      marca();
-    }
-    function marca() { pontos.forEach(function (p, i) { p.setAttribute('aria-current', i === atual); }); }
-    function liga() { if (!reduz && !timer) timer = setInterval(function () { if (!parado && !document.hidden) vai(atual + 1); }, 3000); }
-    pontos.forEach(function (p, i) { p.addEventListener('click', function () { vai(i); }); });
-    car.addEventListener('mouseenter', function () { parado = true; });
-    car.addEventListener('mouseleave', function () { parado = false; });
-    car.addEventListener('focusin', function () { parado = true; });
-    car.addEventListener('focusout', function () { parado = false; });
-    // arrastar com o dedo: acompanha o slide que ficou visível
-    var fim;
-    trilho.addEventListener('scroll', function () {
-      clearTimeout(fim);
-      fim = setTimeout(function () {
-        var i = Math.round(trilho.scrollLeft / trilho.clientWidth);
-        if (i !== atual) { atual = i; marca(); }
-      }, 120);
-    }, { passive: true });
-    marca(); liga();
+  /* ---------- busca (lupa) ---------- */
+  var lupa = $('.lupa'), campo = $('input', lupa), res = $('.res', lupa);
+  var itens = null; // a lista (busca.json) só é baixada quando a pessoa abre a lupa
+  function carrega() {
+    if (itens) return;
+    itens = [];
+    fetch(lupa.dataset.itens).then(function (r) { return r.json(); }).then(function (l) {
+      var meu = lupa.dataset.lado;
+      itens = l.map(function (p) { return { n: p[0], p: p[1], img: p[2], u: p[3], meu: p[4].split(' ').indexOf(meu) >= 0, b: limpa(p[0] + ' ' + p[5]) }; });
+      itens.sort(function (a, z) { return z.meu - a.meu; }); busca();
+    }).catch(function () { itens = null; });
   }
+  function busca() {
+    var t = limpa(campo.value); res.textContent = '';
+    if (!t || !itens || !itens.length) return;
+    var ps = t.split(/\s+/), achou = itens.filter(function (x) { return ps.every(function (w) { return x.b.indexOf(w) >= 0; }); });
+    achou.slice(0, 12).forEach(function (x, i) {
+      var a = document.createElement('a'), im = new Image(), s = document.createElement('span'), b = document.createElement('b');
+      a.href = x.u; a.target = '_blank'; a.rel = 'sponsored nofollow noopener';
+      a.style.setProperty('--n', i); im.src = x.img; im.alt = ''; s.textContent = x.n; b.textContent = x.p; a.append(im, s, b); res.append(a);
+    });
+    if (achou.length > 12) { var m = document.createElement('a'); m.className = 'mais'; m.href = $('form', lupa).getAttribute('action') + '?q=' + encodeURIComponent(campo.value.trim()); m.textContent = 'Ver os ' + achou.length + ' resultados'; res.append(m); }
+    if (!achou.length) { var p = document.createElement('p'); p.textContent = 'Nenhum produto encontrado. Tente outra palavra.'; res.append(p); }
+  }
+  $$('[data-lupa]').forEach(function (b) { b.addEventListener('click', function (e) { e.preventDefault(); carrega(); lupa.showModal(); campo.focus(); }); });
+  campo.addEventListener('input', busca);
+  campo.addEventListener('keydown', function (e) { if (e.key === 'Escape') { e.preventDefault(); lupa.close(); } });
+  $('form', lupa).addEventListener('submit', function (e) { if (!campo.value.trim()) e.preventDefault(); });
+  lupa.addEventListener('click', function (e) { if (e.target === lupa || e.target.closest('[data-fecha]')) lupa.close(); });
 })();

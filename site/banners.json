@@ -1,0 +1,24 @@
+{
+ "_comentario": "Produtos que podem virar banner. Todo dia o site mostra os 4 primeiros que estão com preço em queda; se faltar, completa pela ordem da lista. A frase precisa valer sempre (nada de preço nem de 'caiu'): a queda e o menor preço o site escreve sozinho. Produto novo aqui: rode  python site/recortes.py  para tirar o fundo da foto.",
+ "tech": [
+  ["galaxy-s25-fe", "Galaxy S25 FE", "Topo de linha pelo preço de intermediário"],
+  ["tv-tcl-55-p7l", "TV TCL 55 polegadas", "QLED 4K sem pagar preço de topo de linha"],
+  ["notebook-15-6-acer-aspire-go", "Acer Aspire Go 15", "Core i5 para estudar e trabalhar"],
+  ["smart-tv-4k-55-lg-qned", "TV LG QNED 55", "Mini LED de 2026"],
+  ["iphone-16", "iPhone 16", "O iPhone que ainda vale o preço"],
+  ["galaxy-a57", "Galaxy A57", "O mais equilibrado da faixa dele"],
+  ["celular-samsung-galaxy-s25-ultra-5g", "Galaxy S25 Ultra", "O melhor sem pagar preço de lançamento"],
+  ["poco-x8-pro", "Poco X8 Pro", "Para quem joga muito, por horas"],
+  ["fone-de-ouvido-galaxy-buds-fe", "Galaxy Buds FE", "Cancelamento de ruído da Samsung"]
+ ],
+ "casa": [
+  ["robo-aspirador-de-po-inteligente-xiaomi", "Robô aspirador Xiaomi", "A casa limpa sem você pegar na vassoura"],
+  ["caixa-de-som-inteligente-amazon-echo-dot-max", "Echo Dot Max", "A Alexa com som mais forte"],
+  ["climatizador-philco-pcl10qf", "Climatizador Philco", "Quente e frio, pra usar o ano todo"],
+  ["camera-tp-link-tapo-c500", "Câmera Tapo C500", "Gira 360° e vigia o lado de fora"],
+  ["ar-condicionado-elgin-eco-inverter-iii-12000", "Ar-condicionado Elgin", "Inverter de 12.000 BTUs com Wi-Fi"],
+  ["robo-aspirador-de-po-wap-robot", "Robô WAP W90", "Para começar gastando pouco"],
+  ["fechadura-digital-intelbras-fr-101", "Fechadura Intelbras FR 101", "Abre com senha, sem trocar a porta"]
+ ],
+ "apple": []
+}
