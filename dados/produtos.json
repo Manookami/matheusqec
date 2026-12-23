@@ -347,7 +347,8 @@
    "videos": [],
    "busca": "samsung galaxy s24 fe 8gb ram 256gb rom 5g grafite",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smartphone-samsung-galaxy-a36-5g-128gb": {
    "nome": "Smartphone Samsung Galaxy A36 5g 128gb 6gb Ram Câmera Tripla De Até 50mp Selfie De 12mp",
@@ -522,7 +523,8 @@
    "videos": [],
    "busca": "apple iphone 15 128 gb azul distribuidor autorizado",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "apple-iphone-16-128-gb-ultramarine": {
    "nome": "Apple iPhone 16 (128 GB) - Ultramarine - Distribuidor Autorizado",
@@ -699,7 +701,8 @@
    "videos": [],
    "busca": "samsung galaxy a55 5g dual sim 256 gb azul escuro 8 gb",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "samsung-galaxy-a34-5g-256-gb": {
    "nome": "Samsung Galaxy A34 5G 256 GB preto 8 GB RAM",
@@ -780,7 +783,8 @@
    "videos": [],
    "busca": "celular xiaomi redmi note 13 8gb 256gb midnight black",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "poco-c85-256gb-dual-sim-preto": {
    "nome": "Poco C85 256gb Dual Sim Preto",
@@ -883,7 +887,8 @@
    "videos": [],
    "busca": "apple iphone 11 128 gb branco",
    "vendidos": 10000,
-   "nota": 4.6
+   "nota": 4.6,
+   "afiliado_errado": true
   },
   "celular-samsung-galaxy-s25-fe-jetblack": {
    "nome": "Celular Samsung Galaxy S25 Fe Jetblack 256gb",
@@ -938,7 +943,8 @@
    "busca": "smartphone motorola edge 70 fusion 5g fifa world cup collection 256gb 8gb",
    "vendidos": 5000,
    "nota": 4.9,
-   "atalho": "edge70fusion"
+   "atalho": "edge70fusion",
+   "afiliado_errado": true
   },
   "smartphone-motorola-moto-g67-5g-256gb": {
    "nome": "Smartphone Motorola Moto G67 5g - 256gb 4gb Ram + 8gb Ram Boost, Camera 50mp Sony Lytia",
@@ -1619,7 +1625,8 @@
    "videos": [],
    "busca": "smart tv lg uhd ai ua75 43 polegadas hdr10 pro processador 7",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smart-tv-43-philco-p43vik-roku": {
    "nome": "Smart Tv 43 Philco P43vik Roku Led Dolby Audio Wi-fi Hdmi Hdr Full Hd 110/220v",
@@ -1885,7 +1892,8 @@
    "videos": [],
    "busca": "smart tv 43 full hd aoc roku tv 43s5045 78g hdmi 1",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smart-tv-tcl-50-polegadas-qled": {
    "nome": "Smart TV TCL 50 Polegadas QLED 4K P7K WiFi Bluetooth Google TV HDR10+ Dolby Atmos Dolby",
@@ -2001,7 +2009,8 @@
    "videos": [],
    "busca": "smart tv u8100f crystal uhd 4k 2025 65 preto samsung bivolt",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smart-tv-65-65c6k-4k-qd": {
    "nome": "Smart Tv 65 65c6k 4k Qd-mini Led 144hz Com Google Tv Tcl",
@@ -2330,8 +2339,7 @@
    "videos": [],
    "busca": "notebook gamer acer nitro v anv15 51 57ws intel core i5 13420h",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-gamer-lenovo-loq-e-15iax9e": {
    "nome": "Notebook Gamer Lenovo LOQ-e 15iax9e Intel Core i5-12450hx 16gb 512gb Ssd Rtx 3050 Windows",
@@ -2390,7 +2398,8 @@
    "videos": [],
    "busca": "notebook lenovo ideapad slim 3 15irh10 intel core i5 13420h 16gb 512gb",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-lenovo-ideapad-1-15iru7-intel": {
    "nome": "Notebook Lenovo Ideapad 1 15iru7 Intel Core i3-1315u 8gb 256gb Ssd Windows 11 15.6 -",
@@ -2742,7 +2751,8 @@
    "videos": [],
    "busca": "notebook lenovo ideapad slim 3i intel core 3 100u 8gb 256gb ssd",
    "vendidos": 1000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-lenovo-ideapad-slim-3-i5": {
    "nome": "Notebook Lenovo Ideapad Slim 3 I5-13420h 8gb 512gb W11 15,6'",
@@ -3038,8 +3048,7 @@
    "videos": [],
    "busca": "notebook acer aspire 5 15 6 fhd i7 12650h 1tb nvme 32gb",
    "vendidos": 100,
-   "nota": 4.4,
-   "afiliado_errado": true
+   "nota": 4.4
   },
   "macbook-air-13-polegadas-m5-10cpu": {
    "nome": "Macbook Air 13 Polegadas M5 10cpu 8gpu 16gb 512gb Midnight",
@@ -4069,7 +4078,8 @@
    "videos": [],
    "busca": "apple watch se gps 40mm caixa de aluminio cinza espacial pulseira esportiva",
    "vendidos": 5000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "xiaomi-smart-band-10-pink-amoled": {
    "nome": "Xiaomi Smart Band 10 Pink Amoled 1.72 1500 nits, bateria de 21 dias, mais de 150 esportes,",
@@ -4448,7 +4458,8 @@
    "videos": [],
    "busca": "controle sony cfi zct1w sem fio white ps5",
    "vendidos": 100000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "controle-joystick-sem-fio-sony-playstation": {
    "nome": "Controle Joystick Sem Fio Sony PlayStation 5 CFI-ZCT1W Midnight Black",
@@ -5105,8 +5116,7 @@
    "videos": [],
    "busca": "nintendo switch sports fisico",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "pokemon-pokopia-ns2": {
    "nome": "Pokémon Pokopia - Ns2",
@@ -7009,7 +7019,8 @@
    "videos": [
     "cel-ate-1000"
    ],
-   "busca": "poco m7 pro"
+   "busca": "poco m7 pro",
+   "afiliado_errado": true
   },
   "edge-70-pro": {
    "nome": "Motorola Edge 70 Pro 5G 12GB 256GB",
@@ -7397,8 +7408,7 @@
    "ml": "https://www.mercadolivre.com.br/p/MLB19951450",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_703588-MLA114453366637_072026-F.jpg",
    "busca": "tomada inteligente smart plug alexa",
-   "atalho": "plug",
-   "afiliado_errado": true
+   "atalho": "plug"
   },
   "lampada-inteligente-tapo-l530e": {
    "nome": "Lâmpada Inteligente Wi-Fi TP-Link Tapo L530E Colorida",
@@ -7995,8 +8005,7 @@
    "afiliado": "https://meli.la/1KbmUuD",
    "ml": "https://www.mercadolivre.com.br/p/MLB22636671",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_661869-MLA95974857684_102025-F.jpg",
-   "busca": "smart fita led wi fi rgb positivo casa inteligente",
-   "afiliado_errado": true
+   "busca": "smart fita led wi fi rgb positivo casa inteligente"
   },
   "lampada-led-10w-rgb-inteligente-wi-fi-smart-color-elgin": {
    "nome": "Lâmpada Led 10W RGB Inteligente Wi-Fi Smart Color Elgin",
