@@ -20,5 +20,12 @@
   ["robo-aspirador-de-po-wap-robot", "Robô WAP W90", "Para começar gastando pouco"],
   ["fechadura-digital-intelbras-fr-101", "Fechadura Intelbras FR 101", "Abre com senha, sem trocar a porta"]
  ],
- "apple": []
+ "apple": [
+  ["apple-iphone-air-256-gb", "iPhone Air", "O iPhone mais fino que a Apple já fez"],
+  ["apple-iphone-18-pro-256-gb", "iPhone 18 Pro", "O lançamento, pra quem quer o melhor"],
+  ["apple-macbook-neo-13-a18-pro-256-gb", "MacBook Neo", "O MacBook mais barato da linha"],
+  ["apple-watch-se-3-40-mm-gps", "Apple Watch SE 3", "O jeito mais barato de ter um Apple Watch"],
+  ["apple-airpods-pro-3", "AirPods Pro 3", "Mede até os batimentos no treino"],
+  ["apple-ipad-a16-11-128-gb", "iPad A16", "O iPad pra maioria das pessoas"]
+ ]
 }

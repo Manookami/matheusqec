@@ -9,7 +9,9 @@
   "canal_whatsapp": "",
   "descricao": "Está na dúvida de qual comprar? Eu te ajudo!",
   "youtube_casa": "https://www.youtube.com/channel/UCUMnpuVucWfffCVbcF8sJcw",
-  "descricao_casa": "Ar, air fryer, robô e mais pelo menor preço."
+  "descricao_casa": "Ar, air fryer, robô e mais pelo menor preço.",
+  "youtube_apple": "https://www.youtube.com/@matheusqecmac",
+  "descricao_apple": "iPhone, Mac, iPad e Apple Watch com o preço de hoje."
  },
  "afiliado": {
   "_comentario": "Etiqueta de afiliado do Matheus (do gerador de links do ML). Usada só no link de reserva quando um produto esgota.",
@@ -535,7 +537,11 @@
    "videos": [],
    "busca": "apple iphone 16 128 gb ultramarine distribuidor autorizado",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "apple": "iphone",
+   "nome_apple": "iPhone 16 128 GB",
+   "ordem_apple": 22,
+   "preco_apple": 6999
   },
   "apple-iphone-15-256-gb-azul": {
    "nome": "Apple iPhone 15 (256 GB) - Azul - Distribuidor Autorizado",
@@ -1201,7 +1207,11 @@
    "busca": "iphone 17e 256gb preto",
    "vendidos": 1000,
    "nota": 4.9,
-   "atalho": "iphone17e"
+   "atalho": "iphone17e",
+   "apple": "iphone",
+   "nome_apple": "iPhone 17e 256 GB",
+   "ordem_apple": 20,
+   "preco_apple": 5999
   },
   "iphone-17-pro-256gb-azul-profundo": {
    "nome": "iPhone 17 Pro 256GB - Azul-profundo - Distribuidor Autorizado",
@@ -1236,7 +1246,10 @@
    "videos": [],
    "busca": "iphone 17 pro max 512gb azul profundo distribuidor autorizado",
    "vendidos": 1000,
-   "nota": 4.9
+   "nota": 4.9,
+   "apple": "iphone",
+   "nome_apple": "iPhone 17 Pro Max 512 GB",
+   "ordem_apple": 19
   },
   "iphone-17-512-gb-preto-distribuidor": {
    "nome": "iPhone 17 512 GB - Preto - Distribuidor Autorizado",
@@ -1258,7 +1271,10 @@
    "videos": [],
    "busca": "iphone 17 pro 512gb azul profundo distribuidor autorizado",
    "vendidos": 1000,
-   "nota": 4.9
+   "nota": 4.9,
+   "apple": "iphone",
+   "nome_apple": "iPhone 17 Pro 512 GB",
+   "ordem_apple": 16
   },
   "iphone-16e-128-gb-preto": {
    "nome": "iPhone 16e (128 GB) - Preto",
@@ -1269,7 +1285,10 @@
    "videos": [],
    "busca": "iphone 16e 128 gb preto",
    "vendidos": 1000,
-   "nota": 4.8
+   "nota": 4.8,
+   "apple": "iphone",
+   "nome_apple": "iPhone 16e 128 GB",
+   "ordem_apple": 25
   },
   "apple-iphone-15-128-gb-cor": {
    "nome": "Apple iPhone 15 128 GB Cor rosa",
@@ -2990,7 +3009,10 @@
    "videos": [],
    "busca": "apple 2025 macbook pro de 14 polegadas chip m5 da apple com",
    "vendidos": 100,
-   "nota": 4.9
+   "nota": 4.9,
+   "apple": "mac",
+   "nome_apple": "MacBook Pro 14\" (M5)",
+   "ordem_apple": 35
   },
   "apple-macbook-air-m5-512gb-16gb": {
    "nome": "Apple Macbook Air M5 512gb 16gb preto preto",
@@ -8793,6 +8815,798 @@
    "vendidos": 100,
    "nota": 4.8,
    "atalho": "tcl12"
+  },
+  "apple-iphone-duo-256-gb": {
+   "nome": "iPhone Duo 256 GB",
+   "categoria": "iphone",
+   "afiliado": "https://meli.la/1pwsxkb",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1077712453",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_722181-MLA117485540831_092026-O.webp",
+   "videos": [],
+   "busca": "apple iphone duo 256 gb",
+   "ordem_apple": 1,
+   "preco_apple": 21999
+  },
+  "apple-iphone-duo-512-gb": {
+   "nome": "iPhone Duo 512 GB",
+   "categoria": "iphone",
+   "afiliado": "https://meli.la/1yvTM4b",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1077712458",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_722181-MLA117485540831_092026-O.webp",
+   "videos": [],
+   "busca": "apple iphone duo 512 gb",
+   "ordem_apple": 2,
+   "preco_apple": 23499
+  },
+  "apple-iphone-duo-1-tb": {
+   "nome": "iPhone Duo 1 TB",
+   "categoria": "iphone",
+   "afiliado": "https://meli.la/2SF6rue",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1077712466",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_612921-MLA117485897455_092026-O.webp",
+   "videos": [],
+   "busca": "apple iphone duo 1 tb",
+   "ordem_apple": 3,
+   "preco_apple": 26499
+  },
+  "apple-iphone-18-pro-256-gb": {
+   "nome": "iPhone 18 Pro 256 GB",
+   "categoria": "iphone",
+   "afiliado": "https://meli.la/2Z4L2Hc",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1077872085",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_667639-MLA117486079051_092026-O.webp",
+   "videos": [],
+   "busca": "apple iphone 18 pro 256 gb",
+   "ordem_apple": 4,
+   "preco_apple": 11999
+  },
+  "apple-iphone-18-pro-512-gb": {
+   "nome": "iPhone 18 Pro 512 GB",
+   "categoria": "iphone",
+   "afiliado": "https://meli.la/2ekKtmA",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1077855489",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_651272-MLA117485746715_092026-O.webp",
+   "videos": [],
+   "busca": "apple iphone 18 pro 512 gb",
+   "ordem_apple": 5,
+   "preco_apple": 13499
+  },
+  "apple-iphone-18-pro-1-tb": {
+   "nome": "iPhone 18 Pro 1 TB",
+   "categoria": "iphone",
+   "afiliado": "https://meli.la/2PTys9M",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1077855768",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_925949-MLA117485901191_092026-O.webp",
+   "videos": [],
+   "busca": "apple iphone 18 pro 1 tb",
+   "ordem_apple": 6,
+   "preco_apple": 16499
+  },
+  "apple-iphone-18-pro-max-256-gb": {
+   "nome": "iPhone 18 Pro Max 256 GB",
+   "categoria": "iphone",
+   "afiliado": "https://meli.la/2LiRh1j",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1077855502",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_672207-MLA116010620562_092026-O.webp",
+   "videos": [],
+   "busca": "apple iphone 18 pro max 256 gb",
+   "ordem_apple": 7,
+   "preco_apple": 12999
+  },
+  "apple-iphone-18-pro-max-512-gb": {
+   "nome": "iPhone 18 Pro Max 512 GB",
+   "categoria": "iphone",
+   "afiliado": "https://meli.la/1Uvit7a",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1077855627",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_849153-MLA116010390632_092026-O.webp",
+   "videos": [],
+   "busca": "apple iphone 18 pro max 512 gb",
+   "ordem_apple": 8,
+   "preco_apple": 14499
+  },
+  "apple-iphone-18-pro-max-1-tb": {
+   "nome": "iPhone 18 Pro Max 1 TB",
+   "categoria": "iphone",
+   "afiliado": "https://meli.la/1t3Tr7T",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1077855512",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_964984-MLA117486908653_092026-O.webp",
+   "videos": [],
+   "busca": "apple iphone 18 pro max 1 tb",
+   "ordem_apple": 9,
+   "preco_apple": 17499
+  },
+  "apple-iphone-air-256-gb": {
+   "nome": "iPhone Air 256 GB",
+   "categoria": "iphone",
+   "afiliado": "https://meli.la/1gKkgQL",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1054107099",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_954667-MLA96869549629_102025-O.webp",
+   "videos": [],
+   "busca": "apple iphone air 256 gb",
+   "ordem_apple": 10,
+   "preco_apple": 10999
+  },
+  "apple-iphone-air-512-gb": {
+   "nome": "iPhone Air 512 GB",
+   "categoria": "iphone",
+   "afiliado": "https://meli.la/1nmi6BN",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1054107103",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_880392-MLA95398509144_102025-O.webp",
+   "videos": [],
+   "busca": "apple iphone air 512 gb",
+   "ordem_apple": 11,
+   "preco_apple": 12499
+  },
+  "apple-iphone-air-1-tb": {
+   "nome": "iPhone Air 1 TB",
+   "categoria": "iphone",
+   "afiliado": "https://meli.la/31gPBGn",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1054107091",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_903048-MLA95391801074_102025-O.webp",
+   "videos": [],
+   "busca": "apple iphone air 1 tb",
+   "ordem_apple": 12,
+   "preco_apple": 15499
+  },
+  "apple-iphone-17-256-gb": {
+   "nome": "iPhone 17 256 GB",
+   "categoria": "iphone",
+   "afiliado": "https://meli.la/1kKBh5f",
+   "ml": "https://www.mercadolivre.com.br/p/MLB55309009",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_641716-MLA94920239704_102025-O.webp",
+   "videos": [],
+   "busca": "apple iphone 17 256 gb",
+   "ordem_apple": 13,
+   "preco_apple": 8299
+  },
+  "apple-iphone-17-512-gb": {
+   "nome": "iPhone 17 512 GB",
+   "categoria": "iphone",
+   "afiliado": "https://meli.la/1Y8g3h7",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1055309018",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_742833-MLA105308595917_012026-O.webp",
+   "videos": [],
+   "busca": "apple iphone 17 512 gb",
+   "ordem_apple": 14,
+   "preco_apple": 9799
+  },
+  "apple-iphone-17-pro-256-gb": {
+   "nome": "iPhone 17 Pro 256 GB",
+   "categoria": "iphone",
+   "afiliado": "https://meli.la/2wTQx4i",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1055308774",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_703919-MLA96100970363_102025-O.webp",
+   "videos": [],
+   "busca": "apple iphone 17 pro 256 gb",
+   "ordem_apple": 15
+  },
+  "apple-iphone-17-pro-max-256-gb": {
+   "nome": "iPhone 17 Pro Max 256 GB",
+   "categoria": "iphone",
+   "afiliado": "https://meli.la/2u8nm22",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1055308620",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_739019-MLA95656293708_102025-O.webp",
+   "videos": [],
+   "busca": "apple iphone 17 pro max 256 gb",
+   "ordem_apple": 18
+  },
+  "apple-iphone-17e-512-gb": {
+   "nome": "iPhone 17e 512 GB",
+   "categoria": "iphone",
+   "afiliado": "https://meli.la/1Drrw2k",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1066130041",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_717704-MLA107971005255_032026-O.webp",
+   "videos": [],
+   "busca": "apple iphone 17e 512 gb",
+   "ordem_apple": 21,
+   "preco_apple": 7499
+  },
+  "apple-iphone-16-256-gb": {
+   "nome": "iPhone 16 256 GB",
+   "categoria": "iphone",
+   "afiliado": "https://meli.la/2DPKt3V",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1040287790",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_719634-MLA97473882481_112025-O.webp",
+   "videos": [],
+   "busca": "apple iphone 16 256 gb",
+   "ordem_apple": 23
+  },
+  "apple-iphone-15-128-gb": {
+   "nome": "iPhone 15 128 GB",
+   "categoria": "iphone",
+   "afiliado": "https://meli.la/2iMAk42",
+   "ml": "https://www.mercadolivre.com.br/p/MLB27172667",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_831434-MLA96401363339_102025-O.webp",
+   "videos": [],
+   "busca": "apple iphone 15 128 gb",
+   "ordem_apple": 26
+  },
+  "apple-iphone-15-256-gb": {
+   "nome": "iPhone 15 256 GB",
+   "categoria": "iphone",
+   "afiliado": "https://meli.la/1nuZogv",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1027172669",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_841858-MLA95934002967_102025-O.webp",
+   "videos": [],
+   "busca": "apple iphone 15 256 gb",
+   "ordem_apple": 27
+  },
+  "apple-iphone-14-128-gb": {
+   "nome": "iPhone 14 128 GB",
+   "categoria": "iphone",
+   "afiliado": "https://meli.la/1BTMPxQ",
+   "ml": "https://www.mercadolivre.com.br/p/MLB19615378",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_801940-MLA95679259962_102025-O.webp",
+   "videos": [],
+   "busca": "apple iphone 14 128 gb",
+   "ordem_apple": 28
+  },
+  "apple-macbook-neo-13-a18-pro-256-gb": {
+   "nome": "MacBook Neo 13\" (A18 Pro, 256 GB)",
+   "categoria": "mac",
+   "afiliado": "https://meli.la/2z6BNjS",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1066172676",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_858311-MLA108115686299_032026-O.webp",
+   "videos": [],
+   "busca": "apple macbook neo 13 a18 pro 256 gb",
+   "ordem_apple": 29,
+   "preco_apple": 8499
+  },
+  "apple-macbook-neo-13-a18-pro-512-gb": {
+   "nome": "MacBook Neo 13\" (A18 Pro, 512 GB)",
+   "categoria": "mac",
+   "afiliado": "https://meli.la/1oJFhpN",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1066172745",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_919697-MLA107400526754_032026-O.webp",
+   "videos": [],
+   "busca": "apple macbook neo 13 a18 pro 512 gb",
+   "ordem_apple": 30
+  },
+  "apple-macbook-air-13-m5-512-gb": {
+   "nome": "MacBook Air 13\" (M5, 512 GB)",
+   "categoria": "mac",
+   "afiliado": "https://meli.la/31uk6aP",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1066159867",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_987326-MLA108121270073_032026-O.webp",
+   "videos": [],
+   "busca": "apple macbook air 13 m5 512 gb",
+   "ordem_apple": 31,
+   "preco_apple": 15999
+  },
+  "apple-macbook-air-13-m5-1-tb": {
+   "nome": "MacBook Air 13\" (M5, 1 TB)",
+   "categoria": "mac",
+   "afiliado": "https://meli.la/1tgLTVE",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1066159865",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_682520-MLA108121537797_032026-O.webp",
+   "videos": [],
+   "busca": "apple macbook air 13 m5 1 tb",
+   "ordem_apple": 32
+  },
+  "apple-macbook-air-15-m5-512-gb": {
+   "nome": "MacBook Air 15\" (M5, 512 GB)",
+   "categoria": "mac",
+   "afiliado": "https://meli.la/2VhPwWT",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1066159894",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_896346-MLA108121578839_032026-O.webp",
+   "videos": [],
+   "busca": "apple macbook air 15 m5 512 gb",
+   "ordem_apple": 33
+  },
+  "apple-macbook-air-15-m5-24-gb-1-tb": {
+   "nome": "MacBook Air 15\" (M5, 24 GB, 1 TB)",
+   "categoria": "mac",
+   "afiliado": "https://meli.la/2njefMi",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1066159880",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_896346-MLA108121578839_032026-O.webp",
+   "videos": [],
+   "busca": "apple macbook air 15 m5 24 gb 1 tb",
+   "ordem_apple": 34
+  },
+  "apple-macbook-pro-14-m6-1-tb": {
+   "nome": "MacBook Pro 14\" (M6, 1 TB)",
+   "categoria": "mac",
+   "afiliado": "https://meli.la/1zRE3SV",
+   "ml": "https://www.mercadolivre.com.br/p/MLB78619853",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_804499-MLA116813276679_082026-O.webp",
+   "videos": [],
+   "busca": "apple macbook pro 14 m6 1 tb",
+   "ordem_apple": 36
+  },
+  "apple-macbook-pro-14-m5-pro-1-tb": {
+   "nome": "MacBook Pro 14\" (M5 Pro, 1 TB)",
+   "categoria": "mac",
+   "afiliado": "https://meli.la/1hmah1Z",
+   "ml": "https://www.mercadolivre.com.br/p/MLB66159920",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_696423-MLA107406957138_032026-O.webp",
+   "videos": [],
+   "busca": "apple macbook pro 14 m5 pro 1 tb",
+   "ordem_apple": 37
+  },
+  "apple-macbook-pro-16-m5-pro-1-tb": {
+   "nome": "MacBook Pro 16\" (M5 Pro, 1 TB)",
+   "categoria": "mac",
+   "afiliado": "https://meli.la/1yUUqgw",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1066159924",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_983426-MLA107406832954_032026-O.webp",
+   "videos": [],
+   "busca": "apple macbook pro 16 m5 pro 1 tb",
+   "ordem_apple": 38
+  },
+  "apple-mac-mini-m6-512-gb": {
+   "nome": "Mac mini (M6, 512 GB)",
+   "categoria": "mac",
+   "afiliado": "https://meli.la/1PuVEDq",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1078318529",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_752374-MLA116765130365_082026-O.webp",
+   "videos": [],
+   "busca": "apple mac mini m6 512 gb",
+   "ordem_apple": 39
+  },
+  "apple-mac-mini-m5-pro-512-gb": {
+   "nome": "Mac mini (M5 Pro, 512 GB)",
+   "categoria": "mac",
+   "afiliado": "https://meli.la/1ToXyLo",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1078318593",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_790795-MLA116765173211_082026-O.webp",
+   "videos": [],
+   "busca": "apple mac mini m5 pro 512 gb",
+   "ordem_apple": 40
+  },
+  "apple-mac-studio-m5-ultra-96-gb": {
+   "nome": "Mac Studio (M5 Ultra, 96 GB)",
+   "categoria": "mac",
+   "afiliado": "https://meli.la/2oN51kN",
+   "ml": "https://www.mercadolivre.com.br/p/MLB78320421",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_860331-MLA116765207601_082026-O.webp",
+   "videos": [],
+   "busca": "apple mac studio m5 ultra 96 gb",
+   "ordem_apple": 41
+  },
+  "apple-studio-display-27-vidro-padrao": {
+   "nome": "Studio Display 27\" (vidro padrão)",
+   "categoria": "mac",
+   "afiliado": "https://meli.la/34kUHG1",
+   "ml": "https://www.mercadolivre.com.br/p/MLB19048040",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_990193-MLA49692852330_042022-O.webp",
+   "videos": [],
+   "busca": "apple studio display 27 vidro padrao",
+   "ordem_apple": 42,
+   "preco_apple": 18999
+  },
+  "apple-ipad-a16-11-128-gb": {
+   "nome": "iPad A16 11\" 128 GB",
+   "categoria": "ipads",
+   "afiliado": "https://meli.la/2K1PUEF",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1050912464",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_830808-MLA96086344025_102025-O.webp",
+   "videos": [],
+   "busca": "apple ipad a16 11 128 gb",
+   "ordem_apple": 43,
+   "preco_apple": 5499
+  },
+  "apple-ipad-a16-11-256-gb": {
+   "nome": "iPad A16 11\" 256 GB",
+   "categoria": "ipads",
+   "afiliado": "https://meli.la/1KuRPZr",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1050912377",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_911033-MLA96129805001_102025-O.webp",
+   "videos": [],
+   "busca": "apple ipad a16 11 256 gb",
+   "ordem_apple": 44,
+   "preco_apple": 6699
+  },
+  "apple-ipad-air-11-128-gb": {
+   "nome": "iPad Air 11\" 128 GB",
+   "categoria": "ipads",
+   "afiliado": "https://meli.la/1qqpJrb",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1066131237",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_811881-MLA107265193024_032026-O.webp",
+   "videos": [],
+   "busca": "apple ipad air 11 128 gb",
+   "ordem_apple": 45,
+   "preco_apple": 8999
+  },
+  "apple-ipad-air-11-256-gb": {
+   "nome": "iPad Air 11\" 256 GB",
+   "categoria": "ipads",
+   "afiliado": "https://meli.la/1YD3eB8",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1066131256",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_714027-MLA107971183031_032026-O.webp",
+   "videos": [],
+   "busca": "apple ipad air 11 256 gb",
+   "ordem_apple": 46,
+   "preco_apple": 10199
+  },
+  "apple-ipad-air-13-128-gb": {
+   "nome": "iPad Air 13\" 128 GB",
+   "categoria": "ipads",
+   "afiliado": "https://meli.la/2jFtzci",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1066131266",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_828820-MLA107969247221_032026-O.webp",
+   "videos": [],
+   "busca": "apple ipad air 13 128 gb",
+   "ordem_apple": 47,
+   "preco_apple": 11499
+  },
+  "apple-ipad-air-13-256-gb": {
+   "nome": "iPad Air 13\" 256 GB",
+   "categoria": "ipads",
+   "afiliado": "https://meli.la/2f3vywR",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1066131252",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_828820-MLA107969247221_032026-O.webp",
+   "videos": [],
+   "busca": "apple ipad air 13 256 gb",
+   "ordem_apple": 48
+  },
+  "apple-ipad-mini-a17-pro-128-gb": {
+   "nome": "iPad mini A17 Pro 128 GB",
+   "categoria": "ipads",
+   "afiliado": "https://meli.la/2rjcF3v",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1078278109",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_634879-MLA116702652747_082026-O.webp",
+   "videos": [],
+   "busca": "apple ipad mini a17 pro 128 gb",
+   "ordem_apple": 49
+  },
+  "apple-ipad-mini-a17-pro-256-gb": {
+   "nome": "iPad mini A17 Pro 256 GB",
+   "categoria": "ipads",
+   "afiliado": "https://meli.la/2xiKisk",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1076408016",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_684804-MLA115651821735_082026-O.webp",
+   "videos": [],
+   "busca": "apple ipad mini a17 pro 256 gb",
+   "ordem_apple": 50
+  },
+  "apple-ipad-pro-11-m5-256-gb": {
+   "nome": "iPad Pro 11\" M5 256 GB",
+   "categoria": "ipads",
+   "afiliado": "https://meli.la/1veXfe1",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1060387083",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_987848-MLA95498304913_102025-O.webp",
+   "videos": [],
+   "busca": "apple ipad pro 11 m5 256 gb",
+   "ordem_apple": 51,
+   "preco_apple": 14999
+  },
+  "apple-ipad-pro-11-m5-512-gb": {
+   "nome": "iPad Pro 11\" M5 512 GB",
+   "categoria": "ipads",
+   "afiliado": "https://meli.la/2aL8n72",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1060387088",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_717979-MLA95498097659_102025-O.webp",
+   "videos": [],
+   "busca": "apple ipad pro 11 m5 512 gb",
+   "ordem_apple": 52,
+   "preco_apple": 17399
+  },
+  "apple-pencil-pro-caneta": {
+   "nome": "Apple Pencil Pro (caneta)",
+   "categoria": "ipads",
+   "afiliado": "https://meli.la/1LpeeHK",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1050850810",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_988614-MLA96090120983_102025-O.webp",
+   "videos": [],
+   "busca": "apple pencil pro caneta",
+   "ordem_apple": 53
+  },
+  "apple-magic-keyboard-ipad-air-11-teclado": {
+   "nome": "Magic Keyboard iPad Air 11\" (teclado)",
+   "categoria": "ipads",
+   "afiliado": "https://meli.la/1UHFEGF",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1060708524",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_743696-MLA95833138383_102025-O.webp",
+   "videos": [],
+   "busca": "apple magic keyboard ipad air 11 teclado",
+   "ordem_apple": 54
+  },
+  "apple-watch-se-3-40-mm-gps": {
+   "nome": "Apple Watch SE 3 (40 mm, GPS)",
+   "categoria": "watch",
+   "afiliado": "https://meli.la/1oRC4ZT",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1077865930",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_629902-MLA117484564215_092026-O.webp",
+   "videos": [],
+   "busca": "apple watch se 3 40 mm gps",
+   "ordem_apple": 55,
+   "preco_apple": 3299
+  },
+  "apple-watch-se-3-44-mm-gps": {
+   "nome": "Apple Watch SE 3 (44 mm, GPS)",
+   "categoria": "watch",
+   "afiliado": "https://meli.la/141GJjc",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1077865812",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_667480-MLA116004829196_092026-O.webp",
+   "videos": [],
+   "busca": "apple watch se 3 44 mm gps",
+   "ordem_apple": 56
+  },
+  "apple-watch-series-12-42-mm-gps": {
+   "nome": "Apple Watch Series 12 (42 mm, GPS)",
+   "categoria": "watch",
+   "afiliado": "https://meli.la/15faqXx",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1077871530",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_754273-MLA117488373783_092026-O.webp",
+   "videos": [],
+   "busca": "apple watch series 12 42 mm gps",
+   "ordem_apple": 57,
+   "preco_apple": 5499
+  },
+  "apple-watch-series-12-46-mm-gps": {
+   "nome": "Apple Watch Series 12 (46 mm, GPS)",
+   "categoria": "watch",
+   "afiliado": "https://meli.la/2fLzAFi",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1077870538",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_984794-MLA117485028021_092026-O.webp",
+   "videos": [],
+   "busca": "apple watch series 12 46 mm gps",
+   "ordem_apple": 58
+  },
+  "apple-watch-series-12-42-mm-cellular": {
+   "nome": "Apple Watch Series 12 (42 mm, Cellular)",
+   "categoria": "watch",
+   "afiliado": "https://meli.la/2Lu1wYA",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1077865861",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_739765-MLA117488015839_092026-O.webp",
+   "videos": [],
+   "busca": "apple watch series 12 42 mm cellular",
+   "ordem_apple": 59
+  },
+  "apple-watch-series-11-42-mm-gps": {
+   "nome": "Apple Watch Series 11 (42 mm, GPS)",
+   "categoria": "watch",
+   "afiliado": "https://meli.la/2Z69gN8",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1054112161",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_696054-MLA95659597639_102025-O.webp",
+   "videos": [],
+   "busca": "apple watch series 11 42 mm gps",
+   "ordem_apple": 60
+  },
+  "apple-watch-series-11-46-mm-gps": {
+   "nome": "Apple Watch Series 11 (46 mm, GPS)",
+   "categoria": "watch",
+   "afiliado": "https://meli.la/2ws8kEM",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1054112174",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_786130-MLA96149499907_102025-O.webp",
+   "videos": [],
+   "busca": "apple watch series 11 46 mm gps",
+   "ordem_apple": 61
+  },
+  "apple-watch-ultra-4-49-mm-cellular": {
+   "nome": "Apple Watch Ultra 4 (49 mm, Cellular)",
+   "categoria": "watch",
+   "afiliado": "https://meli.la/29DXt42",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1077870355",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_852464-MLA116000179948_092026-O.webp",
+   "videos": [],
+   "busca": "apple watch ultra 4 49 mm cellular",
+   "ordem_apple": 62,
+   "preco_apple": 10499
+  },
+  "apple-watch-ultra-3-49-mm-cellular": {
+   "nome": "Apple Watch Ultra 3 (49 mm, Cellular)",
+   "categoria": "watch",
+   "afiliado": "https://meli.la/2mnnqSZ",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1054113172",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_813769-MLA99497285234_112025-O.webp",
+   "videos": [],
+   "busca": "apple watch ultra 3 49 mm cellular",
+   "ordem_apple": 63
+  },
+  "apple-airpods-5": {
+   "nome": "AirPods 5",
+   "categoria": "audio",
+   "afiliado": "https://meli.la/1UKgfYm",
+   "ml": "https://www.mercadolivre.com.br/p/MLB77831584",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_838107-MLA117436207505_092026-O.webp",
+   "videos": [],
+   "busca": "apple airpods 5",
+   "ordem_apple": 64,
+   "preco_apple": 1499
+  },
+  "apple-airpods-5-com-estojo-sem-fio": {
+   "nome": "AirPods 5 com estojo sem fio",
+   "categoria": "audio",
+   "afiliado": "https://meli.la/1vsu945",
+   "ml": "https://www.mercadolivre.com.br/p/MLB77832768",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_711795-MLA115962845930_092026-O.webp",
+   "videos": [],
+   "busca": "apple airpods 5 com estojo sem fio",
+   "ordem_apple": 65,
+   "preco_apple": 1699
+  },
+  "apple-airpods-pro-3": {
+   "nome": "AirPods Pro 3",
+   "categoria": "audio",
+   "afiliado": "https://meli.la/1pft4yi",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1054106888",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_983699-MLA96154876825_102025-O.webp",
+   "videos": [],
+   "busca": "apple airpods pro 3",
+   "ordem_apple": 66,
+   "preco_apple": 2699
+  },
+  "apple-airpods-max-2": {
+   "nome": "AirPods Max 2",
+   "categoria": "audio",
+   "afiliado": "https://meli.la/2aHg4G5",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1066705971",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_602241-MLA110074940233_042026-O.webp",
+   "videos": [],
+   "busca": "apple airpods max 2",
+   "ordem_apple": 67,
+   "preco_apple": 6590
+  },
+  "apple-airpods-4-branco": {
+   "nome": "AirPods 4 (branco)",
+   "categoria": "audio",
+   "afiliado": "https://meli.la/2AWeLR5",
+   "ml": "https://www.mercadolivre.com.br/p/MLB40520107",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_962001-MLA99502534316_112025-O.webp",
+   "videos": [],
+   "busca": "apple airpods 4 branco",
+   "ordem_apple": 68
+  },
+  "apple-earpods-usb-c": {
+   "nome": "EarPods (USB-C)",
+   "categoria": "audio",
+   "afiliado": "https://meli.la/2pRSr9d",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1031455940",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_919673-MLA95657512364_102025-O.webp",
+   "videos": [],
+   "busca": "apple earpods usb c",
+   "ordem_apple": 69
+  },
+  "apple-earpods-lightning": {
+   "nome": "EarPods (Lightning)",
+   "categoria": "audio",
+   "afiliado": "https://meli.la/2SjgEUQ",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1047609530",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_629107-MLA96148779211_102025-O.webp",
+   "videos": [],
+   "busca": "apple earpods lightning",
+   "ordem_apple": 70
+  },
+  "apple-homepod-mini-azul": {
+   "nome": "HomePod mini (azul)",
+   "categoria": "audio",
+   "afiliado": "https://meli.la/22dVDyN",
+   "ml": "https://www.mercadolivre.com.br/p/MLB18611528",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_614668-MLA95881697757_102025-O.webp",
+   "videos": [],
+   "busca": "apple homepod mini azul",
+   "ordem_apple": 71
+  },
+  "apple-airtag-2": {
+   "nome": "AirTag 2",
+   "categoria": "acessorios",
+   "afiliado": "https://meli.la/2zE28Mx",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1083740142",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_816664-MLA122307210893_112026-O.webp",
+   "videos": [],
+   "busca": "apple airtag 2",
+   "ordem_apple": 72
+  },
+  "apple-carregador-magsafe-2-m": {
+   "nome": "Carregador MagSafe (2 m)",
+   "categoria": "acessorios",
+   "afiliado": "https://meli.la/2r5JkV3",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1054488193",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_829105-MLA96665125264_112025-O.webp",
+   "videos": [],
+   "busca": "apple carregador magsafe 2 m",
+   "ordem_apple": 73
+  },
+  "apple-cabo-usb-c-60-w-1-m": {
+   "nome": "Cabo USB-C 60 W (1 m)",
+   "categoria": "acessorios",
+   "afiliado": "https://meli.la/1DozYm4",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1050876039",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_750565-MLA95660064082_102025-O.webp",
+   "videos": [],
+   "busca": "apple cabo usb c 60 w 1 m",
+   "ordem_apple": 74
+  },
+  "apple-cabo-usb-c-240-w-2-m": {
+   "nome": "Cabo USB-C 240 W (2 m)",
+   "categoria": "acessorios",
+   "afiliado": "https://meli.la/1dtJJcX",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1078634743",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_615715-MLA116822415743_082026-O.webp",
+   "videos": [],
+   "busca": "apple cabo usb c 240 w 2 m",
+   "ordem_apple": 75
+  },
+  "apple-cabo-usb-c-para-lightning-1-m": {
+   "nome": "Cabo USB-C para Lightning (1 m)",
+   "categoria": "acessorios",
+   "afiliado": "https://meli.la/2HVzg71",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1021970707",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_721134-MLA112311654516_062026-O.webp",
+   "videos": [],
+   "busca": "apple cabo usb c para lightning 1 m",
+   "ordem_apple": 76
+  },
+  "apple-cabo-magsafe-3-2-m": {
+   "nome": "Cabo MagSafe 3 (2 m)",
+   "categoria": "acessorios",
+   "afiliado": "https://meli.la/1pVboTp",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1072809846",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_873360-MLA111783840444_062026-O.webp",
+   "videos": [],
+   "busca": "apple cabo magsafe 3 2 m",
+   "ordem_apple": 77
+  },
+  "apple-capa-techwoven-iphone-18-pro": {
+   "nome": "Capa TechWoven (iPhone 18 Pro)",
+   "categoria": "acessorios",
+   "afiliado": "https://meli.la/2SsphPf",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1077864485",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_781594-MLA116259636906_092026-O.webp",
+   "videos": [],
+   "busca": "apple capa techwoven iphone 18 pro",
+   "ordem_apple": 78
+  },
+  "apple-magic-keyboard-branco": {
+   "nome": "Magic Keyboard (branco)",
+   "categoria": "acessorios",
+   "afiliado": "https://meli.la/2Kr8onV",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1063050939",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_629716-MLA100486850860_122025-O.webp",
+   "videos": [],
+   "busca": "apple magic keyboard branco",
+   "ordem_apple": 79
+  },
+  "apple-magic-keyboard-com-touch-id": {
+   "nome": "Magic Keyboard (com Touch ID)",
+   "categoria": "acessorios",
+   "afiliado": "https://meli.la/1sx6euF",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1075404029",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_740170-MLA114447576883_072026-O.webp",
+   "videos": [],
+   "busca": "apple magic keyboard com touch id",
+   "ordem_apple": 80
+  },
+  "apple-magic-mouse-usb-c": {
+   "nome": "Magic Mouse (USB-C)",
+   "categoria": "acessorios",
+   "afiliado": "https://meli.la/2umeFys",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1047591390",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_768939-MLA95662533476_102025-O.webp",
+   "videos": [],
+   "busca": "apple magic mouse usb c",
+   "ordem_apple": 81
+  },
+  "apple-magic-trackpad-usb-c": {
+   "nome": "Magic Trackpad (USB-C)",
+   "categoria": "acessorios",
+   "afiliado": "https://meli.la/2sfFBKy",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1074792805",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_895305-MLA114009484897_072026-O.webp",
+   "videos": [],
+   "busca": "apple magic trackpad usb c",
+   "ordem_apple": 82
+  },
+  "apple-adaptador-usb-c-para-p2-3-5-mm": {
+   "nome": "Adaptador USB-C para P2 (3,5 mm)",
+   "categoria": "acessorios",
+   "afiliado": "https://meli.la/115J8ij",
+   "ml": "https://www.mercadolivre.com.br/p/MLB1074151645",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_889556-MLA112360871016_062026-O.webp",
+   "videos": [],
+   "busca": "apple adaptador usb c para p2 3 5 mm",
+   "ordem_apple": 83
+  },
+  "apple-tv-4k-3a-geracao-64-gb": {
+   "nome": "Apple TV 4K (3ª geração, 64 GB)",
+   "categoria": "acessorios",
+   "afiliado": "https://meli.la/17WHrtu",
+   "ml": "https://www.mercadolivre.com.br/p/MLB21459431",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_649468-MLA99496658158_112025-O.webp",
+   "videos": [],
+   "busca": "apple tv 4k 3a geracao 64 gb",
+   "ordem_apple": 84
   }
  },
  "paginas": [
@@ -9036,6 +9850,54 @@
    "lado": "casa",
    "banner": "Canal aberto de graça, sem mensalidade",
    "banner_sub": "Antenas internas e externas que pegam mais canais."
+  },
+  {
+   "id": "iphone",
+   "nome": "iPhone",
+   "icone": "📱",
+   "lado": "apple",
+   "banner": "Todos os iPhones, do lançamento ao mais em conta",
+   "banner_sub": "Escolha a geração e o armazenamento. O preço é o de hoje."
+  },
+  {
+   "id": "mac",
+   "nome": "Mac",
+   "icone": "💻",
+   "lado": "apple",
+   "banner": "MacBook, Mac mini e Mac Studio",
+   "banner_sub": "Do MacBook Neo ao Mac Studio, com o preço de hoje."
+  },
+  {
+   "id": "ipads",
+   "nome": "iPad",
+   "icone": "📲",
+   "lado": "apple",
+   "banner": "Qual iPad cabe no seu bolso?",
+   "banner_sub": "Do iPad de entrada ao Pro, com teclado e caneta."
+  },
+  {
+   "id": "watch",
+   "nome": "Apple Watch",
+   "icone": "⌚",
+   "lado": "apple",
+   "banner": "Apple Watch para cada bolso",
+   "banner_sub": "SE, Series e Ultra, com o preço de hoje."
+  },
+  {
+   "id": "audio",
+   "nome": "AirPods e som",
+   "icone": "🎧",
+   "lado": "apple",
+   "banner": "AirPods, EarPods e HomePod",
+   "banner_sub": "Do fone com fio ao AirPods Max."
+  },
+  {
+   "id": "acessorios",
+   "nome": "Acessórios",
+   "icone": "🔌",
+   "lado": "apple",
+   "banner": "Acessórios originais da Apple",
+   "banner_sub": "Carregador, cabo, teclado, mouse e AirTag."
   }
  ],
  "videos": {

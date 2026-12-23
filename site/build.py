@@ -143,7 +143,7 @@ def cartao(pid, dados, precos, lado="tech"):
                  f'data-preco="{r["atual"] if r and not esgotado else ""}" data-desc="{pct}"')
     return (f'<a class="card" href="{e(link_produto(pid, dados, precos))}" target="_blank" rel="sponsored nofollow noopener" {atributos}>'
             f'<div class="foto"><img src="{e(imagem(pid, dados, precos))}" alt="" loading="lazy" width="300" height="300"></div>'
-            f'{selo}<h3>{e(prod["nome"])}</h3><div class="val">{valor}</div><span class="bt">{"Ver ofertas" if esgotado else "Comprar"}</span></a>')
+            f'{selo}<h3>{e(lado == "apple" and prod.get("nome_apple") or prod["nome"])}</h3><div class="val">{valor}</div><span class="bt">{"Ver ofertas" if esgotado else "Comprar"}</span></a>')
 
 
 def grade(pids, dados, precos, lado="tech"):
@@ -299,10 +299,18 @@ TITULOS = {
 }
 
 
+def modelo_apple(prod):
+    """'iPhone Air 256 GB' e 'iPhone Air 1 TB' -> 'iPhone Air'; 'iPad Air 11" (128 GB)' -> 'iPad Air 11"'."""
+    return re.sub(r"\s*(\(.*|\d+ [GT]B)$", "", prod.get("nome_apple") or prod["nome"])
+
+
 def gerar_home(dados, precos, lado="tech"):
     todos = do_lado(list(dados["produtos"]), dados, lado)
     com_preco = [p for p in todos if preco_hoje(p, dados, precos)]
     queda = em_oferta(com_preco, dados, precos, lado)
+    if lado == "apple":  # um por modelo, senão os destaques viram três iPhone Air seguidos
+        vistos = set()
+        queda = [p for p in queda if (m := modelo_apple(dados["produtos"][p])) not in vistos and not vistos.add(m)]
     # destaques: primeiro os relevantes que estão com desconto real, depois completa com os do canal
     destaques = (queda[:POR_SECAO] + [p for p in escolhidos(com_preco, dados, precos, POR_SECAO * 2, lado) if p not in queda])[:POR_SECAO]
     corpo = f'<main class="home"><h1 class="oculto">{e(TITULOS[lado][0])}</h1>{carrossel(dados, precos, lado)}<div class="w">'

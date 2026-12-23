@@ -29,7 +29,7 @@ IC = {
     "tela": '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8"/>', "lua": '<path d="M20.5 13A8.5 8.5 0 1 1 11 3.5 6.7 6.7 0 0 0 20.5 13z"/>',
 }
 IC["x"] = '<path d="m6 6 12 12M18 6 6 18"/>'
-IC.update(lupa=IC["busca"], iphone=IC["celulares"], mac=IC["notebooks"], ipad=IC["tablets"], watch=IC["vestiveis"])
+IC.update(lupa=IC["busca"], iphone=IC["celulares"], mac=IC["notebooks"], ipads=IC["tablets"], watch=IC["vestiveis"])
 
 
 def ic(n, t=24):

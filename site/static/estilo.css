@@ -161,7 +161,7 @@ dialog::backdrop { background: #0000008c; animation: some .25s reverse both; } @
 .anda .ic { animation: pula .6s var(--curva); }
 .anda[data-i=ofertas] .ic, .anda[data-i=acessorios] .ic { animation: balanca .7s ease; transform-origin: 80% 15%; }
 .anda[data-i=celulares] .ic, .anda[data-i=iphone] .ic { animation: vibra .5s linear; }
-.anda[data-i=tvs] rect, .anda[data-i=tablets] rect, .anda[data-i=ipad] rect, .anda[data-i=tv-e-antena] rect, .anda[data-i=casa-inteligente] path:first-child { animation: acende .8s ease; }
+.anda[data-i=tvs] rect, .anda[data-i=tablets] rect, .anda[data-i=ipads] rect, .anda[data-i=tv-e-antena] rect, .anda[data-i=casa-inteligente] path:first-child { animation: acende .8s ease; }
 .anda[data-i=notebooks] rect, .anda[data-i=mac] rect { animation: abre .6s var(--curva); transform-origin: bottom; }
 .anda[data-i=vestiveis] path:last-child, .anda[data-i=watch] path:last-child { animation: gira .8s var(--curva); }
 .anda[data-i=videogames] .ic { animation: joga .7s ease; }

@@ -121292,5 +121292,917 @@
   "preco_original": null,
   "fonte": "pagina",
   "atualizado": "2026-12-23T12:44:04"
+ },
+ "apple-iphone-duo-256-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 18699.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-iphone-duo-512-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 23499.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-iphone-duo-1-tb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 26498.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-iphone-18-pro-256-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 11639.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-iphone-18-pro-512-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 13094.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-iphone-18-pro-1-tb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 16004.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-iphone-18-pro-max-256-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 12609.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-iphone-18-pro-max-512-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 14064.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-iphone-18-pro-max-1-tb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 14899.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-iphone-air-256-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 5699.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-iphone-air-512-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 5669.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-iphone-air-1-tb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 6299.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-iphone-17-256-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 5604.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-iphone-17-512-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 6642.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-iphone-17-pro-256-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 8341.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-iphone-17-pro-max-256-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 9311.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-iphone-17e-512-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 6254.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-iphone-16-256-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 5393.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-iphone-15-128-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 3515.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-iphone-15-256-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 4369.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-iphone-14-128-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 2930.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-macbook-neo-13-a18-pro-256-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 6614.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-macbook-neo-13-a18-pro-512-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 8050.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-macbook-air-13-m5-512-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 12905.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-macbook-air-13-m5-1-tb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 15596.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-macbook-air-15-m5-512-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 16999.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-macbook-air-15-m5-24-gb-1-tb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 20450.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-macbook-pro-14-m6-1-tb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 21999.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-macbook-pro-14-m5-pro-1-tb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 20883.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-macbook-pro-16-m5-pro-1-tb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 29178.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-mac-mini-m6-512-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 13199.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-mac-mini-m5-pro-512-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 17899.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-mac-studio-m5-ultra-96-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 58997.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-studio-display-27-vidro-padrao": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 19970.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-ipad-a16-11-128-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 4601.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-ipad-a16-11-256-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 5736.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-ipad-air-11-128-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 7738.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-ipad-air-11-256-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 8811.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-ipad-air-13-128-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 10365.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-ipad-air-13-256-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 10480.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-ipad-mini-a17-pro-128-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 6305.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-ipad-mini-a17-pro-256-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 7275.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-ipad-pro-11-m5-256-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 12610.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-ipad-pro-11-m5-512-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 15839.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-pencil-pro-caneta": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 989.1
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-magic-keyboard-ipad-air-11-teclado": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 2930.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-watch-se-3-40-mm-gps": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 2484.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-watch-se-3-44-mm-gps": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 2745.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-watch-series-12-42-mm-gps": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 5334.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-watch-series-12-46-mm-gps": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 5489.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-watch-series-12-42-mm-cellular": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 6119.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-watch-series-11-42-mm-gps": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 4525.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-watch-series-11-46-mm-gps": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 4647.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-watch-ultra-4-49-mm-cellular": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 9179.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-watch-ultra-3-49-mm-cellular": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 7740.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-airpods-5": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 1364.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-airpods-5-com-estojo-sem-fio": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 1358.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-airpods-pro-3": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 2236.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-airpods-max-2": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 5167.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-airpods-4-branco": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 950.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-earpods-usb-c": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 155.1
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-earpods-lightning": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 155.38
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-homepod-mini-azul": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 930.05
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-airtag-2": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 283.63
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-carregador-magsafe-2-m": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 575.62
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-cabo-usb-c-60-w-1-m": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 176.79
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-cabo-usb-c-240-w-2-m": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 290.03
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-cabo-usb-c-para-lightning-1-m": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 205.19
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-cabo-magsafe-3-2-m": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 539.1
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-capa-techwoven-iphone-18-pro": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 559.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-magic-keyboard-branco": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 928.54
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-magic-keyboard-com-touch-id": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 1648.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-magic-mouse-usb-c": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 746.1
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-magic-trackpad-usb-c": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 1250.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-adaptador-usb-c-para-p2-3-5-mm": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 99.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
+ },
+ "apple-tv-4k-3a-geracao-64-gb": {
+  "historico": [
+   {
+    "data": "2026-12-23",
+    "preco": 1772.0
+   }
+  ],
+  "preco_original": null,
+  "disponivel": true,
+  "atualizado": "2026-12-23T16:19:24",
+  "fonte": "pagina"
  }
 }
