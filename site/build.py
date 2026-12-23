@@ -317,7 +317,7 @@ def gerar_home(dados, precos, lado="tech"):
     corpo += secao("estrela", "Destaques", destaques, dados, precos, f"{raiz(lado)}ofertas/", "destaques", lado=lado)
     if lado == "tech":
         canal = do_canal(dados, precos, lado)
-        corpo += secao("play", "Recomendados no canal", canal[:POR_SECAO], dados, precos, f"{raiz(lado)}recomendados/", "canal", len(canal), lado)
+        corpo += secao("play", "Recomendados no canal", canal[:POR_SECAO], dados, precos, f"{raiz(lado)}recomendados/", "do-canal", len(canal), lado)
     for c in cats_do_lado(dados, lado):
         pids = escolhidos(da_categoria(c, dados), dados, precos, 999, lado)
         # na página inicial só uma vitrine de cada categoria; o resto fica na página dela
