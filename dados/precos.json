@@ -120651,26 +120651,14 @@
  "mop-spray-360-800ml": {
   "historico": [
    {
-    "data": "2026-12-18",
-    "preco": 69.43
-   },
-   {
-    "data": "2026-12-19",
-    "preco": 69.43
-   },
-   {
-    "data": "2026-12-20",
-    "preco": 69.43
-   },
-   {
-    "data": "2026-12-21",
-    "preco": 69.43
+    "data": "2026-12-24",
+    "preco": 50.54
    }
   ],
-  "disponivel": false,
+  "disponivel": true,
   "preco_original": null,
-  "fonte": "pagina",
-  "atualizado": "2026-12-21T12:43:25"
+  "atualizado": "2026-12-24T09:40:14",
+  "fonte": "pagina"
  },
  "antena-digital-interna-cabo-longo-base-magnetica": {
   "historico": [
