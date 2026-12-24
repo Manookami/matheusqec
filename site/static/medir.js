@@ -17,6 +17,7 @@
     if (s) return s.dataset.secao;
     return document.querySelector('[data-busca-pagina]') ? 'busca' : 'lista';
   }
+  var dentro = 0;
   function clique(e) {
     if (e.defaultPrevented || (e.type === 'auxclick' && e.button !== 1)) return; // banner do lado só gira, não abre
     var a = perto(e.target, 'a,button,summary'); if (!a) return;
@@ -31,6 +32,7 @@
     if (perto(a, '.pts')) return m.ev('botao', { v: 'Trocou o banner' });
     if (a.classList.contains('vai')) return m.ev('botao', { v: 'Seta da fileira', o: lugar(a) });
     if (a.tagName === 'A' && /youtube\.com|youtu\.be/.test(a.href)) return m.ev('botao', { v: 'Ver o canal' }, true);
+    if (a.tagName === 'A' && a.host === location.host) dentro = Date.now(); // vai pra outra página do próprio site
     if (a.tagName === 'A' && a.host === location.host) return m.ev('nav', {
       i: a.pathname, v: a.classList.contains('ver') ? 'Ver todos' : txt(a),
       o: perto(a, '.cats') ? 'topo' : perto(a, '.menu') ? 'menu' : a.classList.contains('ver') ? 'ver-todos' : 'link' }, true);
@@ -59,7 +61,7 @@
   });
 
   // tempo na página (só com ela aberta na tela) e até onde desceu
-  var t0 = document.hidden ? 0 : Date.now(), soma = 0, fundo = 0, enviado = 0;
+  var t0 = document.hidden ? 0 : Date.now(), soma = 0, fundo = Math.min(100, Math.round(100 * innerHeight / document.documentElement.scrollHeight)), enviado = 0;
   addEventListener('scroll', function () {
     var d = document.documentElement; fundo = Math.max(fundo, Math.min(100, Math.round(100 * (scrollY + innerHeight) / d.scrollHeight)));
   }, { passive: true });
@@ -67,7 +69,8 @@
     if (t0) { soma += Date.now() - t0; t0 = 0; }
     var s = Math.round(soma / 1000);
     if (s > enviado) { m.ev('saida', { v: String(Math.min(s - enviado, 3600)), o: String(fundo) }); enviado = s; }
-    m.manda();
+    // trocando de página dentro do site o navegador descarta o envio: guarda e a próxima página manda
+    Date.now() - dentro < 5000 ? m.fica() : m.manda();
   }
   document.addEventListener('visibilitychange', function () { document.hidden ? pausa() : t0 = t0 || Date.now(); });
   addEventListener('pagehide', pausa);
