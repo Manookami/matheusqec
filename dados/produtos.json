@@ -297,7 +297,8 @@
    "videos": [],
    "busca": "celular samsung galaxy a26 5g 256gb 8gb ram camera de 50mp ip67",
    "vendidos": 50000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "redmi-note-13-4g-dual-sim": {
    "nome": "Redmi Note 13 4G Dual SIM 256GB Preto 8 GB RAM",
@@ -349,8 +350,7 @@
    "videos": [],
    "busca": "samsung galaxy s24 fe 8gb ram 256gb rom 5g grafite",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smartphone-samsung-galaxy-a36-5g-128gb": {
    "nome": "Smartphone Samsung Galaxy A36 5g 128gb 6gb Ram Câmera Tripla De Até 50mp Selfie De 12mp",
@@ -514,7 +514,8 @@
    "videos": [],
    "busca": "apple iphone 16 256 gb preto distribuidor autorizado",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "apple-iphone-15-128-gb-azul": {
    "nome": "Apple iPhone 15 (128 GB) - Azul - Distribuidor Autorizado",
@@ -525,8 +526,7 @@
    "videos": [],
    "busca": "apple iphone 15 128 gb azul distribuidor autorizado",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "apple-iphone-16-128-gb-ultramarine": {
    "nome": "Apple iPhone 16 (128 GB) - Ultramarine - Distribuidor Autorizado",
@@ -707,8 +707,7 @@
    "videos": [],
    "busca": "samsung galaxy a55 5g dual sim 256 gb azul escuro 8 gb",
    "vendidos": 10000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "samsung-galaxy-a34-5g-256-gb": {
    "nome": "Samsung Galaxy A34 5G 256 GB preto 8 GB RAM",
@@ -742,8 +741,7 @@
    "videos": [],
    "busca": "smartphone moto g75 5g 256gb vegan leather cor azul motorola",
    "vendidos": 10000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "motorola-edge-40-neo-5g-dual": {
    "nome": "Motorola Edge 40 Neo 5G Dual SIM 256 GB Black beauty 8 GB RAM",
@@ -1298,7 +1296,8 @@
    "videos": [],
    "busca": "apple iphone 15 128 gb cor rosa",
    "vendidos": 1000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "smartphone-realme-c75-5g-256gb-8gb": {
    "nome": "Smartphone Realme C75 5g 256gb 8gb Ram Dual Sim",
@@ -1520,7 +1519,8 @@
    "videos": [],
    "busca": "smart tv profissional lg 43 full hd processador a5 ger6 ai alexa",
    "vendidos": 50000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smart-tv-aiwa-43-android-full": {
    "nome": "Smart TV AIWA 43” Android Full HD Borda Ultrafina HDR10 Dolby Áudio AWS-TV-43-BL-02-A",
@@ -1631,8 +1631,7 @@
    "videos": [],
    "busca": "smart tv profissional 4k 43 lg uhd 43au801 processador 7 ai ger8",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smart-tv-lg-uhd-ai-ua75": {
    "nome": "Smart TV LG UHD AI UA75 43 polegadas HDR10 Pro Processador α7 AI Ger8 webOS 25",
@@ -2357,7 +2356,8 @@
    "videos": [],
    "busca": "notebook gamer acer nitro v anv15 51 57ws intel core i5 13420h",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-gamer-lenovo-loq-e-15iax9e": {
    "nome": "Notebook Gamer Lenovo LOQ-e 15iax9e Intel Core i5-12450hx 16gb 512gb Ssd Rtx 3050 Windows",
@@ -2416,8 +2416,7 @@
    "videos": [],
    "busca": "notebook lenovo ideapad slim 3 15irh10 intel core i5 13420h 16gb 512gb",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-lenovo-ideapad-1-15iru7-intel": {
    "nome": "Notebook Lenovo Ideapad 1 15iru7 Intel Core i3-1315u 8gb 256gb Ssd Windows 11 15.6 -",
@@ -3482,8 +3481,7 @@
    "videos": [],
    "busca": "samsung galaxy tab a9 64 gb 4 gb de ram prateado",
    "vendidos": 1000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "tablet-samsung-galaxy-tab-s11-5g": {
    "nome": "Tablet Samsung, Galaxy Tab S11 5G, Galaxy AI, S Pen, 256GB, 12GB RAM, Tela imersiva de",
@@ -4252,7 +4250,8 @@
    "videos": [],
    "busca": "samsung galaxy watch5 bt 40mm cinza escuro cor da caixa cinza escuro",
    "vendidos": 1000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "apple-watch-se-3-gps-caixa": {
    "nome": "Apple Watch SE 3 GPS • Caixa estelar de alumínio – 40 mm • Pulseira esportiva estelar – P/",
@@ -5148,8 +5147,7 @@
    "videos": [],
    "busca": "pokemon pokopia ns2",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "nintendo-switch-oled-64gb-controle-azul": {
    "nome": "Nintendo Switch OLED 64GB - Controle Azul e vermelho neon",
@@ -7429,7 +7427,8 @@
    "ml": "https://www.mercadolivre.com.br/p/MLB19951450",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_703588-MLA114453366637_072026-F.jpg",
    "busca": "tomada inteligente smart plug alexa",
-   "atalho": "plug"
+   "atalho": "plug",
+   "afiliado_errado": true
   },
   "lampada-inteligente-tapo-l530e": {
    "nome": "Lâmpada Inteligente Wi-Fi TP-Link Tapo L530E Colorida",
@@ -8026,7 +8025,8 @@
    "afiliado": "https://meli.la/1KbmUuD",
    "ml": "https://www.mercadolivre.com.br/p/MLB22636671",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_661869-MLA95974857684_102025-F.jpg",
-   "busca": "smart fita led wi fi rgb positivo casa inteligente"
+   "busca": "smart fita led wi fi rgb positivo casa inteligente",
+   "afiliado_errado": true
   },
   "lampada-led-10w-rgb-inteligente-wi-fi-smart-color-elgin": {
    "nome": "Lâmpada Led 10W RGB Inteligente Wi-Fi Smart Color Elgin",
@@ -8332,7 +8332,8 @@
    "atalho": "ac180p",
    "videos": [
     "casa-estacao-energia"
-   ]
+   ],
+   "afiliado_errado": true
   },
   "repetidor-mercusys-me10": {
    "nome": "Repetidor de Sinal Mercusys ME10 Wi-Fi 300 Mbps",
@@ -8845,7 +8846,8 @@
    "videos": [],
    "busca": "apple iphone duo 1 tb",
    "ordem_apple": 3,
-   "preco_apple": 26499
+   "preco_apple": 26499,
+   "afiliado_errado": true
   },
   "apple-iphone-18-pro-256-gb": {
    "nome": "iPhone 18 Pro 256 GB",
@@ -8986,7 +8988,8 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_739019-MLA95656293708_102025-O.webp",
    "videos": [],
    "busca": "apple iphone 17 pro max 256 gb",
-   "ordem_apple": 18
+   "ordem_apple": 18,
+   "afiliado_errado": true
   },
   "apple-iphone-17e-512-gb": {
    "nome": "iPhone 17e 512 GB",
@@ -9149,7 +9152,8 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_790795-MLA116765173211_082026-O.webp",
    "videos": [],
    "busca": "apple mac mini m5 pro 512 gb",
-   "ordem_apple": 40
+   "ordem_apple": 40,
+   "afiliado_errado": true
   },
   "apple-mac-studio-m5-ultra-96-gb": {
    "nome": "Mac Studio (M5 Ultra, 96 GB)",
@@ -9297,7 +9301,8 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_743696-MLA95833138383_102025-O.webp",
    "videos": [],
    "busca": "apple magic keyboard ipad air 11 teclado",
-   "ordem_apple": 54
+   "ordem_apple": 54,
+   "afiliado_errado": true
   },
   "apple-watch-se-3-40-mm-gps": {
    "nome": "Apple Watch SE 3 (40 mm, GPS)",
