@@ -1,6 +1,6 @@
 (function(){try{
 var L=localStorage,S=sessionStorage,N=navigator,q=new URLSearchParams(location.search);
-if(q.has('eu'))L.setItem('qec_eu',q.get('eu')==='0'?'':'1');
+if(q.has('eu')){var k=q.get('eu')==='0';L.setItem('qec_eu',k?'':'1');addEventListener('load',function(){alert(k?'As visitas deste navegador voltaram a ser contadas.':'Pronto: as visitas deste navegador não são mais contadas.')})}
 if(location.hostname!=='matheusqec.com.br'||L.getItem('qec_eu')||N.webdriver||N.globalPrivacyControl)return;
 var id=function(){var a=crypto.getRandomValues(new Uint8Array(10)),s='';for(var i=0;i<10;i++)s+=('0'+a[i].toString(16)).slice(-2);return s};
 var u=L.getItem('qec_u');if(!u)L.setItem('qec_u',u=id());
