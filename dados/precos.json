@@ -16699,188 +16699,15 @@
  "smartphone-motorola-edge-70-fusion-5g": {
   "historico": [
    {
-    "data": "2026-10-27",
-    "preco": 2159
-   },
-   {
-    "data": "2026-11-06",
-    "preco": 2159
-   },
-   {
-    "data": "2026-11-07",
-    "preco": 2399
-   },
-   {
-    "data": "2026-11-08",
-    "preco": 2399
-   },
-   {
-    "data": "2026-11-09",
-    "preco": 2399
-   },
-   {
-    "data": "2026-11-10",
-    "preco": 2399
-   },
-   {
-    "data": "2026-11-11",
-    "preco": 2199
-   },
-   {
-    "data": "2026-11-12",
-    "preco": 2329.9
-   },
-   {
-    "data": "2026-11-13",
-    "preco": 2480.9
-   },
-   {
-    "data": "2026-11-14",
-    "preco": 2199
-   },
-   {
-    "data": "2026-11-15",
-    "preco": 2199
-   },
-   {
-    "data": "2026-11-16",
-    "preco": 2199
-   },
-   {
-    "data": "2026-11-17",
-    "preco": 2199
-   },
-   {
-    "data": "2026-11-18",
-    "preco": 2099
-   },
-   {
-    "data": "2026-11-19",
-    "preco": 2199
-   },
-   {
-    "data": "2026-11-20",
-    "preco": 2199
-   },
-   {
-    "data": "2026-11-21",
-    "preco": 2557
-   },
-   {
-    "data": "2026-11-24",
-    "preco": 1979.0
-   },
-   {
-    "data": "2026-11-25",
-    "preco": 1979.0
-   },
-   {
-    "data": "2026-11-26",
-    "preco": 1889.0
-   },
-   {
-    "data": "2026-11-27",
-    "preco": 1799.0
-   },
-   {
-    "data": "2026-11-28",
-    "preco": 2329.0
-   },
-   {
-    "data": "2026-11-29",
-    "preco": 1889.0
-   },
-   {
-    "data": "2026-11-30",
-    "preco": 1889.0
-   },
-   {
-    "data": "2026-12-01",
-    "preco": 2499.0
-   },
-   {
-    "data": "2026-12-02",
-    "preco": 1885.0
-   },
-   {
-    "data": "2026-12-03",
-    "preco": 1885.0
-   },
-   {
-    "data": "2026-12-04",
-    "preco": 1979.0
-   },
-   {
-    "data": "2026-12-05",
-    "preco": 1979.0
-   },
-   {
-    "data": "2026-12-06",
-    "preco": 1979.0
-   },
-   {
-    "data": "2026-12-07",
-    "preco": 1979.0
-   },
-   {
-    "data": "2026-12-08",
-    "preco": 2480.0
-   },
-   {
-    "data": "2026-12-09",
-    "preco": 2499.0
-   },
-   {
-    "data": "2026-12-10",
-    "preco": 2914.0
-   },
-   {
-    "data": "2026-12-11",
-    "preco": 3419.0
-   },
-   {
-    "data": "2026-12-12",
-    "preco": 2069.0
-   },
-   {
-    "data": "2026-12-13",
-    "preco": 2069.0
-   },
-   {
-    "data": "2026-12-14",
-    "preco": 2069.0
-   },
-   {
-    "data": "2026-12-15",
-    "preco": 3419.0
-   },
-   {
-    "data": "2026-12-16",
-    "preco": 3419.0
-   },
-   {
-    "data": "2026-12-17",
-    "preco": 2159.0
-   },
-   {
-    "data": "2026-12-18",
-    "preco": 2159.0
-   },
-   {
-    "data": "2026-12-19",
-    "preco": 2159.0
-   },
-   {
-    "data": "2026-12-22",
-    "preco": 2159.0
+    "data": "2026-12-24",
+    "preco": 1999.0
    }
   ],
-  "preco_original": null,
   "disponivel": true,
-  "atualizado": "2026-12-22T12:04:17",
-  "frete_gratis": true,
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_675745-MLA111332756891_052026-F.jpg",
-  "fonte": "pagina"
+  "preco_original": null,
+  "atualizado": "2026-12-24T09:01:46",
+  "fonte": "pagina",
+  "frete_gratis": true
  },
  "smartphone-motorola-moto-g67-5g-256gb": {
   "historico": [
@@ -108081,7 +107908,7 @@
     "preco": 3149.0
    }
   ],
-  "disponivel": true,
+  "disponivel": false,
   "frete_gratis": true,
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_660092-MLA110410356432_052026-F.jpg",
   "preco_original": null,
@@ -120752,7 +120579,7 @@
     "preco": 1390.0
    }
   ],
-  "disponivel": true,
+  "disponivel": false,
   "preco_original": null,
   "fonte": "pagina",
   "atualizado": "2026-12-19T12:43:04"
@@ -120840,7 +120667,7 @@
     "preco": 69.43
    }
   ],
-  "disponivel": true,
+  "disponivel": false,
   "preco_original": null,
   "fonte": "pagina",
   "atualizado": "2026-12-21T12:43:25"
