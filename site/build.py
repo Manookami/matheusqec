@@ -28,7 +28,9 @@ def versao(arquivo):
     return hashlib.md5((AQUI / "static" / arquivo).read_bytes()).hexdigest()[:8]
 
 
-VERSOES = {a: versao(a) for a in ("estilo.css", "loja.js")}
+VERSOES = {a: versao(a) for a in ("estilo.css", "loja.js", "medir.js")}
+# contagem anônima de visitas e cliques (painel-sites): vai dentro da página pra não atrasar o redirecionamento
+MEDIR = f'<script>{(AQUI / "static" / "medir-base.js").read_text(encoding="utf-8").strip()}</script>'
 VERSAO_BUSCA = {"v": ""}  # preenchida no main(), depois de montar static/busca.json
 BANNERS = json.loads((AQUI / "banners.json").read_text(encoding="utf-8"))
 
@@ -141,7 +143,7 @@ def cartao(pid, dados, precos, lado="tech"):
     busca = f"{prod['nome']} {prod.get('busca', '')}".lower()
     atributos = (f'data-busca="{e(busca)}" data-cat="{e(cat_no_lado(pid, dados, lado) or prod.get("categoria"))}" '
                  f'data-preco="{r["atual"] if r and not esgotado else ""}" data-desc="{pct}"')
-    return (f'<a class="card" href="{e(link_produto(pid, dados, precos))}" target="_blank" rel="sponsored nofollow noopener" {atributos}>'
+    return (f'<a class="card" href="{e(link_produto(pid, dados, precos))}" target="_blank" rel="sponsored nofollow noopener" data-p="{e(pid)}" {atributos}>'
             f'<div class="foto"><img src="{e(imagem(pid, dados, precos))}" alt="" loading="lazy" width="300" height="300"></div>'
             f'{selo}<h3>{e(lado == "apple" and prod.get("nome_apple") or prod["nome"])}</h3><div class="val">{valor}</div><span class="bt">{"Ver ofertas" if esgotado else "Comprar"}</span></a>')
 
@@ -205,12 +207,15 @@ if (t === 'claro' || (t !== 'escuro' && !matchMedia('(prefers-color-scheme: dark
 {corpo if corpo.startswith("<main") else f'<main class="w">{corpo}</main>'}
 <footer class="rodape"><div class="w"><p><b>Qual Eu Compro?</b> · {e(descricao_do_lado(dados, lado))} <a {canal}>Ver o canal no YouTube</a></p>
 <p>Os botões levam ao Mercado Livre pelo link de afiliado do Matheus: se você comprar, ele ganha uma comissão e você não paga nada a mais.
-{conferido} O preço final é sempre o que aparece no Mercado Livre.{solto}</p></div></footer>
+{conferido} O preço final é sempre o que aparece no Mercado Livre.{solto}</p>
+<p><a href="/static/privacidade.html">Privacidade</a></p></div></footer>
 <dialog class="menu" aria-label="Menu"><div class="cab">{marca}<button class="redondo" type="button" data-fecha aria-label="Fechar">{ic("x", 22)}</button></div>
 <nav>{lista}<hr><a {canal} style="--n:{len(links)}">{ic("play", 23)}Ver o canal no YouTube</a></nav><h3>Tema do site</h3><div class="tema">{temas}</div></dialog>
 <dialog class="lupa" aria-label="Buscar" data-lado="{lado}" data-itens="/static/busca.json?v={VERSAO_BUSCA['v']}"><form action="{r}busca/" role="search">{ic("busca", 21)}<input type="search" name="q" placeholder="{dica}" aria-label="Buscar" autocomplete="off">
 <button type="button" class="redondo" data-fecha aria-label="Fechar">{ic("x", 21)}</button></form><div class="res" aria-live="polite"></div></dialog>
+{MEDIR}
 <script src="/static/loja.js?v={VERSOES['loja.js']}" defer></script>
+<script src="/static/medir.js?v={VERSOES['medir.js']}" defer></script>
 </body></html>"""
 
 
@@ -253,7 +258,7 @@ def slides(dados, precos, lado):
         elif pct and r["atual"] <= r["minimo"] and len(r["pontos"]) > 3:
             frase = "No menor preço que eu já vi"
         antes = f'<s>{"Na Apple" if oficial else "Era"} {reais(de)}</s>' if de else ""
-        out.append(f'<a class="slide" href="{e(link_produto(pid, dados, precos))}" target="_blank" rel="sponsored nofollow noopener"><div class="tx"><h2>{e(titulo)}</h2>'
+        out.append(f'<a class="slide" href="{e(link_produto(pid, dados, precos))}" target="_blank" rel="sponsored nofollow noopener" data-p="{e(pid)}" data-preco="{r["atual"]}"><div class="tx"><h2>{e(titulo)}</h2>'
                    f'<p>{e(frase)}</p><div class="ln"><span class="bp">{antes}<b>{valor_html(r["atual"])}</b></span><span class="bt">Comprar</span></div></div>'
                    f'<img class="prod" src="/static/recortes/{pid}.webp" alt="" {"fetchpriority=high" if i == 0 else "loading=lazy"}></a>')
     return out + [slide_marca(dados, lado)]
@@ -351,12 +356,12 @@ def gerar_recomendados(dados, precos):
 
 
 def json_busca(dados, precos):
-    """Lista enxuta para a busca da lupa: [nome, preço, foto, link, lados, palavras extras]."""
+    """Lista enxuta para a busca da lupa: [nome, preço, foto, link, lados, palavras extras, id]."""
     itens = []
     for pid in escolhidos(list(dados["produtos"]), dados, precos, 9999):
         p, v = dados["produtos"][pid], preco_hoje(pid, dados, precos)
         meus = " ".join(l for l in RAIZES if do_lado([pid], dados, l))
-        itens.append([p["nome"], reais(v) if v else "", imagem(pid, dados, precos), link_produto(pid, dados, precos), meus, p.get("busca", "")])
+        itens.append([p["nome"], reais(v) if v else "", imagem(pid, dados, precos), link_produto(pid, dados, precos), meus, p.get("busca", ""), pid])
     return json.dumps(itens, ensure_ascii=False, separators=(",", ":"))
 
 
@@ -514,6 +519,7 @@ def gerar_redirecionamento(pid, dados, precos):
     destino = link_produto(pid, dados, precos)
     nome = dados["produtos"][pid]["nome"]
     js = json.dumps(destino).replace("</", "<\\/")
+    pj, lj = json.dumps(pid), json.dumps(lado_do_produto(pid, dados))
     return f"""<!doctype html>
 <html lang="pt-BR"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -521,7 +527,8 @@ def gerar_redirecionamento(pid, dados, precos):
 <title>{e(nome)} · Mercado Livre</title>
 <meta property="og:title" content="{e(nome)} · Qual Eu Compro?"><meta property="og:image" content="{e(imagem(pid, dados, precos))}">
 <meta http-equiv="refresh" content="0;url={e(destino)}">
-<script>location.replace({js});</script>
+{MEDIR}
+<script>try{{qec.ev('atalho',{{i:{pj},l:{lj}}},true)}}catch(e){{}}location.replace({js});</script>
 <link rel="icon" href="/static/favicon.png">
 <style>body{{margin:0;min-height:100vh;display:grid;place-items:center;background:#071026;color:#f2f2f2;
 font:16px system-ui,sans-serif;text-align:center;padding:16px}}img{{width:96px;height:96px;border-radius:18px}}

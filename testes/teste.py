@@ -243,7 +243,7 @@ if "casa" in lado_cat.values():
 
 # ---- visual novo: busca da lupa, banners e sem emoji ----
 itens = json.loads((dist / "static" / "busca.json").read_text(encoding="utf-8"))
-confere(len(itens) == len(produtos["produtos"]) and all(len(i) == 6 and i[3].startswith("https://") for i in itens),
+confere(len(itens) == len(produtos["produtos"]) and all(len(i) == 7 and i[6] in produtos["produtos"] and i[3].startswith("https://") for i in itens),
         "busca da lupa tem todos os produtos, cada um com link")
 confere("/static/busca.json?v=" in home and 'busca.json?v="' not in home, "página aponta para a lista da busca com versão")
 topo = home.split("<main")[0] + "".join(re.findall(r"<h[12][^>]*>.*?</h[12]>", home))
@@ -254,6 +254,12 @@ banners = json.loads((RAIZ / "site" / "banners.json").read_text(encoding="utf-8"
 sem = [x[0] for l in ("tech", "casa", "apple") for x in banners[l]
        if x[0] not in produtos["produtos"] or not (RAIZ / "site" / "static" / "recortes" / f"{x[0]}.webp").exists()]
 confere(not sem, "todo banner tem produto no catálogo e foto recortada" + (f": {sem}" if sem else ""))
+
+# ---- contagem anônima ----
+ida = (dist / "a57" / "index.html").read_text(encoding="utf-8")
+confere("qec.ev('atalho'" in ida and ida.index("qec.ev('atalho'") < ida.index("location.replace(") and "try{qec" in ida,
+        "link curto conta o clique antes de sair, e uma falha na conta não segura o redirecionamento")
+confere(all(re.search(r'data-p="[^"]+"', c) for c in re.findall(r'<a class="card"[^>]*>', home)), "todo cartão diz qual é o produto")
 
 # todo link interno aponta para algo que existe
 quebrados = []

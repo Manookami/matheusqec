@@ -1,7 +1,7 @@
 # matheusqec.com.br — site do canal "Qual Eu Compro?"
 
-Vitrine com ~670 produtos (celulares, TVs, notebooks, tablets, vestíveis, videogames e achados gerais). Cada botão
-**Comprar** abre o link de afiliado (meli.la) do Matheus. O site não tem cadastro e não guarda dado de ninguém.
+Vitrine com ~840 produtos (celulares, TVs, notebooks, tablets, vestíveis, videogames e achados gerais). Cada botão
+**Comprar** abre o link de afiliado (meli.la) do Matheus. O site não tem cadastro. Visitas e cliques são contados de forma anônima (`site/static/medir*.js`) e só aparecem no painel privado, na pasta `painel-sites` do computador do Matheus (fora deste repositório).
 
 ## Como os preços se atualizam (segurança)
 

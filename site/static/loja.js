@@ -168,7 +168,7 @@
     itens = [];
     fetch(lupa.dataset.itens).then(function (r) { return r.json(); }).then(function (l) {
       var meu = lupa.dataset.lado;
-      itens = l.map(function (p) { return { n: p[0], p: p[1], img: p[2], u: p[3], meu: p[4].split(' ').indexOf(meu) >= 0, b: limpa(p[0] + ' ' + p[5]) }; });
+      itens = l.map(function (p) { return { n: p[0], p: p[1], img: p[2], u: p[3], meu: p[4].split(' ').indexOf(meu) >= 0, b: limpa(p[0] + ' ' + p[5]), id: p[6] }; });
       itens.sort(function (a, z) { return z.meu - a.meu; }); busca();
     }).catch(function () { itens = null; });
   }
@@ -179,7 +179,7 @@
     achou.slice(0, 12).forEach(function (x, i) {
       var a = document.createElement('a'), im = new Image(), s = document.createElement('span'), b = document.createElement('b');
       a.href = x.u; a.target = '_blank'; a.rel = 'sponsored nofollow noopener';
-      a.style.setProperty('--n', i); im.src = x.img; im.alt = ''; s.textContent = x.n; b.textContent = x.p; a.append(im, s, b); res.append(a);
+      a.dataset.p = x.id; a.style.setProperty('--n', i); im.src = x.img; im.alt = ''; s.textContent = x.n; b.textContent = x.p; a.append(im, s, b); res.append(a);
     });
     if (achou.length > 12) { var m = document.createElement('a'); m.className = 'mais'; m.href = $('form', lupa).getAttribute('action') + '?q=' + encodeURIComponent(campo.value.trim()); m.textContent = 'Ver os ' + achou.length + ' resultados'; res.append(m); }
     if (!achou.length) { var p = document.createElement('p'); p.textContent = 'Nenhum produto encontrado. Tente outra palavra.'; res.append(p); }
