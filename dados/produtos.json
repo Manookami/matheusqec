@@ -237,7 +237,8 @@
    "videos": [],
    "busca": "samsung galaxy a15 dual sim 4g 256gb azul escuro 8gb ram",
    "vendidos": 100000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "smartphone-samsung-galaxy-a06-4g-128gb": {
    "nome": "Smartphone Samsung Galaxy A06 4G 128GB 4GB RAM Dual Chip Câmera Traseira 50+2MP Frontal",
@@ -1392,8 +1393,7 @@
    "ml": "https://www.mercadolivre.com.br/p/MLB46477577",
    "videos": [],
    "busca": "redmi note 14 pro xiaomi",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_647453-MLA110189560928_052026-O.webp",
-   "afiliado_errado": true
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_647453-MLA110189560928_052026-O.webp"
   },
   "tv-aoc-50u7045": {
    "nome": "Smart TV AOC 50\" 4K Roku 50U7045",
@@ -1912,8 +1912,7 @@
    "videos": [],
    "busca": "smart tv 43 full hd aoc roku tv 43s5045 78g hdmi 1",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smart-tv-tcl-50-polegadas-qled": {
    "nome": "Smart TV TCL 50 Polegadas QLED 4K P7K WiFi Bluetooth Google TV HDR10+ Dolby Atmos Dolby",
@@ -3507,8 +3506,7 @@
    "videos": [],
    "busca": "tablet multilaser barbie infantil m8 nb434 wi fi 4 64gb cor rosa",
    "vendidos": 500,
-   "nota": 4.7,
-   "afiliado_errado": true
+   "nota": 4.7
   },
   "apple-ipad-11-geracao-a16-wi": {
    "nome": "Apple iPad 11 Geração A16 Wi-fi 128gb",
@@ -3954,7 +3952,8 @@
    "videos": [],
    "busca": "fone de ouvido in ear sem fio jbl wave buds tws jblwbuds",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "fones-de-ouvido-true-wireless-jbl": {
    "nome": "Fones De Ouvido True Wireless Jbl Wave Buds Branco",
@@ -8651,7 +8650,8 @@
    "busca": "climatizador britania bcl08a",
    "vendidos": 1000,
    "nota": 4.6,
-   "atalho": "bcl08"
+   "atalho": "bcl08",
+   "afiliado_errado": true
   },
   "climatizador-wap-clima-control-digital": {
    "nome": "Climatizador WAP Clima Control Digital 8,5 L 100 W",
@@ -9387,7 +9387,8 @@
    "videos": [],
    "busca": "apple watch ultra 4 49 mm cellular",
    "ordem_apple": 62,
-   "preco_apple": 10499
+   "preco_apple": 10499,
+   "afiliado_errado": true
   },
   "apple-watch-ultra-3-49-mm-cellular": {
    "nome": "Apple Watch Ultra 3 (49 mm, Cellular)",
