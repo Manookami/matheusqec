@@ -237,8 +237,7 @@
    "videos": [],
    "busca": "samsung galaxy a15 dual sim 4g 256gb azul escuro 8gb ram",
    "vendidos": 100000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "smartphone-samsung-galaxy-a06-4g-128gb": {
    "nome": "Smartphone Samsung Galaxy A06 4G 128GB 4GB RAM Dual Chip Câmera Traseira 50+2MP Frontal",
@@ -872,7 +871,8 @@
    "videos": [],
    "busca": "realme c55 dual sim 256 gb sunshower 8 gb ram",
    "vendidos": 10000,
-   "nota": 4.7
+   "nota": 4.7,
+   "afiliado_errado": true
   },
   "realme-c53-dual-sim-128-gb": {
    "nome": "Realme C53 Dual SIM 128 GB Champion gold 6 GB RAM",
@@ -1251,7 +1251,8 @@
    "nota": 4.9,
    "apple": "iphone",
    "nome_apple": "iPhone 17 Pro Max 512 GB",
-   "ordem_apple": 19
+   "ordem_apple": 19,
+   "afiliado_errado": true
   },
   "iphone-17-512-gb-preto-distribuidor": {
    "nome": "iPhone 17 512 GB - Preto - Distribuidor Autorizado",
@@ -1301,7 +1302,8 @@
    "videos": [],
    "busca": "apple iphone 15 128 gb cor rosa",
    "vendidos": 1000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "smartphone-realme-c75-5g-256gb-8gb": {
    "nome": "Smartphone Realme C75 5g 256gb 8gb Ram Dual Sim",
@@ -1346,7 +1348,8 @@
    "videos": [
     "iphone-17e"
    ],
-   "busca": "iphone 16 apple"
+   "busca": "iphone 16 apple",
+   "afiliado_errado": true
   },
   "iphone-15": {
    "nome": "Apple iPhone 15 128GB",
@@ -1879,7 +1882,8 @@
    "videos": [],
    "busca": "smart tv philips 43 full hd 43pfg6910 78 wi fi",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "smart-tv-philips-50-4k-50pug7300": {
    "nome": "Smart Tv Philips 50 4k 50pug7300 Comando De Voz Bluetooth",
@@ -2602,7 +2606,8 @@
    "videos": [],
    "busca": "notebook asus vivobook 15 intel core i5 1334u 16gb ram 1tb ssd",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-15-6-acer-aspire-go-2": {
    "nome": "Notebook 15.6\" Acer Aspire Go com Tela Full HD Processador Intel Core i5 de 13ª Geração",
@@ -2657,8 +2662,7 @@
    "videos": [],
    "busca": "notebook inspiron i15 i1300 a80p i7 16gb 1tb w11 preto dell",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-samsung-galaxy-book-go-snapdragon": {
    "nome": "Notebook Samsung Galaxy Book Go Snapdragon 7c Kryo 468 Octa-core 4GB RAM 128GB SSD 14\"",
@@ -3506,7 +3510,8 @@
    "videos": [],
    "busca": "tablet multilaser barbie infantil m8 nb434 wi fi 4 64gb cor rosa",
    "vendidos": 500,
-   "nota": 4.7
+   "nota": 4.7,
+   "afiliado_errado": true
   },
   "apple-ipad-11-geracao-a16-wi": {
    "nome": "Apple iPad 11 Geração A16 Wi-fi 128gb",
@@ -3999,7 +4004,8 @@
    "videos": [],
    "busca": "samsung galaxy buds 3 pro cinza",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "fone-de-ouvido-bluetooth-samsung-galaxy": {
    "nome": "Fone de Ouvido Bluetooth Samsung Galaxy Buds 2 com Cancelamento de Ruído Preto",
@@ -4914,7 +4920,8 @@
    "videos": [],
    "busca": "super smash bros ultimate nintendo switch midia fisica",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "mario-kart-8-deluxe-switch-midia": {
    "nome": "Mario Kart 8 Deluxe Switch Midia Fisica",
@@ -6588,7 +6595,8 @@
    "videos": [],
    "busca": "escova dental eletrica infantil funny brush nico unicornio com refil extra ampulheta",
    "vendidos": 10000,
-   "nota": 4.7
+   "nota": 4.7,
+   "afiliado_errado": true
   },
   "robo-aspirador-de-po-wap-robot": {
    "nome": "Robô Aspirador de Pó WAP ROBOT W90 PÉROLA Automático 3 em 1",
@@ -6750,7 +6758,8 @@
    "videos": [],
    "busca": "alexa amazon echo dot 5a geracao bluetooth portugues bi volt azul",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "echo-dot-5-geracao-assistente-virtual": {
    "nome": "Echo Dot 5ª Geração Assistente Virtual Alexa Branco Amazon",
@@ -7421,7 +7430,8 @@
     "casa-presentes-natal",
     "casa-compraria-de-novo",
     "casa-nao-vale-mais-2027"
-   ]
+   ],
+   "afiliado_errado": true
   },
   "tomada-inteligente-positivo-10a": {
    "nome": "Smart Plug Wi-Fi Positivo Casa Inteligente 10A",
@@ -7842,7 +7852,8 @@
    "videos": [
     "casa-ventilador-de-teto"
    ],
-   "atalho": "airesinv"
+   "atalho": "airesinv",
+   "afiliado_errado": true
   },
   "ventilador-de-teto-ventisol-mistral-inverter-led-3-pas-com-c": {
    "nome": "Ventilador De Teto Ventisol Mistral Inverter Led 3 Pás Com Controle Remoto",
@@ -7862,7 +7873,8 @@
    "atalho": "turbotech",
    "videos": [
     "casa-ventiladores"
-   ]
+   ],
+   "afiliado_errado": true
   },
   "ventilador-de-coluna-oscilante-60cm-ventisol-new": {
    "nome": "Ventilador De Coluna Oscilante 60cm Ventisol New",
@@ -8849,7 +8861,8 @@
    "videos": [],
    "busca": "apple iphone duo 1 tb",
    "ordem_apple": 3,
-   "preco_apple": 26499
+   "preco_apple": 26499,
+   "afiliado_errado": true
   },
   "apple-iphone-18-pro-256-gb": {
    "nome": "iPhone 18 Pro 256 GB",
@@ -8980,7 +8993,8 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_703919-MLA96100970363_102025-O.webp",
    "videos": [],
    "busca": "apple iphone 17 pro 256 gb",
-   "ordem_apple": 15
+   "ordem_apple": 15,
+   "afiliado_errado": true
   },
   "apple-iphone-17-pro-max-256-gb": {
    "nome": "iPhone 17 Pro Max 256 GB",
@@ -9175,7 +9189,8 @@
    "videos": [],
    "busca": "apple studio display 27 vidro padrao",
    "ordem_apple": 42,
-   "preco_apple": 18999
+   "preco_apple": 18999,
+   "afiliado_errado": true
   },
   "apple-ipad-a16-11-128-gb": {
    "nome": "iPad A16 11\" 128 GB",
@@ -9292,7 +9307,8 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_988614-MLA96090120983_102025-O.webp",
    "videos": [],
    "busca": "apple pencil pro caneta",
-   "ordem_apple": 53
+   "ordem_apple": 53,
+   "afiliado_errado": true
   },
   "apple-magic-keyboard-ipad-air-11-teclado": {
    "nome": "Magic Keyboard iPad Air 11\" (teclado)",
@@ -9482,7 +9498,8 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_614668-MLA95881697757_102025-O.webp",
    "videos": [],
    "busca": "apple homepod mini azul",
-   "ordem_apple": 71
+   "ordem_apple": 71,
+   "afiliado_errado": true
   },
   "apple-airtag-2": {
    "nome": "AirTag 2",
