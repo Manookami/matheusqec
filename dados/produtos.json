@@ -871,8 +871,7 @@
    "videos": [],
    "busca": "realme c55 dual sim 256 gb sunshower 8 gb ram",
    "vendidos": 10000,
-   "nota": 4.7,
-   "afiliado_errado": true
+   "nota": 4.7
   },
   "realme-c53-dual-sim-128-gb": {
    "nome": "Realme C53 Dual SIM 128 GB Champion gold 6 GB RAM",
@@ -1019,8 +1018,7 @@
    "videos": [],
    "busca": "smartphone motorola moto g86 5g moto buds 256gb 8gb ram 16gb ram",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "celular-xiaomi-poco-x8-pro-12gb": {
    "nome": "Celular Xiaomi Poco X8 Pro 12gb+12gb Ram 512gb Rom Dual Sim 6.59 Amoled Dimensity 8500",
@@ -1144,8 +1142,7 @@
    "videos": [],
    "busca": "xiaomi redmi 13c dual sim 256 gb midnight black 4 gb ram",
    "vendidos": 5000,
-   "nota": 4.7,
-   "afiliado_errado": true
+   "nota": 4.7
   },
   "realme-c53-dual-sim-256-gb": {
    "nome": "Realme C53 Dual SIM 256 GB Champion Gold 8 GB RAM",
@@ -1348,8 +1345,7 @@
    "videos": [
     "iphone-17e"
    ],
-   "busca": "iphone 16 apple",
-   "afiliado_errado": true
+   "busca": "iphone 16 apple"
   },
   "iphone-15": {
    "nome": "Apple iPhone 15 128GB",
@@ -1396,7 +1392,8 @@
    "ml": "https://www.mercadolivre.com.br/p/MLB46477577",
    "videos": [],
    "busca": "redmi note 14 pro xiaomi",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_647453-MLA110189560928_052026-O.webp"
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_647453-MLA110189560928_052026-O.webp",
+   "afiliado_errado": true
   },
   "tv-aoc-50u7045": {
    "nome": "Smart TV AOC 50\" 4K Roku 50U7045",
@@ -1916,7 +1913,8 @@
    "videos": [],
    "busca": "smart tv 43 full hd aoc roku tv 43s5045 78g hdmi 1",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smart-tv-tcl-50-polegadas-qled": {
    "nome": "Smart TV TCL 50 Polegadas QLED 4K P7K WiFi Bluetooth Google TV HDR10+ Dolby Atmos Dolby",
@@ -3138,7 +3136,8 @@
    "ml": "https://www.mercadolivre.com.br/notebook-gamer-156-nitro-v-15-processador-intel-core-i9-placa-de-video-nvidia-geforce-rtx-4060-memoria-ram-de-16gb-ddr5-ssd-de-512gb-tela-ips-full-hd-de-165hz-windows-11/p/MLB52361455",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_606666-MLA118254793335_092026-O.webp",
    "videos": [],
-   "busca": "notebook gamer acer nitro v15 rtx"
+   "busca": "notebook gamer acer nitro v15 rtx",
+   "afiliado_errado": true
   },
   "tablet-samsung-galaxy-tab-a11-128gb": {
    "nome": "Tablet Samsung Galaxy Tab A11+, 128gb, 6gb Ram, Tela De 11 , Câmera Traseira 8mp, Wifi,",
@@ -3388,7 +3387,8 @@
    "videos": [],
    "busca": "tablet xiaomi pad 7 tela de 3 2 mil e 11 2",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "tablet-infantil-nb413-mickey-4gb-64gb": {
    "nome": "Tablet Infantil Nb413 Mickey 4gb 64gb 7 Android 13 Multi",
@@ -3488,7 +3488,8 @@
    "videos": [],
    "busca": "samsung galaxy tab a9 64 gb 4 gb de ram prateado",
    "vendidos": 1000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "tablet-samsung-galaxy-tab-s11-5g": {
    "nome": "Tablet Samsung, Galaxy Tab S11 5G, Galaxy AI, S Pen, 256GB, 12GB RAM, Tela imersiva de",
@@ -3510,8 +3511,7 @@
    "videos": [],
    "busca": "tablet multilaser barbie infantil m8 nb434 wi fi 4 64gb cor rosa",
    "vendidos": 500,
-   "nota": 4.7,
-   "afiliado_errado": true
+   "nota": 4.7
   },
   "apple-ipad-11-geracao-a16-wi": {
    "nome": "Apple iPad 11 Geração A16 Wi-fi 128gb",
@@ -3858,7 +3858,8 @@
    "videos": [],
    "busca": "smartwatch amazfit gts 4 mini 1 65 a2176 black",
    "vendidos": 10000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "xiaomi-smart-band-mi-band-9": {
    "nome": "Xiaomi Smart Band Mi Band 9 Active Relógio Preto Lisa",
@@ -4247,7 +4248,8 @@
    "videos": [],
    "busca": "smartwatch galaxy watch6 classic lte 47mm grafite samsung desenho da pulseira liso",
    "vendidos": 1000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "samsung-galaxy-watch5-bt-40mm-cinza": {
    "nome": "Samsung Galaxy Watch5 Bt 40mm Cinza Escuro Cor da caixa Cinza-escuro Cor da pulseira Cinza",
@@ -4920,8 +4922,7 @@
    "videos": [],
    "busca": "super smash bros ultimate nintendo switch midia fisica",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "mario-kart-8-deluxe-switch-midia": {
    "nome": "Mario Kart 8 Deluxe Switch Midia Fisica",
@@ -6758,8 +6759,7 @@
    "videos": [],
    "busca": "alexa amazon echo dot 5a geracao bluetooth portugues bi volt azul",
    "vendidos": 10000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "echo-dot-5-geracao-assistente-virtual": {
    "nome": "Echo Dot 5ª Geração Assistente Virtual Alexa Branco Amazon",
@@ -7130,7 +7130,8 @@
     "xiaomi-comprar-fugir",
     "xiaomi-ficou-cara"
    ],
-   "busca": "poco f8 pro"
+   "busca": "poco f8 pro",
+   "afiliado_errado": true
   },
   "ar-condicionado-elgin-eco-inverter-iii-12000": {
    "nome": "Ar-condicionado Elgin Eco Inverter III Wi-Fi 12.000 BTUs Frio 220V",
@@ -7286,7 +7287,8 @@
    "videos": [
     "casa-climatizadores",
     "casa-climatizador-sem-saber"
-   ]
+   ],
+   "afiliado_errado": true
   },
   "robo-aspirador-xiaomi-h40": {
    "nome": "Robô Aspirador Xiaomi Robot Vacuum H40 com Base Autoesvaziante",
@@ -7430,8 +7432,7 @@
     "casa-presentes-natal",
     "casa-compraria-de-novo",
     "casa-nao-vale-mais-2027"
-   ],
-   "afiliado_errado": true
+   ]
   },
   "tomada-inteligente-positivo-10a": {
    "nome": "Smart Plug Wi-Fi Positivo Casa Inteligente 10A",
@@ -7471,7 +7472,8 @@
    "ml": "https://www.mercadolivre.com.br/p/MLB53999261",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_669197-MLA105501646150_012026-F.jpg",
    "busca": "controle universal infravermelho alexa ar condicionado",
-   "atalho": "controle"
+   "atalho": "controle",
+   "afiliado_errado": true
   },
   "air-fryer-philco-paf55b-redstone": {
    "nome": "Air Fryer Philco PAF55B 5,5 L Redstone",
@@ -7651,8 +7653,7 @@
    "afiliado": "https://meli.la/25WuUJj",
    "ml": "https://www.mercadolivre.com.br/p/MLB75041717",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_975474-MLA114224278473_072026-F.jpg",
-   "busca": "micro ondas philco 33l 1400w limpa facil pmo39e",
-   "afiliado_errado": true
+   "busca": "micro ondas philco 33l 1400w limpa facil pmo39e"
   },
   "batedeira-planetaria-mondial-700w-bp-03-p": {
    "nome": "Batedeira Planetária Mondial 700W BP-03-P",
@@ -7852,8 +7853,7 @@
    "videos": [
     "casa-ventilador-de-teto"
    ],
-   "atalho": "airesinv",
-   "afiliado_errado": true
+   "atalho": "airesinv"
   },
   "ventilador-de-teto-ventisol-mistral-inverter-led-3-pas-com-c": {
    "nome": "Ventilador De Teto Ventisol Mistral Inverter Led 3 Pás Com Controle Remoto",
@@ -8346,8 +8346,7 @@
    "atalho": "ac180p",
    "videos": [
     "casa-estacao-energia"
-   ],
-   "afiliado_errado": true
+   ]
   },
   "repetidor-mercusys-me10": {
    "nome": "Repetidor de Sinal Mercusys ME10 Wi-Fi 300 Mbps",
@@ -8395,7 +8394,8 @@
    "atalho": "me60x",
    "videos": [
     "casa-repetidor-wifi"
-   ]
+   ],
+   "afiliado_errado": true
   },
   "mesh-tp-link-deco-m5-kit-2": {
    "nome": "Sistema Mesh TP-Link Deco M5 AC1300 Kit com 2",
@@ -8662,8 +8662,7 @@
    "busca": "climatizador britania bcl08a",
    "vendidos": 1000,
    "nota": 4.6,
-   "atalho": "bcl08",
-   "afiliado_errado": true
+   "atalho": "bcl08"
   },
   "climatizador-wap-clima-control-digital": {
    "nome": "Climatizador WAP Clima Control Digital 8,5 L 100 W",
@@ -8861,8 +8860,7 @@
    "videos": [],
    "busca": "apple iphone duo 1 tb",
    "ordem_apple": 3,
-   "preco_apple": 26499,
-   "afiliado_errado": true
+   "preco_apple": 26499
   },
   "apple-iphone-18-pro-256-gb": {
    "nome": "iPhone 18 Pro 256 GB",
@@ -9108,7 +9106,8 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_896346-MLA108121578839_032026-O.webp",
    "videos": [],
    "busca": "apple macbook air 15 m5 512 gb",
-   "ordem_apple": 33
+   "ordem_apple": 33,
+   "afiliado_errado": true
   },
   "apple-macbook-air-15-m5-24-gb-1-tb": {
    "nome": "MacBook Air 15\" (M5, 24 GB, 1 TB)",
@@ -9212,7 +9211,8 @@
    "videos": [],
    "busca": "apple ipad a16 11 256 gb",
    "ordem_apple": 44,
-   "preco_apple": 6699
+   "preco_apple": 6699,
+   "afiliado_errado": true
   },
   "apple-ipad-air-11-128-gb": {
    "nome": "iPad Air 11\" 128 GB",
@@ -9569,8 +9569,7 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_781594-MLA116259636906_092026-O.webp",
    "videos": [],
    "busca": "apple capa techwoven iphone 18 pro",
-   "ordem_apple": 78,
-   "afiliado_errado": true
+   "ordem_apple": 78
   },
   "apple-magic-keyboard-branco": {
    "nome": "Magic Keyboard (branco)",
