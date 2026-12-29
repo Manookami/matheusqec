@@ -79,7 +79,8 @@
     "o-que-comprar-13",
     "os-celulares-mais-resistentes-de-2026",
     "melhores-celulares-de-2026",
-    "preco-justo-samsung-2027"
+    "preco-justo-samsung-2027",
+    "celulares-pra-fugir-2027"
    ],
    "busca": "samsung galaxy a57 5g 128gb",
    "historico_inicial": [
@@ -226,7 +227,8 @@
     "celulares-pra-comprar-e-pra-fugir",
     "celulares-pra-uber-99-ifood",
     "melhores-celulares-de-2026",
-    "preco-justo-samsung-2027"
+    "preco-justo-samsung-2027",
+    "celulares-pra-fugir-2027"
    ],
    "busca": "smartphone samsung galaxy a17 8gb 256gb 50mp 6 7",
    "vendidos": 100000,
@@ -354,7 +356,8 @@
     "galaxy-s23-ultra-usado-em-2026",
     "galaxy-s27-ou-s26",
     "melhores-celulares-de-2026",
-    "preco-justo-samsung-2027"
+    "preco-justo-samsung-2027",
+    "celulares-pra-fugir-2027"
    ],
    "busca": "celular samsung galaxy s25 fe 5g 128gb 8gb ram camera tripla de",
    "vendidos": 10000,
@@ -949,7 +952,8 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_620533-MLA114207542675_072026-O.webp",
    "videos": [
     "a57-vs-edge70-fusion",
-    "nao-compre-samsung"
+    "nao-compre-samsung",
+    "celulares-pra-fugir-2027"
    ],
    "busca": "celular samsung galaxy a57 5g 256gb 8gb ram recursos ai azul escuro",
    "vendidos": 5000,
@@ -1403,7 +1407,8 @@
     "o-que-comprar-13",
     "os-celulares-mais-resistentes-de-2026",
     "melhores-celulares-de-2026",
-    "preco-justo-samsung-2027"
+    "preco-justo-samsung-2027",
+    "celulares-pra-fugir-2027"
    ],
    "busca": "samsung galaxy a36"
   },
@@ -10209,6 +10214,10 @@
   "preco-justo-samsung-2027": {
    "titulo": "Preço Justo de Cada Samsung em 2027 (Não Pague Mais que Isso)",
    "url": "https://youtu.be/Yel0Qglwc70"
+  },
+  "celulares-pra-fugir-2027": {
+   "titulo": "5 Celulares pra FUGIR em 2027 (e o que Comprar no Lugar)",
+   "url": "https://youtu.be/OUiMRfwY344"
   }
  }
 }
