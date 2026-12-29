@@ -144,7 +144,8 @@
     "celular-pais-avos",
     "celulares-pra-comprar-e-pra-fugir",
     "os-celulares-mais-resistentes-de-2026",
-    "ganhou-um-motorola-10-truques-que"
+    "ganhou-um-motorola-10-truques-que",
+    "celulares-pra-uber-99-ifood"
    ],
    "busca": "moto g86"
   },
@@ -211,7 +212,8 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_781103-MLA99983064831_112025-O.webp",
    "videos": [
     "celular-pais-avos",
-    "celulares-pra-comprar-e-pra-fugir"
+    "celulares-pra-comprar-e-pra-fugir",
+    "celulares-pra-uber-99-ifood"
    ],
    "busca": "smartphone samsung galaxy a17 8gb 256gb 50mp 6 7",
    "vendidos": 100000,
@@ -416,7 +418,8 @@
     "ate-2000-comprar-fugir",
     "celular-pais-avos",
     "os-celulares-mais-resistentes-de-2026",
-    "ganhou-um-motorola-10-truques-que"
+    "ganhou-um-motorola-10-truques-que",
+    "celulares-pra-uber-99-ifood"
    ],
    "busca": "smartphone motorola moto g56 5g 256gb 8gb ram 8gb ram boost camera",
    "vendidos": 10000,
@@ -6999,7 +7002,8 @@
     "poco-m8-pro",
     "redmi-note-15-vs-pro",
     "xiaomi-comprar-fugir",
-    "os-celulares-com-a-maior-bateria"
+    "os-celulares-com-a-maior-bateria",
+    "celulares-pra-uber-99-ifood"
    ],
    "busca": "poco m8 pro"
   },
@@ -7105,7 +7109,8 @@
    "videos": [
     "xiaomi-comprar-fugir",
     "ate-2000-comprar-fugir",
-    "os-celulares-com-a-maior-bateria"
+    "os-celulares-com-a-maior-bateria",
+    "celulares-pra-uber-99-ifood"
    ],
    "busca": "redmi note 15 4g"
   },
@@ -10167,6 +10172,10 @@
    "url": "https://youtu.be/V3X96rGBfPU",
    "lado": "casa",
    "aba": "Ventilador de teto"
+  },
+  "celulares-pra-uber-99-ifood": {
+   "titulo": "Os Melhores Celulares pra Uber, 99 e iFood em 2027",
+   "url": "https://youtu.be/J_QvR8iO-4g"
   }
  }
 }
