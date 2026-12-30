@@ -1007,7 +1007,8 @@
    "videos": [],
    "busca": "motorola moto g86 5g dual sim 256 gb 8 gb de ram",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "celular-smartphone-realme-c73-128gb-4gb": {
    "nome": "Celular Smartphone Realme C73 128gb 4gb Ram Dual Sim 120hz 6000mAh Violeta",
@@ -1299,7 +1300,8 @@
    "nota": 4.9,
    "apple": "iphone",
    "nome_apple": "iPhone 17 Pro 512 GB",
-   "ordem_apple": 16
+   "ordem_apple": 16,
+   "afiliado_errado": true
   },
   "iphone-16e-128-gb-preto": {
    "nome": "iPhone 16e (128 GB) - Preto",
@@ -1796,8 +1798,7 @@
    "videos": [],
    "busca": "smart tv tcl 55 polegadas qled 4k p7k wifi bluetooth google tv",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smart-tv-samsung-led-55-lh55befh4ggxzd": {
    "nome": "Smart Tv Samsung Led 55 Lh55befh4ggxzd Led Crystal Processor 4k Uhd Tizen 110v/220v",
@@ -2548,8 +2549,7 @@
    "videos": [],
    "busca": "notebook dell inspiron i15 i1300 a60p 15 6 i5 16gb 1tb w11",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-dell-inspiron-i15-i1300-a30p": {
    "nome": "Notebook Dell Inspiron I15-i1300-a30p 15.6 I5 8gb 512gb W11 Preto",
@@ -2644,7 +2644,8 @@
    "videos": [],
    "busca": "notebook 15 6 acer aspire go com tela full hd processador intel",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "notebook-acer-aspire-go-15-ag15-2": {
    "nome": "Notebook Acer Aspire Go 15 Ag15-51p-55ll Intel Core I5-1334u 15.3 8gb 256gb Ssd Windows",
@@ -3006,7 +3007,8 @@
    "videos": [],
    "busca": "notebook samsung galaxy book6 16 copilot pc windows 11 home ultra 7",
    "vendidos": 100,
-   "nota": 4.4
+   "nota": 4.4,
+   "afiliado_errado": true
   },
   "notebook-samsung-galaxy-book4-np750xgj-kg5br": {
    "nome": "Notebook Samsung Galaxy Book4 Np750xgj-kg5br Intel Core I3",
@@ -3628,7 +3630,8 @@
    "ml": "https://www.mercadolivre.com.br/tablet-samsung-galaxy-tab-a9-wi-fi-64gb-4gb-ram-tela-11-grafite-sm-x210nzaazto/p/MLB29687357",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_669379-MLA95704100626_102025-O.webp",
    "videos": [],
-   "busca": "samsung galaxy tab a9 plus tablet"
+   "busca": "samsung galaxy tab a9 plus tablet",
+   "afiliado_errado": true
   },
   "redmi-pad-2": {
    "nome": "Xiaomi Redmi Pad 2 256GB",
@@ -4022,7 +4025,8 @@
    ],
    "busca": "fone de ouvido galaxy buds fe grafite",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "samsung-galaxy-buds-3-pro-cinza": {
    "nome": "Samsung Galaxy Buds 3 Pro cinza",
@@ -7276,7 +7280,8 @@
    "videos": [
     "casa-climatizadores",
     "casa-climatizador-sem-saber"
-   ]
+   ],
+   "afiliado_errado": true
   },
   "climatizador-ventisol-clin16": {
    "nome": "Climatizador Ventisol CLIN16 16 L 130 W",
@@ -7305,7 +7310,8 @@
     "casa-climatizadores",
     "casa-clima-ou-ar",
     "casa-climatizador-sem-saber"
-   ]
+   ],
+   "afiliado_errado": true
   },
   "climatizador-ventisol-cli45-pro": {
    "nome": "Climatizador Industrial Ventisol CLI45 Pro 45 L 210 W",
@@ -7318,8 +7324,7 @@
    "videos": [
     "casa-climatizadores",
     "casa-climatizador-sem-saber"
-   ],
-   "afiliado_errado": true
+   ]
   },
   "robo-aspirador-xiaomi-h40": {
    "nome": "Robô Aspirador Xiaomi Robot Vacuum H40 com Base Autoesvaziante",
@@ -7591,8 +7596,7 @@
    "afiliado": "https://meli.la/2MDLFmb",
    "ml": "https://www.mercadolivre.com.br/p/MLB46014457",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_601803-MLA99525724096_122025-F.jpg",
-   "busca": "aspirador de po turbo cycle hepa ap 41 bli 1550w mondial",
-   "afiliado_errado": true
+   "busca": "aspirador de po turbo cycle hepa ap 41 bli 1550w mondial"
   },
   "aspirador-de-agua-e-po-wap-gtw-10-compacto-1400w-10-litros-a": {
    "nome": "Aspirador De Água e Pó Wap Gtw 10 Compacto 1400w 10 Litros Amarelo",
@@ -7616,8 +7620,7 @@
    "afiliado": "https://meli.la/26GZe36",
    "ml": "https://www.mercadolivre.com.br/p/MLB69328684",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_650927-MLA120371414079_102026-F.jpg",
-   "busca": "lavadora de alta pressao aqua power mondial preto 1400w lap",
-   "afiliado_errado": true
+   "busca": "lavadora de alta pressao aqua power mondial preto 1400w lap"
   },
   "lavadora-de-alta-pressao-karcher-k5-2100-psi-380l-h-1900w-mo": {
    "nome": "Lavadora de Alta Pressão Kärcher K5 2100 PSI 380L/h 1900W Motor Indução",
@@ -7684,7 +7687,8 @@
    "afiliado": "https://meli.la/25WuUJj",
    "ml": "https://www.mercadolivre.com.br/p/MLB75041717",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_975474-MLA114224278473_072026-F.jpg",
-   "busca": "micro ondas philco 33l 1400w limpa facil pmo39e"
+   "busca": "micro ondas philco 33l 1400w limpa facil pmo39e",
+   "afiliado_errado": true
   },
   "batedeira-planetaria-mondial-700w-bp-03-p": {
    "nome": "Batedeira Planetária Mondial 700W BP-03-P",
@@ -7904,8 +7908,7 @@
    "atalho": "turbotech",
    "videos": [
     "casa-ventiladores"
-   ],
-   "afiliado_errado": true
+   ]
   },
   "ventilador-de-coluna-oscilante-60cm-ventisol-new": {
    "nome": "Ventilador De Coluna Oscilante 60cm Ventisol New",
@@ -8070,8 +8073,7 @@
    "afiliado": "https://meli.la/1KbmUuD",
    "ml": "https://www.mercadolivre.com.br/p/MLB22636671",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_661869-MLA95974857684_102025-F.jpg",
-   "busca": "smart fita led wi fi rgb positivo casa inteligente",
-   "afiliado_errado": true
+   "busca": "smart fita led wi fi rgb positivo casa inteligente"
   },
   "lampada-led-10w-rgb-inteligente-wi-fi-smart-color-elgin": {
    "nome": "Lâmpada Led 10W RGB Inteligente Wi-Fi Smart Color Elgin",
@@ -8279,7 +8281,8 @@
    "atalho": "moment",
    "videos": [
     "casa-chuveiro"
-   ]
+   ],
+   "afiliado_errado": true
   },
   "chuveiro-lorenzetti-loren-shower-eletronico": {
    "nome": "Chuveiro Lorenzetti Loren Shower Ultra Eletrônico 6.800 W",
@@ -9096,7 +9099,8 @@
    "videos": [],
    "busca": "apple macbook neo 13 a18 pro 256 gb",
    "ordem_apple": 29,
-   "preco_apple": 8499
+   "preco_apple": 8499,
+   "afiliado_errado": true
   },
   "apple-macbook-neo-13-a18-pro-512-gb": {
    "nome": "MacBook Neo 13\" (A18 Pro, 512 GB)",
@@ -9242,8 +9246,7 @@
    "videos": [],
    "busca": "apple ipad a16 11 256 gb",
    "ordem_apple": 44,
-   "preco_apple": 6699,
-   "afiliado_errado": true
+   "preco_apple": 6699
   },
   "apple-ipad-air-11-128-gb": {
    "nome": "iPad Air 11\" 128 GB",
@@ -9296,7 +9299,8 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_634879-MLA116702652747_082026-O.webp",
    "videos": [],
    "busca": "apple ipad mini a17 pro 128 gb",
-   "ordem_apple": 49
+   "ordem_apple": 49,
+   "afiliado_errado": true
   },
   "apple-ipad-mini-a17-pro-256-gb": {
    "nome": "iPad mini A17 Pro 256 GB",
@@ -9600,7 +9604,8 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_781594-MLA116259636906_092026-O.webp",
    "videos": [],
    "busca": "apple capa techwoven iphone 18 pro",
-   "ordem_apple": 78
+   "ordem_apple": 78,
+   "afiliado_errado": true
   },
   "apple-magic-keyboard-branco": {
    "nome": "Magic Keyboard (branco)",

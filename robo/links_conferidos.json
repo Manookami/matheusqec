@@ -371,8 +371,8 @@
  },
  "motorola-moto-g86-5g-dual-sim": {
   "url": "https://meli.la/1k7bNbZ",
-  "titulo": "Motorola Moto G86 5g Dual Sim 256 Gb 8 Gb de RAM, azul. 5200 mAh, Gorilla Glass 7i, certificação militar, submersível Ip69. - R$ 2.025",
-  "parecido": 1.0
+  "titulo": "",
+  "parecido": 0.0
  },
  "celular-smartphone-realme-c73-128gb-4gb": {
   "url": "https://meli.la/1EAH3xV",
@@ -491,8 +491,8 @@
  },
  "iphone-17-pro-512gb-azul-profundo": {
   "url": "https://meli.la/16oh6La",
-  "titulo": "iPhone 17 Pro 512GB - Azul-profundo - Distribuidor Autorizado - R$ 9.311",
-  "parecido": 1.0
+  "titulo": "",
+  "parecido": 0.0
  },
  "iphone-16e-128-gb-preto": {
   "url": "https://meli.la/2S9rWV3",
@@ -706,8 +706,8 @@
  },
  "smart-tv-tcl-55-polegadas-qled": {
   "url": "https://meli.la/2BDrQ35",
-  "titulo": "",
-  "parecido": 0.0
+  "titulo": "Smart TV TCL 55 Polegadas QLED 4K P7K WiFi Bluetooth Google TV HDR10+ Dolby Atmos Dolby Vision 55P7K - R$ 2.799",
+  "parecido": 1.0
  },
  "smart-tv-samsung-led-55-lh55befh4ggxzd": {
   "url": "https://meli.la/26AeaLg",
@@ -1011,7 +1011,7 @@
  },
  "notebook-samsung-galaxy-book-go-windows": {
   "url": "https://meli.la/1bEavEV",
-  "titulo": "Notebook Samsung Galaxy Book Go, Windows 11 Home, Snapdragon® 7c, 4gb, 128gb Ufs, 14&#x27;&#x27; Full Hd Led, 1.38kg Com Copilot Integrado - R$ 2.236",
+  "titulo": "Notebook Samsung Galaxy Book Go, Windows 11 Home, Snapdragon® 7c, 4gb, 128gb Ufs, 14&#x27;&#x27; Full Hd Led, 1.38kg Com Copilot Integrado - R$ 2.725",
   "parecido": 1.0
  },
  "notebook-positivo-vision-c15m-minitela-celeron": {
@@ -1041,8 +1041,8 @@
  },
  "notebook-dell-inspiron-i15-i1300-a30p": {
   "url": "https://meli.la/2bMLwfr",
-  "titulo": "Notebook Dell preto - R$ 5.299",
-  "parecido": 0.1
+  "titulo": "",
+  "parecido": 0.0
  },
  "notebook-dell-dc15-i51334u-a50-15": {
   "url": "https://meli.la/1RMgZRi",
@@ -1076,8 +1076,8 @@
  },
  "notebook-15-6-acer-aspire-go-2": {
   "url": "https://meli.la/1Fgj4vX",
-  "titulo": "Notebook Acer Aspire Go 15 com Processador Intel Core i5 13ª Geração 8GB de Memória RAM DDR5 Armazenamento 512GB SSD Tela 15.6&quot; Full HD Windows 11 AG15-71P-58MD - R$ 3.898",
-  "parecido": 1.0
+  "titulo": "",
+  "parecido": 0.0
  },
  "notebook-acer-aspire-go-15-ag15-2": {
   "url": "https://meli.la/1RSp7PN",
@@ -1236,8 +1236,8 @@
  },
  "notebook-samsung-galaxy-book6-16-copilot": {
   "url": "https://meli.la/2YcRqBJ",
-  "titulo": "Notebook Samsung Galaxy Book6 16&quot; Copilot+ PC, Windows 11 Home,Intel Core Ultra 7, 32GB, 1TB SSD, 1.74 kg - R$ 9.099",
-  "parecido": 1.0
+  "titulo": "",
+  "parecido": 0.0
  },
  "notebook-samsung-galaxy-book4-np750xgj-kg5br": {
   "url": "https://meli.la/1yt714Y",
@@ -1511,8 +1511,8 @@
  },
  "galaxy-tab-a9-plus": {
   "url": "https://meli.la/2dSCppn",
-  "titulo": "Tablet Samsung Galaxy Tab A9+ de 11&quot; Wi-Fi 64 GB Grafite - R$ 1.842",
-  "parecido": 0.8
+  "titulo": "",
+  "parecido": 0.0
  },
  "redmi-pad-2": {
   "url": "https://meli.la/2Ayv3iR",
@@ -1531,7 +1531,7 @@
  },
  "fone-de-ouvido-headphone-dapon-h02d": {
   "url": "https://meli.la/1HehAUn",
-  "titulo": "Fone de Ouvido Bluetooth Dapon H02D,Modo Sem Fio e P2 3,5mm, Dobrável, Almofadas Macias,Microfone Integrado, Controle no Fone, Carregamento Tipo-C Preto - R$ 69",
+  "titulo": "Fone de Ouvido Bluetooth Dapon H02D,Modo Sem Fio e P2 3,5mm, Dobrável, Almofadas Macias,Microfone Integrado, Controle no Fone, Carregamento Tipo-C Preto - R$ 70,36",
   "parecido": 0.43
  },
  "fone-bluetooth-samsung-galaxy-buds-core": {
@@ -1681,8 +1681,8 @@
  },
  "fone-de-ouvido-galaxy-buds-fe": {
   "url": "https://meli.la/1n2tb4s",
-  "titulo": "Fone de Ouvido Galaxy Buds FE Grafite - R$ 599",
-  "parecido": 1.0
+  "titulo": "",
+  "parecido": 0.0
  },
  "samsung-galaxy-buds-3-pro-cinza": {
   "url": "https://meli.la/2aT3cmu",
@@ -2206,7 +2206,7 @@
  },
  "nintendo-switch-console-nsha07776101fgr-32gb-console": {
   "url": "https://meli.la/2r2gYrk",
-  "titulo": "Console Nintendo Switch Neon + Mario Wonder + 3 meses online preto - R$ 1.574",
+  "titulo": "Console Nintendo Switch Neon + Mario Wonder + 3 meses online preto - R$ 1.749",
   "parecido": 0.4
  },
  "microsoft-xbox-series-s-512gb-kit": {
@@ -3081,8 +3081,8 @@
  },
  "climatizador-philco-pcl10qf": {
   "url": "https://meli.la/2GAwwVZ",
-  "titulo": "Climatizador De Ar Quente E Frio Display Touch 5 Em 1 Philco Cor Branco - R$ 1.550",
-  "parecido": 0.8
+  "titulo": "",
+  "parecido": 0.0
  },
  "climatizador-ventisol-clin16": {
   "url": "https://meli.la/18nzFfs",
@@ -3091,13 +3091,13 @@
  },
  "climatizador-ventisol-clin35-pro": {
   "url": "https://meli.la/2qjspEi",
-  "titulo": "Climatizador portátil frio Ventisol CLIN35 PRO branco/cinza - R$ 1.014",
-  "parecido": 0.8
+  "titulo": "",
+  "parecido": 0.0
  },
  "climatizador-ventisol-cli45-pro": {
   "url": "https://meli.la/1YCdDoJ",
-  "titulo": "",
-  "parecido": 0.0
+  "titulo": "Climatizador Industrial Cli45 Pro2-01 45l 210w Ventisol Cor Branco - R$ 1.452",
+  "parecido": 0.57
  },
  "robo-aspirador-xiaomi-h40": {
   "url": "https://meli.la/2dwjTao",
@@ -3586,8 +3586,8 @@
  },
  "chuveiro-zagonel-moment": {
   "url": "https://meli.la/2TMJh1Q",
-  "titulo": "Chuveiro Ducha Eletrônica Zagonel Moment 7500W Branco - R$ 122",
-  "parecido": 0.6
+  "titulo": "Ducha Eletrônica Zagonel Moment 7500W Branca Temperatura Progressiva - R$ 113",
+  "parecido": 0.4
  },
  "chuveiro-lorenzetti-loren-shower-eletronico": {
   "url": "https://meli.la/2VMJMvq",
@@ -3941,8 +3941,8 @@
  },
  "apple-macbook-neo-13-a18-pro-256-gb": {
   "url": "https://meli.la/2z6BNjS",
-  "titulo": "MacBook Neo de 13 polegadas: Chip A18 Pro, CPU de 6 núcleos, GPU de 5 núcleos, 256GB - Prateado - Distribuidor Autorizado - R$ 6.614",
-  "parecido": 0.83
+  "titulo": "",
+  "parecido": 0.0
  },
  "apple-macbook-neo-13-a18-pro-512-gb": {
   "url": "https://meli.la/1oJFhpN",
@@ -4036,8 +4036,8 @@
  },
  "apple-ipad-mini-a17-pro-128-gb": {
   "url": "https://meli.la/2rjcF3v",
-  "titulo": "Apple iPad Mini A17 Pro, Wi-fi (sem Cellular), 128 Gb Azul - Distribuidor Autorizado - R$ 6.305",
-  "parecido": 1.0
+  "titulo": "",
+  "parecido": 0.0
  },
  "apple-ipad-mini-a17-pro-256-gb": {
   "url": "https://meli.la/2xiKisk",
