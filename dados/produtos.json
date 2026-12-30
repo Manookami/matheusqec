@@ -1418,12 +1418,11 @@
    "nome": "Redmi Note 14 Pro 5G 256GB",
    "categoria": "celulares",
    "atalho": "redmi14pro",
-   "afiliado": "https://meli.la/1xtjGca",
-   "ml": "https://www.mercadolivre.com.br/p/MLB46477577",
+   "afiliado": "https://meli.la/2JRA96j",
+   "ml": "https://www.mercadolivre.com.br/p/MLB61494642",
    "videos": [],
    "busca": "redmi note 14 pro xiaomi",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_647453-MLA110189560928_052026-O.webp",
-   "afiliado_errado": true
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_650617-MLA99488816356_112025-O.webp"
   },
   "tv-aoc-50u7045": {
    "nome": "Smart TV AOC 50\" 4K Roku 50U7045",
@@ -1465,15 +1464,13 @@
    "nome": "Smart TV Samsung 50\" 4K U8600F",
    "categoria": "tvs",
    "atalho": "tv-samsung",
-   "afiliado": "https://meli.la/1ZE3DqF",
-   "ml": "https://www.mercadolivre.com.br/smart-tv-u8600f-crystal-uhd-4k-50-2025-preto-samsung/up/MLBU3687836767",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_982119-MLB101923349782_122025-O.webp",
+   "afiliado": "https://meli.la/1ZdiPA1",
+   "ml": "https://www.mercadolivre.com.br/p/MLB50114846",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_934005-MLA110473970565_042026-O.webp",
    "videos": [
     "tvs50"
    ],
-   "busca": "smart tv samsung 50 u8600f",
-   "item": "MLB6087356290",
-   "afiliado_errado": true
+   "busca": "smart tv samsung 50 u8600f"
   },
   "tv-tcl-50p7k": {
    "nome": "Smart TV TCL 50\" QLED 4K 50P7K",
@@ -3162,12 +3159,11 @@
    "nome": "Acer Nitro V15 i9 RTX 4060 (gamer)",
    "categoria": "notebooks",
    "atalho": "nitro",
-   "afiliado": "https://meli.la/1N2uNo5",
-   "ml": "https://www.mercadolivre.com.br/notebook-gamer-156-nitro-v-15-processador-intel-core-i9-placa-de-video-nvidia-geforce-rtx-4060-memoria-ram-de-16gb-ddr5-ssd-de-512gb-tela-ips-full-hd-de-165hz-windows-11/p/MLB52361455",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_606666-MLA118254793335_092026-O.webp",
+   "afiliado": "https://meli.la/1pvixxo",
+   "ml": "https://www.mercadolivre.com.br/p/MLB46514886",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_887040-MLA82770467139_022025-O.webp",
    "videos": [],
-   "busca": "notebook gamer acer nitro v15 rtx",
-   "afiliado_errado": true
+   "busca": "notebook gamer acer nitro v15 rtx"
   },
   "tablet-samsung-galaxy-tab-a11-128gb": {
    "nome": "Tablet Samsung Galaxy Tab A11+, 128gb, 6gb Ram, Tela De 11 , Câmera Traseira 8mp, Wifi,",
@@ -5102,16 +5098,15 @@
   "nintendo-switch-lite-32gb-standard-azul": {
    "nome": "Nintendo Switch Lite 32GB Standard Azul",
    "categoria": "videogames",
-   "afiliado": "https://meli.la/2wzD9d4",
-   "ml": "https://www.mercadolivre.com.br/nintendo-switch-lite-32gb-standard-azul/p/MLB17974763",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_743607-MLA99448480554_112025-O.webp",
+   "afiliado": "https://meli.la/1CtPnJp",
+   "ml": "https://www.mercadolivre.com.br/p/MLB40199765",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_750146-MLA99972052003_112025-O.webp",
    "videos": [
     "presentes-natal"
    ],
    "busca": "nintendo switch lite 32gb standard azul",
    "vendidos": 5000,
    "nota": 4.9,
-   "afiliado_errado": true,
    "atalho": "switchlite"
   },
   "controle-sem-fio-dualsense-edge-midnight": {
@@ -9666,6 +9661,156 @@
    "videos": [],
    "busca": "apple tv 4k 3a geracao 64 gb",
    "ordem_apple": 84
+  },
+  "carregador-motorola-turbopower-68w": {
+   "nome": "Carregador Motorola TurboPower 68 W com cabo",
+   "categoria": "gerais",
+   "afiliado": "https://meli.la/1aY6gRr",
+   "ml": "https://www.mercadolivre.com.br/p/MLB24038528",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_930264-MLA118694581654_102026-O.webp",
+   "busca": "carregador motorola turbopower 68 w com cabo",
+   "atalho": "turbo68",
+   "videos": []
+  },
+  "moto-tag-2": {
+   "nome": "Moto Tag 2, localizador da Motorola",
+   "categoria": "gerais",
+   "afiliado": "https://meli.la/18jjgum",
+   "ml": "https://www.mercadolivre.com.br/p/MLB65982269",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_983719-MLA107665687489_022026-O.webp",
+   "busca": "moto tag 2 localizador da motorola",
+   "atalho": "mototag",
+   "videos": []
+  },
+  "carregador-xiaomi-hypercharge-120w": {
+   "nome": "Carregador Xiaomi Hypercharge 120 W com cabo",
+   "categoria": "gerais",
+   "afiliado": "https://meli.la/2rQ5W2D",
+   "ml": "https://www.mercadolivre.com.br/up/MLBU3858676878",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_691177-MLB108252991512_032026-O.webp",
+   "busca": "carregador xiaomi hypercharge 120 w com cabo",
+   "atalho": "xiaomi120",
+   "videos": []
+  },
+  "cabo-xiaomi-usb-c-120w": {
+   "nome": "Cabo Xiaomi USB-A para USB-C até 120 W",
+   "categoria": "gerais",
+   "afiliado": "https://meli.la/1QGHscj",
+   "ml": "https://www.mercadolivre.com.br/up/MLBU1168964774",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_656901-MLB91973435114_092025-O.webp",
+   "busca": "cabo xiaomi usba para usbc até 120 w",
+   "atalho": "caboxiaomi",
+   "videos": []
+  },
+  "capa-pelicula-edge-60-fusion": {
+   "nome": "Capa e película para Motorola Edge 60 Fusion",
+   "categoria": "gerais",
+   "afiliado": "https://meli.la/1jy2opj",
+   "ml": "https://www.mercadolivre.com.br/up/MLBU3395461013",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_700736-MLB117690364778_102026-O.webp",
+   "busca": "capa e película para motorola edge 60 fusion",
+   "atalho": "capaedge60fusion",
+   "videos": []
+  },
+  "capa-pelicula-edge-60": {
+   "nome": "Capa e película para Motorola Edge 60",
+   "categoria": "gerais",
+   "afiliado": "https://meli.la/2Ymemws",
+   "ml": "https://www.mercadolivre.com.br/up/MLBU3459414021",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_999227-MLB94040346113_102025-O.webp",
+   "busca": "capa e película para motorola edge 60",
+   "atalho": "capaedge60",
+   "videos": []
+  },
+  "capa-pelicula-edge-60-pro": {
+   "nome": "Capa e película para Moto Edge 60 Pro",
+   "categoria": "gerais",
+   "afiliado": "https://meli.la/1kpNLrt",
+   "ml": "https://www.mercadolivre.com.br/up/MLBU3332139575",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_675706-MLB95848593715_102025-O.webp",
+   "busca": "capa e película para moto edge 60 pro",
+   "atalho": "capaedge60pro",
+   "videos": []
+  },
+  "capa-pelicula-redmi-note-15-4g": {
+   "nome": "Capa e película para Redmi Note 15 4G",
+   "categoria": "gerais",
+   "afiliado": "https://meli.la/17z4KWB",
+   "ml": "https://www.mercadolivre.com.br/up/MLBU3661396609",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_706402-MLB100344481688_122025-O.webp",
+   "busca": "capa e película para redmi note 15 4g",
+   "atalho": "capanote154g",
+   "videos": []
+  },
+  "capa-pelicula-redmi-note-15-5g": {
+   "nome": "Capa e película para Redmi Note 15 5G e Poco M8 5G",
+   "categoria": "gerais",
+   "afiliado": "https://meli.la/2ooZqEZ",
+   "ml": "https://www.mercadolivre.com.br/up/MLBU4225348679",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_842514-MLB114208997109_072026-O.webp",
+   "busca": "capa e película para redmi note 15 5g e poco m8 5g",
+   "atalho": "capanote155g",
+   "videos": []
+  },
+  "capa-pelicula-redmi-note-15-pro": {
+   "nome": "Capa e película para Redmi Note 15 Pro 5G",
+   "categoria": "gerais",
+   "afiliado": "https://meli.la/1uqSmeA",
+   "ml": "https://www.mercadolivre.com.br/up/MLBU3669379972",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_889393-MLB120856908510_112026-O.webp",
+   "busca": "capa e película para redmi note 15 pro 5g",
+   "atalho": "capanote15pro",
+   "videos": []
+  },
+  "ar-condicionado-elgin-eco-inverter-iii-18-000-btus-frio": {
+   "nome": "Ar-condicionado Elgin Eco Inverter III 18.000 BTUs Frio",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/33Z2SHA",
+   "ml": "https://www.mercadolivre.com.br/up/MLBU5746234871",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_741677-MLB120740508795_112026-O.webp",
+   "busca": "arcondicionado elgin eco inverter iii 18000 btus frio",
+   "atalho": "elgin18",
+   "videos": []
+  },
+  "ar-condicionado-philco-pac18000ifm15-18-000-btus-frio": {
+   "nome": "Ar-condicionado Philco PAC18000IFM15 18.000 BTUs Frio",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/2y6je4X",
+   "ml": "https://www.mercadolivre.com.br/p/MLB63424166",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_969816-MLA101682329890_122025-O.webp",
+   "busca": "arcondicionado philco pac18000ifm15 18000 btus frio",
+   "atalho": "philco18",
+   "videos": []
+  },
+  "ar-condicionado-agratto-liv-18-000-btus-frio": {
+   "nome": "Ar-condicionado Agratto Liv 18.000 BTUs Frio",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/34mS687",
+   "ml": "https://www.mercadolivre.com.br/p/MLB37953028",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_787335-MLA99457412316_112025-O.webp",
+   "busca": "arcondicionado agratto liv 18000 btus frio",
+   "atalho": "agratto18",
+   "videos": []
+  },
+  "ar-condicionado-gree-g-classic-18-000-btus-frio": {
+   "nome": "Ar-condicionado Gree G-Classic Inverter 18.000 BTUs Frio",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/2nFCsPw",
+   "ml": "https://www.mercadolivre.com.br/p/MLB38448937",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_780137-MLA100024457183_122025-O.webp",
+   "busca": "arcondicionado gree gclassic inverter 18000 btus frio",
+   "atalho": "gclassic18",
+   "videos": []
+  },
+  "climatizador-wap-air-fresh-4-em-1": {
+   "nome": "Climatizador WAP Air Fresh 4 em 1 220 V",
+   "categoria": "ar-e-clima",
+   "afiliado": "https://meli.la/1LMNFjH",
+   "ml": "https://www.mercadolivre.com.br/p/MLB62253167",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_672808-MLA114182352430_082026-O.webp",
+   "busca": "climatizador wap air fresh 4 em 1 220 v",
+   "atalho": "airfresh",
+   "videos": []
   }
  },
  "paginas": [
