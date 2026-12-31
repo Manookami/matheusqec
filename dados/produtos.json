@@ -1007,8 +1007,7 @@
    "videos": [],
    "busca": "motorola moto g86 5g dual sim 256 gb 8 gb de ram",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "celular-smartphone-realme-c73-128gb-4gb": {
    "nome": "Celular Smartphone Realme C73 128gb 4gb Ram Dual Sim 120hz 6000mAh Violeta",
@@ -1167,7 +1166,8 @@
    "videos": [],
    "busca": "xiaomi redmi 13c dual sim 256 gb midnight black 4 gb ram",
    "vendidos": 5000,
-   "nota": 4.7
+   "nota": 4.7,
+   "afiliado_errado": true
   },
   "realme-c53-dual-sim-256-gb": {
    "nome": "Realme C53 Dual SIM 256 GB Champion Gold 8 GB RAM",
@@ -2080,7 +2080,8 @@
    "videos": [],
    "busca": "smart tv 65 crystal 65du7700 uhd 4k 2024 samsung",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "smart-tv-tcl-75-polegadas-qled": {
    "nome": "Smart TV TCL 75 Polegadas QLED 4K P7K WiFi Bluetooth Google TV HDR10+ Dolby Atmos Dolby",
@@ -2878,8 +2879,7 @@
    "videos": [],
    "busca": "notebook lenovo ideapad 1 amd ryzen 3 7320u 4gb 256gb ssd linux",
    "vendidos": 1000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "notebook-asus-vivobook-s-14-s5406sa": {
    "nome": "Notebook ASUS Vivobook S 14 S5406SA Copilot+ PC Intel Core Ultra 7 256 V 16GB RAM 512GB",
@@ -4021,8 +4021,7 @@
    ],
    "busca": "fone de ouvido galaxy buds fe grafite",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "samsung-galaxy-buds-3-pro-cinza": {
    "nome": "Samsung Galaxy Buds 3 Pro cinza",
@@ -4276,8 +4275,7 @@
    "videos": [],
    "busca": "smartwatch galaxy watch6 classic lte 47mm grafite samsung desenho da pulseira liso",
    "vendidos": 1000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "samsung-galaxy-watch5-bt-40mm-cinza": {
    "nome": "Samsung Galaxy Watch5 Bt 40mm Cinza Escuro Cor da caixa Cinza-escuro Cor da pulseira Cinza",
@@ -4370,8 +4368,7 @@
    "videos": [],
    "busca": "apple watch series 11 gps caixa preta brilhante de aluminio 42 mm",
    "vendidos": 100,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "controle-gamesir-g7-se-com-fio": {
    "nome": "Controle GameSir G7 SE com Fio para Xbox One Series S X PC Hall Effect Botões Mecânicos",
@@ -6543,8 +6540,7 @@
    "busca": "carregador power bank sem fio samsung de 25w 10 000 mah cor",
    "vendidos": 10000,
    "nota": 4.8,
-   "atalho": "pbsamsung",
-   "afiliado_errado": true
+   "atalho": "pbsamsung"
   },
   "power-bank-10000-mah-turbo-22": {
    "nome": "Power Bank 10000 mah Turbo 22.5w Carregador Portátil Display Digital Usb C Universal",
@@ -6623,8 +6619,7 @@
    "videos": [],
    "busca": "escova dental eletrica infantil funny brush nico unicornio com refil extra ampulheta",
    "vendidos": 10000,
-   "nota": 4.7,
-   "afiliado_errado": true
+   "nota": 4.7
   },
   "robo-aspirador-de-po-wap-robot": {
    "nome": "Robô Aspirador de Pó WAP ROBOT W90 PÉROLA Automático 3 em 1",
@@ -7319,7 +7314,8 @@
    "videos": [
     "casa-climatizadores",
     "casa-climatizador-sem-saber"
-   ]
+   ],
+   "afiliado_errado": true
   },
   "robo-aspirador-xiaomi-h40": {
    "nome": "Robô Aspirador Xiaomi Robot Vacuum H40 com Base Autoesvaziante",
@@ -8423,8 +8419,7 @@
    "atalho": "me60x",
    "videos": [
     "casa-repetidor-wifi"
-   ],
-   "afiliado_errado": true
+   ]
   },
   "mesh-tp-link-deco-m5-kit-2": {
    "nome": "Sistema Mesh TP-Link Deco M5 AC1300 Kit com 2",
@@ -8691,7 +8686,8 @@
    "busca": "climatizador britania bcl08a",
    "vendidos": 1000,
    "nota": 4.6,
-   "atalho": "bcl08"
+   "atalho": "bcl08",
+   "afiliado_errado": true
   },
   "climatizador-wap-clima-control-digital": {
    "nome": "Climatizador WAP Clima Control Digital 8,5 L 100 W",
@@ -8724,7 +8720,8 @@
    "busca": "climatizador britania bcl70",
    "vendidos": 5000,
    "nota": 4.8,
-   "atalho": "bcl70"
+   "atalho": "bcl70",
+   "afiliado_errado": true
   },
   "camera-mercusys-mc510": {
    "nome": "Câmera Mercusys MC510 Externa Wi-Fi 2K 3MP",
@@ -9218,8 +9215,7 @@
    "videos": [],
    "busca": "apple studio display 27 vidro padrao",
    "ordem_apple": 42,
-   "preco_apple": 18999,
-   "afiliado_errado": true
+   "preco_apple": 18999
   },
   "apple-ipad-a16-11-128-gb": {
    "nome": "iPad A16 11\" 128 GB",
@@ -9241,7 +9237,8 @@
    "videos": [],
    "busca": "apple ipad a16 11 256 gb",
    "ordem_apple": 44,
-   "preco_apple": 6699
+   "preco_apple": 6699,
+   "afiliado_errado": true
   },
   "apple-ipad-air-11-128-gb": {
    "nome": "iPad Air 11\" 128 GB",
@@ -9337,8 +9334,7 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_988614-MLA96090120983_102025-O.webp",
    "videos": [],
    "busca": "apple pencil pro caneta",
-   "ordem_apple": 53,
-   "afiliado_errado": true
+   "ordem_apple": 53
   },
   "apple-magic-keyboard-ipad-air-11-teclado": {
    "nome": "Magic Keyboard iPad Air 11\" (teclado)",
@@ -9411,8 +9407,7 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_696054-MLA95659597639_102025-O.webp",
    "videos": [],
    "busca": "apple watch series 11 42 mm gps",
-   "ordem_apple": 60,
-   "afiliado_errado": true
+   "ordem_apple": 60
   },
   "apple-watch-series-11-46-mm-gps": {
    "nome": "Apple Watch Series 11 (46 mm, GPS)",
