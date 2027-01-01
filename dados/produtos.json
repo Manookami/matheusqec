@@ -372,8 +372,7 @@
    "videos": [],
    "busca": "samsung galaxy s24 fe 8gb ram 256gb rom 5g grafite",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smartphone-samsung-galaxy-a36-5g-128gb": {
    "nome": "Smartphone Samsung Galaxy A36 5g 128gb 6gb Ram Câmera Tripla De Até 50mp Selfie De 12mp",
@@ -1422,7 +1421,8 @@
    "ml": "https://www.mercadolivre.com.br/p/MLB61494642",
    "videos": [],
    "busca": "redmi note 14 pro xiaomi",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_650617-MLA99488816356_112025-O.webp"
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_650617-MLA99488816356_112025-O.webp",
+   "afiliado_errado": true
   },
   "tv-aoc-50u7045": {
    "nome": "Smart TV AOC 50\" 4K Roku 50U7045",
@@ -1783,8 +1783,7 @@
    "videos": [],
    "busca": "smart tv profissional 4k 55 lg uhd 55au801 processador 7 ai ger8",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smart-tv-tcl-55-polegadas-qled": {
    "nome": "Smart TV TCL 55 Polegadas QLED 4K P7K WiFi Bluetooth Google TV HDR10+ Dolby Atmos Dolby",
@@ -2879,7 +2878,8 @@
    "videos": [],
    "busca": "notebook lenovo ideapad 1 amd ryzen 3 7320u 4gb 256gb ssd linux",
    "vendidos": 1000,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "notebook-asus-vivobook-s-14-s5406sa": {
    "nome": "Notebook ASUS Vivobook S 14 S5406SA Copilot+ PC Intel Core Ultra 7 256 V 16GB RAM 512GB",
@@ -3163,7 +3163,8 @@
    "ml": "https://www.mercadolivre.com.br/p/MLB46514886",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_887040-MLA82770467139_022025-O.webp",
    "videos": [],
-   "busca": "notebook gamer acer nitro v15 rtx"
+   "busca": "notebook gamer acer nitro v15 rtx",
+   "afiliado_errado": true
   },
   "tablet-samsung-galaxy-tab-a11-128gb": {
    "nome": "Tablet Samsung Galaxy Tab A11+, 128gb, 6gb Ram, Tela De 11 , Câmera Traseira 8mp, Wifi,",
@@ -4286,8 +4287,7 @@
    "videos": [],
    "busca": "samsung galaxy watch5 bt 40mm cinza escuro cor da caixa cinza escuro",
    "vendidos": 1000,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "apple-watch-se-3-gps-caixa": {
    "nome": "Apple Watch SE 3 GPS • Caixa estelar de alumínio – 40 mm • Pulseira esportiva estelar – P/",
@@ -5432,7 +5432,8 @@
    "videos": [],
    "busca": "flydigi vader 5 pro controle hall effect baixa latencia",
    "vendidos": 100,
-   "nota": 4.8
+   "nota": 4.8,
+   "afiliado_errado": true
   },
   "controle-flydigi-apex-4-elite-bluetooth": {
    "nome": "Controle Flydigi Apex 4 Elite Bluetooth Branco Android Switch Windows PC",
@@ -6540,7 +6541,8 @@
    "busca": "carregador power bank sem fio samsung de 25w 10 000 mah cor",
    "vendidos": 10000,
    "nota": 4.8,
-   "atalho": "pbsamsung"
+   "atalho": "pbsamsung",
+   "afiliado_errado": true
   },
   "power-bank-10000-mah-turbo-22": {
    "nome": "Power Bank 10000 mah Turbo 22.5w Carregador Portátil Display Digital Usb C Universal",
@@ -7899,7 +7901,8 @@
    "atalho": "turbotech",
    "videos": [
     "casa-ventiladores"
-   ]
+   ],
+   "afiliado_errado": true
   },
   "ventilador-de-coluna-oscilante-60cm-ventisol-new": {
    "nome": "Ventilador De Coluna Oscilante 60cm Ventisol New",
@@ -8419,7 +8422,8 @@
    "atalho": "me60x",
    "videos": [
     "casa-repetidor-wifi"
-   ]
+   ],
+   "afiliado_errado": true
   },
   "mesh-tp-link-deco-m5-kit-2": {
    "nome": "Sistema Mesh TP-Link Deco M5 AC1300 Kit com 2",
@@ -8686,8 +8690,7 @@
    "busca": "climatizador britania bcl08a",
    "vendidos": 1000,
    "nota": 4.6,
-   "atalho": "bcl08",
-   "afiliado_errado": true
+   "atalho": "bcl08"
   },
   "climatizador-wap-clima-control-digital": {
    "nome": "Climatizador WAP Clima Control Digital 8,5 L 100 W",
@@ -8754,7 +8757,8 @@
    "busca": "ar condicionado hisense hi-efficiency 9000",
    "vendidos": 1000,
    "nota": 4.8,
-   "atalho": "hisense9"
+   "atalho": "hisense9",
+   "afiliado_errado": true
   },
   "ar-condicionado-tcl-breezein-ai-9000": {
    "nome": "Ar-Condicionado TCL BreezeIN AI Inverter 9.000 BTUs Frio 220 V",
@@ -8787,7 +8791,8 @@
    "busca": "ar condicionado portatil kabum smart 700",
    "vendidos": 1000,
    "nota": 4.6,
-   "atalho": "kabum700"
+   "atalho": "kabum700",
+   "afiliado_errado": true
   },
   "ar-condicionado-portatil-gree-aovia-12000": {
    "nome": "Ar-Condicionado Portátil Gree Aovia 12.000 BTUs Frio R32",
@@ -8875,7 +8880,8 @@
    "videos": [],
    "busca": "apple iphone duo 512 gb",
    "ordem_apple": 2,
-   "preco_apple": 23499
+   "preco_apple": 23499,
+   "afiliado_errado": true
   },
   "apple-iphone-duo-1-tb": {
    "nome": "iPhone Duo 1 TB",
@@ -8886,7 +8892,8 @@
    "videos": [],
    "busca": "apple iphone duo 1 tb",
    "ordem_apple": 3,
-   "preco_apple": 26499
+   "preco_apple": 26499,
+   "afiliado_errado": true
   },
   "apple-iphone-18-pro-256-gb": {
    "nome": "iPhone 18 Pro 256 GB",
@@ -9194,7 +9201,8 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_790795-MLA116765173211_082026-O.webp",
    "videos": [],
    "busca": "apple mac mini m5 pro 512 gb",
-   "ordem_apple": 40
+   "ordem_apple": 40,
+   "afiliado_errado": true
   },
   "apple-mac-studio-m5-ultra-96-gb": {
    "nome": "Mac Studio (M5 Ultra, 96 GB)",
@@ -9215,7 +9223,8 @@
    "videos": [],
    "busca": "apple studio display 27 vidro padrao",
    "ordem_apple": 42,
-   "preco_apple": 18999
+   "preco_apple": 18999,
+   "afiliado_errado": true
   },
   "apple-ipad-a16-11-128-gb": {
    "nome": "iPad A16 11\" 128 GB",
@@ -9334,7 +9343,8 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_988614-MLA96090120983_102025-O.webp",
    "videos": [],
    "busca": "apple pencil pro caneta",
-   "ordem_apple": 53
+   "ordem_apple": 53,
+   "afiliado_errado": true
   },
   "apple-magic-keyboard-ipad-air-11-teclado": {
    "nome": "Magic Keyboard iPad Air 11\" (teclado)",
@@ -9625,7 +9635,8 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_768939-MLA95662533476_102025-O.webp",
    "videos": [],
    "busca": "apple magic mouse usb c",
-   "ordem_apple": 81
+   "ordem_apple": 81,
+   "afiliado_errado": true
   },
   "apple-magic-trackpad-usb-c": {
    "nome": "Magic Trackpad (USB-C)",
