@@ -1041,7 +1041,8 @@
    "videos": [],
    "busca": "smartphone motorola moto g86 5g moto buds 256gb 8gb ram 16gb ram",
    "vendidos": 5000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "celular-xiaomi-poco-x8-pro-12gb": {
    "nome": "Celular Xiaomi Poco X8 Pro 12gb+12gb Ram 512gb Rom Dual Sim 6.59 Amoled Dimensity 8500",
@@ -1165,8 +1166,7 @@
    "videos": [],
    "busca": "xiaomi redmi 13c dual sim 256 gb midnight black 4 gb ram",
    "vendidos": 5000,
-   "nota": 4.7,
-   "afiliado_errado": true
+   "nota": 4.7
   },
   "realme-c53-dual-sim-256-gb": {
    "nome": "Realme C53 Dual SIM 256 GB Champion Gold 8 GB RAM",
@@ -1938,8 +1938,7 @@
    "videos": [],
    "busca": "smart tv 43 full hd aoc roku tv 43s5045 78g hdmi 1",
    "vendidos": 10000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "smart-tv-tcl-50-polegadas-qled": {
    "nome": "Smart TV TCL 50 Polegadas QLED 4K P7K WiFi Bluetooth Google TV HDR10+ Dolby Atmos Dolby",
@@ -2594,8 +2593,7 @@
    ],
    "busca": "notebook ideapad slim 3 ryzen 7 7735hs 8gb 512gb ssd amd radeon",
    "vendidos": 5000,
-   "nota": 4.9,
-   "afiliado_errado": true
+   "nota": 4.9
   },
   "notebook-gamer-15-6-acer-nitro": {
    "nome": "Notebook Gamer 15.6\" Acer Nitro V 15 Processador AMD Ryzen 7 7735HS Placa de vídeo NVIDIA",
@@ -4022,7 +4020,8 @@
    ],
    "busca": "fone de ouvido galaxy buds fe grafite",
    "vendidos": 10000,
-   "nota": 4.9
+   "nota": 4.9,
+   "afiliado_errado": true
   },
   "samsung-galaxy-buds-3-pro-cinza": {
    "nome": "Samsung Galaxy Buds 3 Pro cinza",
@@ -5432,8 +5431,7 @@
    "videos": [],
    "busca": "flydigi vader 5 pro controle hall effect baixa latencia",
    "vendidos": 100,
-   "nota": 4.8,
-   "afiliado_errado": true
+   "nota": 4.8
   },
   "controle-flydigi-apex-4-elite-bluetooth": {
    "nome": "Controle Flydigi Apex 4 Elite Bluetooth Branco Android Switch Windows PC",
@@ -8880,8 +8878,7 @@
    "videos": [],
    "busca": "apple iphone duo 512 gb",
    "ordem_apple": 2,
-   "preco_apple": 23499,
-   "afiliado_errado": true
+   "preco_apple": 23499
   },
   "apple-iphone-duo-1-tb": {
    "nome": "iPhone Duo 1 TB",
@@ -9201,8 +9198,7 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_790795-MLA116765173211_082026-O.webp",
    "videos": [],
    "busca": "apple mac mini m5 pro 512 gb",
-   "ordem_apple": 40,
-   "afiliado_errado": true
+   "ordem_apple": 40
   },
   "apple-mac-studio-m5-ultra-96-gb": {
    "nome": "Mac Studio (M5 Ultra, 96 GB)",
@@ -9223,8 +9219,7 @@
    "videos": [],
    "busca": "apple studio display 27 vidro padrao",
    "ordem_apple": 42,
-   "preco_apple": 18999,
-   "afiliado_errado": true
+   "preco_apple": 18999
   },
   "apple-ipad-a16-11-128-gb": {
    "nome": "iPad A16 11\" 128 GB",
